@@ -74,7 +74,8 @@ const schema = [
         const reports = reportsFor(device, m.system);
         return (
           <section class="card sys">
-            <h2>{t(lang, 'device.how', { system: m.name })}</h2>
+            <h2>{t(lang, 'device.how', { system: m.name, device: name })}</h2>
+            {m.status && <p class="answer">{t(lang, `device.answer.${m.status}`, { system: m.name, device: name })}</p>}
             {reports.length === 0 && (
               <p class="muted">
                 {t(lang, 'device.none', { system: m.name })} <a href={localePath(lang, '/report/')}>{t(lang, 'nav.add')} →</a>
@@ -145,5 +146,6 @@ const schema = [
   .meta { font-size: 14px; color: var(--faint); }
   .disclaimer { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--muted); background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
   .disclaimer svg { flex: none; margin-top: 2px; }
+  .answer { font-weight: 600; margin: 0 0 4px; }
   .related { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
 </style>
