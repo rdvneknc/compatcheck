@@ -19,3 +19,21 @@ New reports for existing devices:
 - Brother HL-2270DW — macOS: works — MacRumors thread above
 
 User reports: issue #1 ("test test — test", owner's form test) skipped, recorded in data/processed-issues.json.
+
+## 2026-12-10 (run 2026-12-11b, manual test run)
+
+New devices (file: src/data/devices-2026-12-11b.ts):
+- Canon imageCLASS D420 — Windows 11: workaround — https://community.usa.canon.com/t5/Office-Printers/imageCLASS-D420-windows-11-driver/m-p/364917
+- Canon PIXMA MG3620 — macOS: works (Canon statement) — https://community.usa.canon.com/t5/Printer-Software-Networking/PIXMA-MG3620-no-software-for-MacOS-Sequoia-15-1/m-p/540138
+- Brother MFC-J985DW — Windows 11: workaround — https://learn.microsoft.com/en-us/answers/a/8071349
+- Epson Perfection V600 Photo — Windows 11: partial — https://learn.microsoft.com/en-us/answers/a/7729941
+- Epson Perfection V300 Photo — Windows 11: workaround — same thread
+- Epson WorkForce DS-510 — Windows 11: workaround — same thread
+
+New reports for existing devices:
+- Canon CanoScan 9000F Mark II — macOS: workaround — https://community.usa.canon.com/t5/Scanners/CanoScan-9000F-Mark-II-macOS-Sonoma-and-Sequoia-compatibility/m-p/516588
+- HP DeskJet 3630 — Windows 11: workaround — https://h30434.www3.hp.com/t5/Scanning-Faxing-Copying/DeskJet-3630-SCANNER-does-not-work-with-Windows-11/td-p/8363544
+- Canon CanoScan LiDE 100 — Windows 11: workaround — https://community.usa.canon.com/t5/Scanners/Can-t-use-LiDE-100-scanner-with-Windows-11/m-p/465239
+- HP LaserJet P1005 — macOS: broken — https://h30434.www3.hp.com/t5/LaserJet-Printing/P1005-on-macOS-Seqoia-15-7/td-p/9550658
+
+User reports: no new open issues (only #1, already processed).

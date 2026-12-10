@@ -9,6 +9,7 @@ import type { DeviceType, Lang, Status, SystemId } from '../config';
 import { moreDevices, extraReports } from './devices-more';
 import { batch2, batch2Extra } from './devices-batch2';
 import { run20261211a, run20261211aExtra } from './devices-2026-12-11a';
+import { run20261211b, run20261211bExtra } from './devices-2026-12-11b';
 
 export type Localized<T> = Partial<Record<Lang, T>> & { en: T };
 
@@ -269,8 +270,8 @@ const baseDevices: Device[] = [
   },
 ];
 
-export const devices: Device[] = [...baseDevices, ...moreDevices, ...batch2, ...run20261211a].map((d) => {
-  const extra = [...(extraReports[d.slug] ?? []), ...(batch2Extra[d.slug] ?? []), ...(run20261211aExtra[d.slug] ?? [])];
+export const devices: Device[] = [...baseDevices, ...moreDevices, ...batch2, ...run20261211a, ...run20261211b].map((d) => {
+  const extra = [...(extraReports[d.slug] ?? []), ...(batch2Extra[d.slug] ?? []), ...(run20261211aExtra[d.slug] ?? []), ...(run20261211bExtra[d.slug] ?? [])];
   return extra.length ? { ...d, reports: [...d.reports, ...extra] } : d;
 });
 
