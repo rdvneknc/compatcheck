@@ -37,3 +37,20 @@ New reports for existing devices:
 - HP LaserJet P1005 — macOS: broken — https://h30434.www3.hp.com/t5/LaserJet-Printing/P1005-on-macOS-Seqoia-15-7/td-p/9550658
 
 User reports: no new open issues (only #1, already processed).
+
+## 2026-12-10 (run 2026-12-11c)
+
+New devices (file: src/data/devices-2026-12-11c.ts):
+- Canon PIXMA MX492 — Windows 11: workaround (Windows Scan app) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/PIXMA-MX492-no-longer-scans-on-Windows-11-with-IJ-Scan-Utility/td-p/546296
+- Canon PIXMA MX922 — Windows 11: workaround (clean reinstall, Canon installer) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/PIXMA-MX922-Win-11-Scan-not-working/m-p/585242
+- Canon PIXMA MP560 — Windows 11: workaround (Windows 10 driver) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/Pixma-MP560-and-Windows-11/m-p/396451
+- Canon PIXMA MP640 — Windows 11: workaround (scanning with Windows 10 drivers) — https://learn.microsoft.com/en-us/answers/a/7258907
+- Canon SELPHY CP1300 — Windows 11: workaround (Windows 10 driver) — https://learn.microsoft.com/en-us/answers/a/6882878
+- Samsung SCX-4300 — Windows 11: partial (24H2 scan only) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Cannot-print-with-SCX-4300-on-Win11-x64-24H2/m-p/9232655
+- Samsung SCX-4500 — macOS: workaround (patched Samsung Printer Drivers 2.6 package) — https://discussions.apple.com/thread/255112713
+
+New reports for existing devices:
+- HP LaserJet P2035 — Windows 11: workaround — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Can-t-install-HP-2035n-on-new-Windows-11-computer/m-p/8892333
+- Canon CanoScan LiDE 220 — macOS: works (IJ Scan Utility2 2.4.1) — https://community.usa.canon.com/t5/Printer-Software-Networking/IJ-Scan-Utility2-not-working-after-upgrading-to-Mac-OS-Sonoma-14/td-p/438955
+
+User reports: no new open issues (only #1, already processed).
