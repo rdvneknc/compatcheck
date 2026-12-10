@@ -1,0 +1,53 @@
+---
+// One route file builds every page in every published language.
+// English lives at the root ("/scanners/x/"), other languages under "/de/scanners/x/".
+import { DEFAULT_LANG, DEVICE_TYPES, PUBLISHED_LANGS, type DeviceType, type Lang } from '../config';
+import { devices } from '../lib/devices';
+import type { Device } from '../data/devices';
+import Home from '../views/Home.astro';
+import TypePage from '../views/TypePage.astro';
+import DevicePage from '../views/DevicePage.astro';
+import AllDevices from '../views/AllDevices.astro';
+import SearchPage from '../views/SearchPage.astro';
+import ReportPage from '../views/ReportPage.astro';
+import TextPage from '../views/TextPage.astro';
+
+type View =
+  | { view: 'home' }
+  | { view: 'type'; type: DeviceType }
+  | { view: 'device'; device: Device }
+  | { view: 'all' }
+  | { view: 'search' }
+  | { view: 'report' }
+  | { view: 'text'; page: 'about' | 'privacy' | 'imprint' };
+
+export function getStaticPaths() {
+  const pages: { path: string; props: View }[] = [
+    { path: '', props: { view: 'home' } },
+    { path: 'devices', props: { view: 'all' } },
+    { path: 'search', props: { view: 'search' } },
+    { path: 'report', props: { view: 'report' } },
+    { path: 'about', props: { view: 'text', page: 'about' } },
+    { path: 'privacy', props: { view: 'text', page: 'privacy' } },
+    { path: 'imprint', props: { view: 'text', page: 'imprint' } },
+    ...DEVICE_TYPES.map((type) => ({ path: type, props: { view: 'type', type } as View })),
+    ...devices.map((device) => ({ path: `${device.type}/${device.slug}`, props: { view: 'device', device } as View })),
+  ];
+  return PUBLISHED_LANGS.flatMap((lang) =>
+    pages.map((p) => {
+      const parts = [lang === DEFAULT_LANG ? '' : lang, p.path].filter(Boolean);
+      return { params: { route: parts.length ? parts.join('/') : undefined }, props: { ...p.props, lang } };
+    }),
+  );
+}
+
+const props = Astro.props as View & { lang: Lang };
+const { lang } = props;
+---
+{props.view === 'home' && <Home lang={lang} />}
+{props.view === 'type' && <TypePage lang={lang} type={props.type} />}
+{props.view === 'device' && <DevicePage lang={lang} device={props.device} />}
+{props.view === 'all' && <AllDevices lang={lang} />}
+{props.view === 'search' && <SearchPage lang={lang} />}
+{props.view === 'report' && <ReportPage lang={lang} />}
+{props.view === 'text' && <TextPage lang={lang} page={props.page} />}

@@ -1,0 +1,25 @@
+---
+import type { Lang } from '../config';
+import type { Device } from '../data/devices';
+import { deviceName, devicePath, headline } from '../lib/devices';
+import { localePath, pick, t } from '../lib/i18n';
+import StatusPill from './StatusPill.astro';
+interface Props { lang: Lang; device: Device }
+const { lang, device } = Astro.props;
+const h = headline(device);
+const summary = h ? pick(device.reports.find((r) => r.system === h.system)?.summary, lang) : undefined;
+---
+<a class="row card" href={localePath(lang, devicePath(device))}>
+  <div class="row-text">
+    <span class="row-name">{deviceName(device)}</span>
+    <span class="row-note">{h ? `${h.name} · ` : ''}{summary}</span>
+  </div>
+  <StatusPill lang={lang} status={h?.status ?? null} prefix={h?.name} />
+</a>
+<style>
+  .row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 16px; padding: 16px 20px; color: var(--ink); border-radius: var(--radius); transition: border-color .15s, transform .15s; }
+  .row:hover { text-decoration: none; border-color: var(--line-2); transform: translateY(-1px); color: var(--ink); }
+  .row-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1 1 220px; }
+  .row-name { font-weight: 600; font-size: 16px; }
+  .row-note { font-size: 14px; color: var(--faint); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+</style>

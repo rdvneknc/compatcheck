@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import DeviceRow from '../components/DeviceRow.astro';
+import TypeIcon from '../components/TypeIcon.astro';
+import type { DeviceType, Lang } from '../config';
+import { devicesOfType } from '../lib/devices';
+import { absoluteUrl, localePath, t } from '../lib/i18n';
+
+interface Props { lang: Lang; type: DeviceType }
+const { lang, type } = Astro.props;
+const list = devicesOfType(type);
+const typeName = t(lang, `type.${type}`);
+const schema = [{
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t(lang, 'crumb.home'), item: absoluteUrl(localePath(lang, '/')) },
+    { '@type': 'ListItem', position: 2, name: typeName, item: absoluteUrl(localePath(lang, `/${type}/`)) },
+  ],
+}];
+---
+<Base lang={lang} path={`/${type}/`} title={t(lang, 'meta.type.title', { type: typeName })} description={t(lang, 'meta.type.desc', { type: typeName })} schema={schema} noindex={list.length === 0}>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={localePath(lang, '/')}>{t(lang, 'crumb.home')}</a><span aria-hidden="true">/</span><span aria-current="page">{typeName}</span>
+    </nav>
+    <header class="head">
+      <span class="icon"><TypeIcon type={type} /></span>
+      <div>
+        <h1>{typeName}</h1>
+        <p class="muted">{t(lang, 'type.sub', { type: typeName })}</p>
+      </div>
+    </header>
+    {list.length === 0 ? (
+      <div class="card empty">
+        <p>{t(lang, 'type.empty')}</p>
+        <a class="btn btn-primary" href={localePath(lang, '/report/')}>{t(lang, 'nav.add')}</a>
+      </div>
+    ) : (
+      <div class="grid">{list.map((d) => <DeviceRow lang={lang} device={d} />)}</div>
+    )}
+  </div>
+</Base>
+<style>
+  .head { display: flex; gap: 18px; align-items: center; padding: 26px 0 28px; }
+  .icon { width: 56px; height: 56px; border-radius: 14px; background: var(--tint); color: var(--link); display: flex; align-items: center; justify-content: center; flex: none; }
+  h1 { font-size: clamp(30px, 4vw, 42px); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 12px; }
+  .empty { padding: 32px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+</style>

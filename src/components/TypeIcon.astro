@@ -1,0 +1,13 @@
+---
+import type { DeviceType } from '../config';
+interface Props { type: DeviceType }
+const { type } = Astro.props;
+---
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {type === 'printers' && <><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></>}
+  {type === 'scanners' && <><rect x="3" y="11" width="18" height="8" rx="2"/><path d="M5 11l2-6h10l2 6M7 15h4"/></>}
+  {type === 'webcams' && <><circle cx="12" cy="10" r="6"/><circle cx="12" cy="10" r="2"/><path d="M8 21h8M12 16v5"/></>}
+  {type === 'audio' && <><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></>}
+  {type === 'capture-cards' && <><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h4v4H7zM15 10h2M15 14h2"/></>}
+  {type === 'controllers' && <><path d="M7 8h10a4 4 0 0 1 4 4v1a3 3 0 0 1-5.4 1.8L14 13h-4l-1.6 1.8A3 3 0 0 1 3 13v-1a4 4 0 0 1 4-4z"/><path d="M8 10v3M6.5 11.5h3"/></>}
+</svg>

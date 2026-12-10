@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import type { Lang } from '../config';
+import { localePath, t } from '../lib/i18n';
+interface Props { lang: Lang; page: 'about' | 'privacy' | 'imprint' }
+const { lang, page } = Astro.props;
+const title = t(lang, `${page}.title`);
+---
+<Base lang={lang} path={`/${page}/`} title={`${title} – CompatCheck`} description={t(lang, 'meta.home.desc')} noindex={page !== 'about'}>
+  <div class="wrap page">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href={localePath(lang, '/')}>{t(lang, 'crumb.home')}</a><span aria-hidden="true">/</span><span aria-current="page">{title}</span></nav>
+    <h1>{title}</h1>
+    {page === 'about' && <p class="body">{t(lang, 'about.body')}</p>}
+    {page === 'privacy' && (
+      <div class="body" lang="en">
+        <p><strong>[DRAFT – review before launch]</strong></p>
+        <p>CompatCheck is a static website. We do not use cookies for tracking and we do not sell personal data.</p>
+        <p>Your theme choice (light or dark) is stored only in your browser (local storage) and never sent to us.</p>
+        <p>If you send a report, we receive the information you enter in the form. The email address is optional, used only to ask follow-up questions about your report and never published.</p>
+        <p>Our hosting provider processes technical data (such as IP addresses) in server logs to deliver the site securely.</p>
+        <p>Contact: [YOUR EMAIL]</p>
+      </div>
+    )}
+    {page === 'imprint' && (
+      <div class="body" lang="en">
+        <p><strong>[DRAFT – fill in before launch]</strong></p>
+        <p>Responsible for this website:<br />[YOUR FULL NAME]<br />[STREET AND NUMBER]<br />[POSTCODE, CITY, COUNTRY]</p>
+        <p>Email: [YOUR EMAIL]</p>
+      </div>
+    )}
+  </div>
+</Base>
+<style>
+  .page { max-width: 760px; display: flex; flex-direction: column; gap: 16px; }
+  h1 { font-size: clamp(30px, 4vw, 40px); padding-top: 8px; }
+  .body { display: flex; flex-direction: column; gap: 14px; font-size: 17px; color: var(--ink-2); }
+</style>

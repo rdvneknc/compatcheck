@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import SearchForm from '../components/SearchForm.astro';
+import type { Lang } from '../config';
+import { t } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+---
+<Base lang={lang} path="/404/" title={`${t(lang, 'notfound.title')} – CompatCheck`} description={t(lang, 'notfound.body')} noindex>
+  <div class="wrap page">
+    <h1>{t(lang, 'notfound.title')}</h1>
+    <p class="muted">{t(lang, 'notfound.body')}</p>
+    <SearchForm lang={lang} id="q-404" />
+  </div>
+</Base>
+<style>
+  .page { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; padding-top: 80px; }
+  h1 { font-size: 40px; }
+</style>

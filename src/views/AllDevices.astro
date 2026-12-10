@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import DeviceRow from '../components/DeviceRow.astro';
+import { DEVICE_TYPES, type Lang } from '../config';
+import { devicesOfType } from '../lib/devices';
+import { localePath, t } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const groups = DEVICE_TYPES.map((ty) => ({ ty, list: devicesOfType(ty) })).filter((g) => g.list.length);
+---
+<Base lang={lang} path="/devices/" title={`${t(lang, 'nav.all')} – CompatCheck`} description={t(lang, 'meta.home.desc')}>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href={localePath(lang, '/')}>{t(lang, 'crumb.home')}</a><span aria-hidden="true">/</span><span aria-current="page">{t(lang, 'nav.all')}</span></nav>
+    <h1 class="title">{t(lang, 'nav.all')}</h1>
+    {groups.map((g) => (
+      <section class="section">
+        <h2 class="section-title"><a href={localePath(lang, `/${g.ty}/`)}>{t(lang, `type.${g.ty}`)}</a></h2>
+        <div class="grid">{g.list.map((d) => <DeviceRow lang={lang} device={d} />)}</div>
+      </section>
+    ))}
+  </div>
+</Base>
+<style>
+  .title { font-size: clamp(30px, 4vw, 42px); padding-top: 22px; }
+  .section { padding: 28px 0 8px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 12px; }
+</style>

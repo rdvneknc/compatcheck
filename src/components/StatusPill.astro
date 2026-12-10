@@ -1,0 +1,12 @@
+---
+import type { Lang, Status } from '../config';
+import { t } from '../lib/i18n';
+interface Props { lang: Lang; status: Status | null; prefix?: string }
+const { lang, status, prefix } = Astro.props;
+const icon = { works: '✓', workaround: '✓', partial: '◐', broken: '✕' } as const;
+const label = status ? t(lang, `status.${status}`) : t(lang, 'status.none');
+---
+<span class={`pill pill-${status ?? 'none'}`}>
+  {status && <span aria-hidden="true">{icon[status]}</span>}
+  {prefix && <span class="sr-only">{prefix}: </span>}{label}
+</span>
