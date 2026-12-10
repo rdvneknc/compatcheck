@@ -18,7 +18,7 @@ npm run preview  # üretilen siteyi yerelde aç
 2. Vercel › Add New › Project › depoyu seç. Framework "Astro" olarak otomatik algılanır.
 3. Build Command: `npm run build` · Output Directory: `dist` (varsayılanlar).
 4. Deploy'dan sonra Settings › Domains › `compatcheck.com` ekle ve Vercel'in gösterdiği DNS kayıtlarını domain sağlayıcına gir.
-5. (İsteğe bağlı) Settings › Environment Variables › `PUBLIC_REPORT_ENDPOINT` = rapor formunun gideceği adres (ör. Formspree). Boşsa form e-posta ile gönderir.
+5. Settings › Environment Variables › `GITHUB_TOKEN` = yalnızca bu depoda "Issues: Read and write" yetkisi olan GitHub anahtarı. "Rapor ekle" formu her raporu bu depoda bir Issue olarak açar (`api/report.js`).
 
 > Not: Vercel Hobby planı reklam/ortaklık linki gibi ticari kullanıma izin vermez. Reklam eklemeden önce Pro plana geç veya Cloudflare Pages'e taşı (aynı build ayarları).
 
@@ -42,5 +42,5 @@ npm run preview  # üretilen siteyi yerelde aç
 ## Yayından önce yapılacaklar / Before launch
 
 - [ ] `src/views/TextPage.astro` içindeki Impressum ve gizlilik metinlerinde `[YOUR …]` alanlarını doldur.
-- [ ] `REPORT_EMAIL` adresini (`src/config.ts`) gerçek bir e-postayla değiştir veya `PUBLIC_REPORT_ENDPOINT` ayarla.
+- [x] Rapor formu GitHub Issues'a bağlı (`GITHUB_TOKEN` Vercel'de tanımlı olmalı).
 - [ ] Google Search Console'a siteyi ekle ve `https://compatcheck.com/sitemap.xml` adresini gönder.

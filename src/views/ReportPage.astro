@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { DEVICE_TYPES, REPORT_EMAIL, REPORT_ENDPOINT, STATUSES, type Lang } from '../config';
+import { DEVICE_TYPES, REPORT_ENDPOINT, STATUSES, type Lang } from '../config';
 import { localePath, t } from '../lib/i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -10,7 +10,7 @@ const { lang } = Astro.props;
     <nav class="crumbs" aria-label="Breadcrumb"><a href={localePath(lang, '/')}>{t(lang, 'crumb.home')}</a><span aria-hidden="true">/</span><span aria-current="page">{t(lang, 'report.title')}</span></nav>
     <h1>{t(lang, 'report.title')}</h1>
     <p class="muted lead">{t(lang, 'report.sub')}</p>
-    <form class="card form" data-report data-endpoint={REPORT_ENDPOINT} data-email={REPORT_EMAIL}>
+    <form class="card form" data-report data-endpoint={REPORT_ENDPOINT}>
       <input type="hidden" name="lang" value={lang} />
       <div class="two">
         <div class="field"><label for="f-brand">{t(lang, 'report.brand')}</label><input class="input" id="f-brand" name="brand" required maxlength="60" /></div>
@@ -40,10 +40,7 @@ const { lang } = Astro.props;
         <textarea class="input" id="f-steps" name="steps" maxlength="3000" aria-describedby="f-steps-hint"></textarea>
         <span class="hint" id="f-steps-hint">{t(lang, 'report.steps.hint')}</span>
       </div>
-      <div class="two">
-        <div class="field"><label for="f-link">{t(lang, 'report.link')}</label><input class="input" id="f-link" name="link" type="url" maxlength="300" /></div>
-        <div class="field"><label for="f-email">{t(lang, 'report.email')}</label><input class="input" id="f-email" name="email" type="email" maxlength="120" /></div>
-      </div>
+      <div class="field"><label for="f-link">{t(lang, 'report.link')}</label><input class="input" id="f-link" name="link" type="url" maxlength="300" placeholder="https://" /></div>
       <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
       <div><button class="btn btn-primary" type="submit">{t(lang, 'report.submit')}</button></div>
       <p class="msg" data-msg role="status" data-ok={t(lang, 'report.thanks')} data-err={t(lang, 'report.error')}></p>
@@ -57,19 +54,21 @@ const { lang } = Astro.props;
       const data = new FormData(form);
       if (data.get('website')) return; // bot trap
       data.delete('website');
-      const endpoint = form.dataset.endpoint;
-      if (!endpoint) {
-        const body = [...data.entries()].map(([k, v]) => `${k}: ${v}`).join('\n');
-        location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent('CompatCheck report: ' + data.get('brand') + ' ' + data.get('model'))}&body=${encodeURIComponent(body)}`;
-        return;
-      }
+      const endpoint = form.dataset.endpoint || '/api/report';
+      const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+      if (button) button.disabled = true;
+      msg.textContent = '';
       try {
         const res = await fetch(endpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
         if (!res.ok) throw new Error(String(res.status));
         form.reset();
         msg.textContent = msg.dataset.ok ?? '';
+        msg.classList.remove('msg-err');
       } catch {
         msg.textContent = msg.dataset.err ?? '';
+        msg.classList.add('msg-err');
+      } finally {
+        if (button) button.disabled = false;
       }
     });
   </script>
@@ -87,4 +86,6 @@ const { lang } = Astro.props;
   .choice:has(input:checked) { border-color: var(--accent); background: var(--tint); }
   .hp { position: absolute; left: -9999px; }
   .msg { font-weight: 600; color: var(--ok-ink); }
+  .msg-err { color: var(--bad-ink); }
+  button:disabled { opacity: .6; cursor: wait; }
 </style>

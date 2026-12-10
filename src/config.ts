@@ -37,8 +37,6 @@ export type SystemId = (typeof SYSTEMS)[number]['id'];
 export const STATUSES = ['works', 'workaround', 'partial', 'broken'] as const;
 export type Status = (typeof STATUSES)[number];
 
-// Where the "Add a report" form sends its data. Set PUBLIC_REPORT_ENDPOINT in the
-// hosting dashboard (for example a Formspree or Tally form URL). Without it, the
-// form falls back to an email to REPORT_EMAIL.
-export const REPORT_ENDPOINT = import.meta.env.PUBLIC_REPORT_ENDPOINT ?? '';
-export const REPORT_EMAIL = 'reports@compatcheck.com';
+// Where the "Add a report" form sends its data: the serverless function in /api/report.js,
+// which files each report as a GitHub issue. Override with PUBLIC_REPORT_ENDPOINT if needed.
+export const REPORT_ENDPOINT = import.meta.env.PUBLIC_REPORT_ENDPOINT ?? '/api/report';
