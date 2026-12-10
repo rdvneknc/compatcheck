@@ -6,6 +6,7 @@
 // - Steps describe what the source says worked. Drivers are only ever linked from the manufacturer.
 
 import type { DeviceType, Lang, Status, SystemId } from '../config';
+import { moreDevices, extraReports } from './devices-more';
 
 export type Localized<T> = Partial<Record<Lang, T>> & { en: T };
 
@@ -31,7 +32,7 @@ export interface Device {
   reports: Report[];
 }
 
-export const devices: Device[] = [
+const baseDevices: Device[] = [
   {
     slug: 'epson-perfection-4990-photo',
     type: 'scanners',
@@ -265,3 +266,7 @@ export const devices: Device[] = [
     ],
   },
 ];
+
+export const devices: Device[] = [...baseDevices, ...moreDevices].map((d) =>
+  extraReports[d.slug] ? { ...d, reports: [...d.reports, ...extraReports[d.slug]] } : d,
+);

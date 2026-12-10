@@ -17,9 +17,9 @@ const summary = h ? pick(device.reports.find((r) => r.system === h.system)?.summ
   <StatusPill lang={lang} status={h?.status ?? null} prefix={h?.name} />
 </a>
 <style>
-  .row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 16px; padding: 16px 20px; color: var(--ink); border-radius: var(--radius); transition: border-color .15s, transform .15s; }
+  .row { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 16px 20px; color: var(--ink); border-radius: var(--radius); transition: border-color .15s, transform .15s; }
   .row:hover { text-decoration: none; border-color: var(--line-2); transform: translateY(-1px); color: var(--ink); }
-  .row-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1 1 220px; }
+  .row-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1 1 auto; }
   .row-name { font-weight: 600; font-size: 16px; }
   .row-note { font-size: 14px; color: var(--faint); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 </style>

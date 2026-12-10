@@ -32,7 +32,7 @@ export function headline(d: Device): { system: SystemId; name: string; status: S
 }
 
 export function devicesOfType(type: DeviceType): Device[] {
-  return devices.filter((d) => d.type === type).sort((a, b) => deviceName(a).localeCompare(deviceName(b)));
+  return devices.filter((d) => d.type === type).sort((a, b) => deviceName(a).localeCompare(deviceName(b), 'en', { numeric: true }));
 }
 
 export { devices };
