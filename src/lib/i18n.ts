@@ -57,3 +57,8 @@ export function formatMonth(ym: string, lang: Lang): string {
     new Date(Date.UTC(y, m - 1, 1)),
   );
 }
+
+/** Device-type name for use inside a sentence (lowercase except where nouns stay capitalised). */
+export function typeInSentence(lang: Lang, name: string): string {
+  return lang === 'de' || lang === 'ja' ? name : name.toLocaleLowerCase(lang);
+}

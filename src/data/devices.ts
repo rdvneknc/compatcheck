@@ -7,6 +7,7 @@
 
 import type { DeviceType, Lang, Status, SystemId } from '../config';
 import { moreDevices, extraReports } from './devices-more';
+import { batch2, batch2Extra } from './devices-batch2';
 
 export type Localized<T> = Partial<Record<Lang, T>> & { en: T };
 
@@ -267,6 +268,14 @@ const baseDevices: Device[] = [
   },
 ];
 
-export const devices: Device[] = [...baseDevices, ...moreDevices].map((d) =>
-  extraReports[d.slug] ? { ...d, reports: [...d.reports, ...extraReports[d.slug]] } : d,
-);
+export const devices: Device[] = [...baseDevices, ...moreDevices, ...batch2].map((d) => {
+  const extra = [...(extraReports[d.slug] ?? []), ...(batch2Extra[d.slug] ?? [])];
+  return extra.length ? { ...d, reports: [...d.reports, ...extra] } : d;
+});
+
+// Fail the build on duplicate slugs.
+const seen = new Set<string>();
+for (const d of devices) {
+  if (seen.has(d.slug)) throw new Error('Duplicate device slug: ' + d.slug);
+  seen.add(d.slug);
+}

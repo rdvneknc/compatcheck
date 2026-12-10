@@ -121,3 +121,99 @@ export function officialWin11(label: string, url: string): Report {
     source: { label, url },
   };
 }
+
+// ---------------------------------------------------------------- Linux printers
+
+const HPLIP_URL = 'https://developers.hp.com/hp-linux-imaging-and-printing/supported_devices/index';
+const HPLIP_LABEL = 'HP Linux Imaging and Printing (HPLIP 3.23.12): supported devices';
+
+const hplipSteps: Localized<string[]> = {
+  en: ['Connect the printer by USB or network.', 'Open Settings › Printers (or the CUPS page at localhost:631) and add it. It is usually found automatically.', 'If not, install the "hplip" package and run "hp-setup" in a terminal.'],
+  de: ['Schließe den Drucker per USB oder Netzwerk an.', 'Öffne Einstellungen › Drucker (oder die CUPS-Seite unter localhost:631) und füge ihn hinzu. Meist wird er automatisch gefunden.', 'Falls nicht, installiere das Paket „hplip“ und führe im Terminal „hp-setup“ aus.'],
+  fr: ["Branchez l'imprimante en USB ou sur le réseau.", "Ouvrez Paramètres › Imprimantes (ou la page CUPS localhost:631) et ajoutez-la. Elle est en général détectée automatiquement.", 'Sinon, installez le paquet « hplip » et lancez « hp-setup » dans un terminal.'],
+  es: ['Conecta la impresora por USB o red.', 'Abre Configuración › Impresoras (o la página de CUPS en localhost:631) y añádela. Normalmente se detecta sola.', 'Si no, instala el paquete «hplip» y ejecuta «hp-setup» en una terminal.'],
+  it: ['Collega la stampante via USB o rete.', 'Apri Impostazioni › Stampanti (o la pagina CUPS su localhost:631) e aggiungila. Di solito viene trovata automaticamente.', 'In caso contrario, installa il pacchetto "hplip" ed esegui "hp-setup" in un terminale.'],
+  ja: ['プリンターを USB またはネットワークで接続します。', '設定 › プリンター（または localhost:631 の CUPS 画面）で追加します。通常は自動的に見つかります。', '見つからない場合は「hplip」パッケージをインストールし、端末で「hp-setup」を実行します。'],
+  nl: ['Sluit de printer aan via USB of netwerk.', 'Open Instellingen › Printers (of de CUPS-pagina op localhost:631) en voeg hem toe. Meestal wordt hij automatisch gevonden.', 'Zo niet, installeer het pakket "hplip" en voer "hp-setup" uit in een terminal.'],
+  pt: ['Ligue a impressora por USB ou rede.', 'Abra Definições › Impressoras (ou a página do CUPS em localhost:631) e adicione-a. Normalmente é encontrada automaticamente.', 'Se não for, instale o pacote "hplip" e execute "hp-setup" num terminal.'],
+  tr: ['Yazıcıyı USB veya ağ üzerinden bağla.', 'Ayarlar › Yazıcılar (veya localhost:631 adresindeki CUPS sayfası) üzerinden ekle. Genelde kendiliğinden bulunur.', 'Bulunmazsa "hplip" paketini kur ve terminalde "hp-setup" çalıştır.'],
+};
+
+const pluginSteps: Localized<string[]> = {
+  en: ['Install the "hplip" package from your distribution.', 'Run "hp-plugin" in a terminal and accept HP\'s licence to download the plug-in.', 'Run "hp-setup" (or add the printer under Settings › Printers).'],
+  de: ['Installiere das Paket „hplip“ deiner Distribution.', 'Führe im Terminal „hp-plugin“ aus und akzeptiere HPs Lizenz, um das Plug-in herunterzuladen.', 'Führe „hp-setup“ aus (oder füge den Drucker unter Einstellungen › Drucker hinzu).'],
+  fr: ['Installez le paquet « hplip » de votre distribution.', "Lancez « hp-plugin » dans un terminal et acceptez la licence HP pour télécharger le plug-in.", "Lancez « hp-setup » (ou ajoutez l'imprimante dans Paramètres › Imprimantes)."],
+  es: ['Instala el paquete «hplip» de tu distribución.', 'Ejecuta «hp-plugin» en una terminal y acepta la licencia de HP para descargar el complemento.', 'Ejecuta «hp-setup» (o añade la impresora en Configuración › Impresoras).'],
+  it: ['Installa il pacchetto "hplip" della tua distribuzione.', 'Esegui "hp-plugin" in un terminale e accetta la licenza HP per scaricare il plug-in.', 'Esegui "hp-setup" (oppure aggiungi la stampante in Impostazioni › Stampanti).'],
+  ja: ['ディストリビューションの「hplip」パッケージをインストールします。', '端末で「hp-plugin」を実行し、HP のライセンスに同意してプラグインをダウンロードします。', '「hp-setup」を実行します（または 設定 › プリンター から追加します）。'],
+  nl: ['Installeer het pakket "hplip" van je distributie.', 'Voer "hp-plugin" uit in een terminal en accepteer HP\'s licentie om de plug-in te downloaden.', 'Voer "hp-setup" uit (of voeg de printer toe via Instellingen › Printers).'],
+  pt: ['Instale o pacote "hplip" da sua distribuição.', 'Execute "hp-plugin" num terminal e aceite a licença da HP para transferir o plug-in.', 'Execute "hp-setup" (ou adicione a impressora em Definições › Impressoras).'],
+  tr: ['Dağıtımının "hplip" paketini kur.', 'Terminalde "hp-plugin" çalıştır ve eklentiyi indirmek için HP lisansını kabul et.', '"hp-setup" çalıştır (veya yazıcıyı Ayarlar › Yazıcılar üzerinden ekle).'],
+};
+
+/** Linux report from HP's own HPLIP device list. plugin: 0 none, 1 required, 2 optional. */
+export function hplipLinux(plugin: 0 | 1 | 2, scans = false): Report {
+  const source = { label: HPLIP_LABEL, url: HPLIP_URL };
+  if (plugin === 1) {
+    return {
+      system: 'linux', status: 'workaround',
+      summary: {
+        en: `HP's Linux driver (HPLIP) supports ${scans ? 'printing and scanning' : 'it'}, but it needs HP's closed-source plug-in, which you install once with "hp-plugin".`,
+        de: `HPs Linux-Treiber (HPLIP) unterstützt ${scans ? 'Drucken und Scannen' : 'ihn'}, braucht aber HPs proprietäres Plug-in, das du einmalig mit „hp-plugin“ installierst.`,
+        fr: `Le pilote Linux de HP (HPLIP) prend en charge ${scans ? "l'impression et la numérisation" : 'ce modèle'}, mais il faut le plug-in propriétaire de HP, à installer une fois avec « hp-plugin ».`,
+        es: `El controlador de Linux de HP (HPLIP) admite ${scans ? 'impresión y escaneo' : 'este modelo'}, pero necesita el complemento privativo de HP, que se instala una vez con «hp-plugin».`,
+        it: `Il driver Linux di HP (HPLIP) supporta ${scans ? 'stampa e scansione' : 'questo modello'}, ma richiede il plug-in proprietario di HP, da installare una volta con "hp-plugin".`,
+        ja: `HP の Linux ドライバー（HPLIP）で${scans ? '印刷とスキャン' : '使用'}できますが、HP のプロプライエタリなプラグインが必要です。「hp-plugin」で一度だけインストールします。`,
+        nl: `HP's Linux-driver (HPLIP) ondersteunt ${scans ? 'printen en scannen' : 'dit model'}, maar heeft HP's gesloten plug-in nodig, die je eenmalig installeert met "hp-plugin".`,
+        pt: `O driver Linux da HP (HPLIP) suporta ${scans ? 'impressão e digitalização' : 'este modelo'}, mas precisa do plug-in proprietário da HP, instalado uma vez com "hp-plugin".`,
+        tr: `HP'nin Linux sürücüsü (HPLIP) ${scans ? 'yazdırma ve taramayı' : 'bu modeli'} destekliyor; ancak bir kez "hp-plugin" ile kurulan, HP'nin kapalı kaynak eklentisi gerekiyor.`,
+      },
+      steps: pluginSteps, source,
+    };
+  }
+  return {
+    system: 'linux', status: 'works',
+    summary: {
+      en: `Supported by HP's own Linux driver (HPLIP), which ships with most distributions${scans ? ', for both printing and scanning' : ''}. It usually works as soon as it is connected.`,
+      de: `Wird von HPs eigenem Linux-Treiber (HPLIP) unterstützt, der in den meisten Distributionen enthalten ist${scans ? ' – Drucken und Scannen' : ''}. Meist funktioniert er sofort nach dem Anschließen.`,
+      fr: `Pris en charge par le pilote Linux de HP (HPLIP), inclus dans la plupart des distributions${scans ? ', pour l\'impression et la numérisation' : ''}. En général, elle fonctionne dès le branchement.`,
+      es: `Compatible con el controlador de Linux de HP (HPLIP), incluido en la mayoría de distribuciones${scans ? ', para imprimir y escanear' : ''}. Suele funcionar nada más conectarla.`,
+      it: `Supportata dal driver Linux di HP (HPLIP), incluso nella maggior parte delle distribuzioni${scans ? ', sia per la stampa sia per la scansione' : ''}. Di solito funziona appena collegata.`,
+      ja: `ほとんどのディストリビューションに含まれる HP 純正の Linux ドライバー（HPLIP）で対応しています${scans ? '（印刷・スキャンとも）' : ''}。通常は接続するだけで使えます。`,
+      nl: `Ondersteund door HP's eigen Linux-driver (HPLIP), die bij de meeste distributies zit${scans ? ', voor printen én scannen' : ''}. Meestal werkt hij zodra hij is aangesloten.`,
+      pt: `Suportada pelo driver Linux da própria HP (HPLIP), incluído na maioria das distribuições${scans ? ', para imprimir e digitalizar' : ''}. Normalmente funciona assim que é ligada.`,
+      tr: `Çoğu dağıtımda hazır gelen, HP'nin kendi Linux sürücüsü (HPLIP) tarafından destekleniyor${scans ? '; hem yazdırma hem tarama' : ''}. Genelde bağlar bağlamaz çalışıyor.`,
+    },
+    steps: hplipSteps, source,
+  };
+}
+
+/** Linux report from the brlaser driver's list of confirmed Brother lasers. */
+export function brlaserLinux(): Report {
+  return {
+    system: 'linux', status: 'works',
+    summary: {
+      en: 'Reported to work with the open-source brlaser driver, packaged as "printer-driver-brlaser" in Debian, Ubuntu, openSUSE, Arch and others.',
+      de: 'Funktioniert laut Bericht mit dem Open-Source-Treiber brlaser, als „printer-driver-brlaser“ in Debian, Ubuntu, openSUSE, Arch und anderen enthalten.',
+      fr: 'Fonctionne selon les retours avec le pilote libre brlaser, empaqueté sous « printer-driver-brlaser » dans Debian, Ubuntu, openSUSE, Arch et d\'autres.',
+      es: 'Funciona, según los informes, con el controlador libre brlaser, empaquetado como «printer-driver-brlaser» en Debian, Ubuntu, openSUSE, Arch y otras.',
+      it: 'Segnalata come funzionante con il driver open source brlaser, disponibile come "printer-driver-brlaser" in Debian, Ubuntu, openSUSE, Arch e altre.',
+      ja: 'オープンソースの brlaser ドライバーで動作すると報告されています。Debian、Ubuntu、openSUSE、Arch などで「printer-driver-brlaser」として提供されています。',
+      nl: 'Werkt volgens meldingen met de opensource-driver brlaser, als "printer-driver-brlaser" beschikbaar in Debian, Ubuntu, openSUSE, Arch en andere.',
+      pt: 'Funciona, segundo relatos, com o driver livre brlaser, disponível como "printer-driver-brlaser" no Debian, Ubuntu, openSUSE, Arch e outros.',
+      tr: 'Açık kaynak brlaser sürücüsüyle çalıştığı bildirilmiş; Debian, Ubuntu, openSUSE, Arch ve diğerlerinde "printer-driver-brlaser" paketi olarak geliyor.',
+    },
+    steps: {
+      en: ['Install the "printer-driver-brlaser" package (and Ghostscript, if it is not already installed).', 'Add the printer in Settings › Printers or CUPS and pick the model entry marked "brlaser".'],
+      de: ['Installiere das Paket „printer-driver-brlaser“ (und Ghostscript, falls nicht vorhanden).', 'Füge den Drucker unter Einstellungen › Drucker oder in CUPS hinzu und wähle den Modelleintrag mit „brlaser“.'],
+      fr: ['Installez le paquet « printer-driver-brlaser » (et Ghostscript s\'il manque).', "Ajoutez l'imprimante dans Paramètres › Imprimantes ou CUPS et choisissez l'entrée marquée « brlaser »."],
+      es: ['Instala el paquete «printer-driver-brlaser» (y Ghostscript si no lo tienes).', 'Añade la impresora en Configuración › Impresoras o en CUPS y elige el modelo marcado con «brlaser».'],
+      it: ['Installa il pacchetto "printer-driver-brlaser" (e Ghostscript, se manca).', 'Aggiungi la stampante in Impostazioni › Stampanti o in CUPS e scegli la voce del modello con "brlaser".'],
+      ja: ['「printer-driver-brlaser」パッケージ（未導入なら Ghostscript も）をインストールします。', '設定 › プリンターまたは CUPS でプリンターを追加し、「brlaser」と書かれた機種を選びます。'],
+      nl: ['Installeer het pakket "printer-driver-brlaser" (en Ghostscript als dat ontbreekt).', 'Voeg de printer toe via Instellingen › Printers of CUPS en kies het model met "brlaser".'],
+      pt: ['Instale o pacote "printer-driver-brlaser" (e o Ghostscript, se faltar).', 'Adicione a impressora em Definições › Impressoras ou no CUPS e escolha o modelo marcado com "brlaser".'],
+      tr: ['"printer-driver-brlaser" paketini kur (yoksa Ghostscript\'i de).', 'Yazıcıyı Ayarlar › Yazıcılar veya CUPS üzerinden ekle ve "brlaser" yazan model girişini seç.'],
+    },
+    source: { label: 'brlaser (Brother laser driver): supported printers', url: 'https://github.com/pdewacht/brlaser' },
+  };
+}
