@@ -2,30 +2,89 @@
 import Base from '../layouts/Base.astro';
 import type { Lang } from '../config';
 import { localePath, t } from '../lib/i18n';
+
 interface Props { lang: Lang; page: 'about' | 'privacy' | 'imprint' }
 const { lang, page } = Astro.props;
 const title = t(lang, `${page}.title`);
+
+// Legal texts exist in English and German. Other languages show the English text.
+const legalLang = lang === 'de' ? 'de' : 'en';
+const OWNER = 'Rıdvan Ekinci';
+const ADDRESS_EN = ['Virmalise 9', 'Tallinn', 'Estonia'];
+const ADDRESS_DE = ['Virmalise 9', 'Tallinn', 'Estland'];
+const EMAIL = 'ridvanekinci9292@gmail.com';
+const UPDATED = { en: '10 December 2026', de: '10. Dezember 2026' };
 ---
 <Base lang={lang} path={`/${page}/`} title={`${title} – CompatCheck`} description={t(lang, 'meta.home.desc')} noindex={page !== 'about'}>
   <div class="wrap page">
     <nav class="crumbs" aria-label="Breadcrumb"><a href={localePath(lang, '/')}>{t(lang, 'crumb.home')}</a><span aria-hidden="true">/</span><span aria-current="page">{title}</span></nav>
     <h1>{title}</h1>
+
     {page === 'about' && <p class="body">{t(lang, 'about.body')}</p>}
-    {page === 'privacy' && (
+
+    {page === 'imprint' && legalLang === 'en' && (
       <div class="body" lang="en">
-        <p><strong>[DRAFT – review before launch]</strong></p>
-        <p>CompatCheck is a static website. We do not use cookies for tracking and we do not sell personal data.</p>
-        <p>Your theme choice (light or dark) is stored only in your browser (local storage) and never sent to us.</p>
-        <p>If you send a report, we store only the device details you enter (brand, model, system, status, steps and an optional source link). We do not ask for your name or email address. Reports are reviewed before anything is published.</p>
-        <p>Our hosting provider processes technical data (such as IP addresses) in server logs to deliver the site securely.</p>
-        <p>Contact: [YOUR EMAIL]</p>
+        <h2>Provider of this website</h2>
+        <p>{OWNER}<br />{ADDRESS_EN.map((l) => <>{l}<br /></>)}</p>
+        <h2>Contact</h2>
+        <p>Email: <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+        <h2>Responsible for content</h2>
+        <p>{OWNER}, address as above.</p>
+        <h2>Liability for content and links</h2>
+        <p>The information on this website is collected from users and public sources and is provided without warranty. We check reports before publishing them but cannot guarantee that they are complete, correct or up to date. External websites we link to are the responsibility of their operators. Always download drivers and software from the manufacturer's official website.</p>
+        <p>Product and brand names are trademarks of their respective owners. CompatCheck is not affiliated with any manufacturer.</p>
       </div>
     )}
-    {page === 'imprint' && (
+    {page === 'imprint' && legalLang === 'de' && (
+      <div class="body" lang="de">
+        <h2>Anbieter dieser Website</h2>
+        <p>{OWNER}<br />{ADDRESS_DE.map((l) => <>{l}<br /></>)}</p>
+        <h2>Kontakt</h2>
+        <p>E-Mail: <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+        <h2>Verantwortlich für den Inhalt</h2>
+        <p>{OWNER}, Anschrift wie oben.</p>
+        <h2>Haftung für Inhalte und Links</h2>
+        <p>Die Informationen auf dieser Website stammen von Nutzern und aus öffentlichen Quellen und werden ohne Gewähr bereitgestellt. Wir prüfen Berichte vor der Veröffentlichung, können aber nicht garantieren, dass sie vollständig, richtig und aktuell sind. Für verlinkte externe Websites sind ausschließlich deren Betreiber verantwortlich. Lade Treiber und Software immer von der offiziellen Website des Herstellers herunter.</p>
+        <p>Produkt- und Markennamen sind Marken ihrer jeweiligen Inhaber. CompatCheck steht in keiner Verbindung zu einem Hersteller.</p>
+      </div>
+    )}
+
+    {page === 'privacy' && legalLang === 'en' && (
       <div class="body" lang="en">
-        <p><strong>[DRAFT – fill in before launch]</strong></p>
-        <p>Responsible for this website:<br />[YOUR FULL NAME]<br />[STREET AND NUMBER]<br />[POSTCODE, CITY, COUNTRY]</p>
-        <p>Email: [YOUR EMAIL]</p>
+        <p class="faint">Last updated: {UPDATED.en}</p>
+        <h2>1. Who is responsible</h2>
+        <p>The controller for data processing on this website is {OWNER}, {ADDRESS_EN.join(', ')}. Email: <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</p>
+        <h2>2. What we do not do</h2>
+        <p>We do not use tracking cookies, analytics, advertising trackers or social media plugins. We do not sell personal data. Fonts are served from our own website, not from third-party font services.</p>
+        <h2>3. Hosting and server logs</h2>
+        <p>This website is hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA. When you visit the site, Vercel processes technical data such as your IP address, the page requested, date and time, and browser information in order to deliver the site and keep it secure (legal basis: Art. 6(1)(f) GDPR, our legitimate interest in operating a secure website). Data may be processed in the USA; Vercel is certified under the EU–US Data Privacy Framework.</p>
+        <h2>4. "Share your experience" form</h2>
+        <p>If you use the form, we receive the device details you enter: brand, model, device type, system, whether it works, the steps you describe and an optional source link. We do not ask for your name or email address; please do not enter personal information in the text field. Your submission is stored as an issue in our GitHub repository (GitHub Inc., USA), where we review it before adding anything to the website. Note that this repository may be publicly visible. Legal basis: Art. 6(1)(f) GDPR (our legitimate interest in collecting compatibility information). Submissions are kept for as long as the information is useful for the website; you can ask us to delete yours at any time.</p>
+        <h2>5. Data stored in your browser</h2>
+        <p>If you switch between the light and dark theme, your choice is saved in your browser's local storage. It never leaves your device and you can delete it by clearing your browser data.</p>
+        <h2>6. Your rights</h2>
+        <p>Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability and to object to processing. To use these rights, email us. You also have the right to lodge a complaint with a supervisory authority, for example the Estonian Data Protection Inspectorate (Andmekaitse Inspektsioon, <a href="https://www.aki.ee" rel="noopener" target="_blank">www.aki.ee</a>) or the authority in your own country.</p>
+        <h2>7. Changes</h2>
+        <p>We will update this policy if the website changes, for example if we add advertising. The date above shows the latest version.</p>
+      </div>
+    )}
+    {page === 'privacy' && legalLang === 'de' && (
+      <div class="body" lang="de">
+        <p class="faint">Stand: {UPDATED.de}</p>
+        <h2>1. Verantwortlicher</h2>
+        <p>Verantwortlich für die Datenverarbeitung auf dieser Website ist {OWNER}, {ADDRESS_DE.join(', ')}. E-Mail: <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</p>
+        <h2>2. Was wir nicht tun</h2>
+        <p>Wir verwenden keine Tracking-Cookies, keine Analysedienste, keine Werbe-Tracker und keine Social-Media-Plugins. Wir verkaufen keine personenbezogenen Daten. Schriftarten werden von unserer eigenen Website geladen, nicht von externen Schriftdiensten.</p>
+        <h2>3. Hosting und Server-Logs</h2>
+        <p>Diese Website wird von Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA, gehostet. Beim Besuch verarbeitet Vercel technische Daten wie IP-Adresse, aufgerufene Seite, Datum und Uhrzeit sowie Browserinformationen, um die Website auszuliefern und abzusichern (Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO, unser berechtigtes Interesse am sicheren Betrieb). Daten können in den USA verarbeitet werden; Vercel ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
+        <h2>4. Formular „Erfahrung teilen"</h2>
+        <p>Wenn du das Formular nutzt, erhalten wir die von dir eingegebenen Gerätedaten: Marke, Modell, Gerätetyp, System, ob es funktioniert, die beschriebenen Schritte und optional einen Quell-Link. Wir fragen weder nach deinem Namen noch nach deiner E-Mail-Adresse; bitte gib im Textfeld keine personenbezogenen Daten ein. Deine Eingabe wird als Issue in unserem GitHub-Repository (GitHub Inc., USA) gespeichert und dort geprüft, bevor etwas auf der Website erscheint. Dieses Repository kann öffentlich einsehbar sein. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Sammlung von Kompatibilitätsinformationen). Einsendungen werden gespeichert, solange sie für die Website nützlich sind; auf Wunsch löschen wir deine jederzeit.</p>
+        <h2>5. Daten in deinem Browser</h2>
+        <p>Wenn du zwischen hellem und dunklem Design wechselst, wird deine Wahl im lokalen Speicher deines Browsers abgelegt. Sie verlässt dein Gerät nie und lässt sich durch Löschen der Browserdaten entfernen.</p>
+        <h2>6. Deine Rechte</h2>
+        <p>Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Schreib uns dazu eine E-Mail. Außerdem kannst du dich bei einer Aufsichtsbehörde beschweren, zum Beispiel bei der estnischen Datenschutzbehörde (Andmekaitse Inspektsioon, <a href="https://www.aki.ee" rel="noopener" target="_blank">www.aki.ee</a>) oder bei der Behörde in deinem Land.</p>
+        <h2>7. Änderungen</h2>
+        <p>Wir passen diese Erklärung an, wenn sich die Website ändert, zum Beispiel wenn wir Werbung einbinden. Das Datum oben zeigt die aktuelle Fassung.</p>
       </div>
     )}
   </div>
@@ -33,5 +92,6 @@ const title = t(lang, `${page}.title`);
 <style>
   .page { max-width: 760px; display: flex; flex-direction: column; gap: 16px; }
   h1 { font-size: clamp(30px, 4vw, 40px); padding-top: 8px; }
-  .body { display: flex; flex-direction: column; gap: 14px; font-size: 17px; color: var(--ink-2); }
+  .body { display: flex; flex-direction: column; gap: 14px; font-size: 16px; color: var(--ink-2); }
+  .body h2 { font-size: 19px; font-weight: 600; color: var(--ink); margin-top: 10px; }
 </style>

@@ -41,6 +41,6 @@ npm run preview  # üretilen siteyi yerelde aç
 
 ## Yayından önce yapılacaklar / Before launch
 
-- [ ] `src/views/TextPage.astro` içindeki Impressum ve gizlilik metinlerinde `[YOUR …]` alanlarını doldur.
+- [x] Impressum ve gizlilik metinleri dolduruldu (posta kodu eklenebilir).
 - [x] Rapor formu GitHub Issues'a bağlı (`GITHUB_TOKEN` Vercel'de tanımlı olmalı).
 - [ ] Google Search Console'a siteyi ekle ve `https://compatcheck.com/sitemap.xml` adresini gönder.
