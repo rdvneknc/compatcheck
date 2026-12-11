@@ -94,3 +94,26 @@ New reports for existing devices:
 Checked but left out (no confirmed outcome): Canon PIXMA MG3520 (macOS Sonoma), PIXMA MX492 (macOS Sequoia), PIXMA MP280 (Win 11), imageCLASS LBP6030w (Win 11), Samsung ML-2165W/ML-2525W/M2070W (Win 11), HP LaserJet 1010/P2055/M1319f/M1536dnf, DeskJet F2480/2131/2134 (Win 11), Brother HL-2270DW (Win 11 ARM), Epson V700/1640SU (macOS).
 
 User reports: no new open issues (only #1, already processed).
+
+## 2026-12-11 (run 2026-12-11f)
+
+New devices (file: src/data/devices-2026-12-11f.ts):
+- Canon PIXMA iP2770 / iP2772 — Windows 11: works (Canon driver 2.56c added Windows 11) — https://asia.canon/en/support/0100460201?model=4103B
+- Canon PIXMA iP2770 / iP2772 — macOS: works (Canon CUPS driver, macOS 14/15/26) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice?page=1
+
+New reports for existing devices:
+- HP ENVY 4500 — Windows 11: works (clean reinstall of full HP driver, accepted solution) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Envy-4500-not-working-with-Windows-11/m-p/8532530
+- HP ENVY 4500 — macOS: partial (Sonoma prints, no HP scan software) — https://h30434.www3.hp.com/t5/Notebook-Software-and-How-To-Questions/HP-Envy-4500-scan-for-Mac/m-p/8895300
+- HP LaserJet Pro MFP M125nw — Windows 11: works (HP agent, Full Feature Software) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Software-for-Windows-11-Home/m-p/9107844
+- HP ScanJet G4050 — Windows 11: partial (HP: unsupported; basic scan via Devices and Printers) — https://www.elevenforum.com/t/how-to-install-hp-scanjet-g4050-on-windows-11.5658
+- HP LaserJet P2015 — Windows 11: workaround (UPD PCL 6 v6.3.0.21179) — https://h30434.www3.hp.com/t5/LaserJet-Printing/PCL-XL-errors-with-new-UPD-drivers-on-LaserJet-P2015dn/m-p/9608728
+- HP LaserJet Pro CP1025nw — macOS: broken (drivers only up to macOS 12) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Cannot-setup-LasterJet-CP1025nw-printer-on-MacOS-Ventura-13/td-p/8525080
+- Brother DCP-L2540DW — Windows 11: works; macOS: works (Brother OS list up to macOS 26) — https://support.brother.com/g/b/oslist.aspx?c=us&lang=en&prod=dcpl2540dw_us_as
+- Brother MFC-L2710DW — macOS: works (Brother OS list macOS 13–27) — https://support.brother.com/g/b/oslist.aspx?c=us&lang=en&prod=mfcl2710dw_us_eu_as
+- Brother DCP-7065DN — Windows 11: works; macOS: broken (Mac support ends at 10.15) — https://support.brother.com/g/b/oslist.aspx?c=us&lang=en&prod=dcp7065dn_all
+- Brother MFC-7360N — macOS: broken (Mac support ends at 10.15) — https://support.brother.com/g/b/oslist.aspx?c=us&lang=en&prod=mfc7360n_all
+- Epson Perfection V700 Photo, V750 Photo, V800 Photo, V850 Pro — Windows 11: works (Epson official Windows 11 support list) — https://download.epson.com.sg/generic_brochures/Windows_11.pdf
+
+Checked but left out (no confirmed outcome): HP LaserJet 1022n, DeskJet 2130/1510, ScanJet G2410/G3010, OfficeJet 6500 E710, M26nw (macOS), CP1025nw (Win 11); Brother HL-2140/MFC-7840W (Win 11), HL-L2340D/L2360D; Canon CanoScan LiDE 400 (macOS Sequoia, conflicting reports), 8800F, 5600F; Epson Perfection 1650/2480; Samsung M2020/SCX-3405.
+
+User reports: no new open issues (only #1, already processed).
