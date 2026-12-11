@@ -54,3 +54,22 @@ New reports for existing devices:
 - Canon CanoScan LiDE 220 — macOS: works (IJ Scan Utility2 2.4.1) — https://community.usa.canon.com/t5/Printer-Software-Networking/IJ-Scan-Utility2-not-working-after-upgrading-to-Mac-OS-Sonoma-14/td-p/438955
 
 User reports: no new open issues (only #1, already processed).
+
+## 2026-12-11 (run 2026-12-11d)
+
+New devices (file: src/data/devices-2026-12-11d.ts):
+- Canon imageCLASS MF4890dw — Windows 11: workaround (printer troubleshooter + reboot, or search by IP) — https://community.usa.canon.com/t5/Printer-Software-Networking/Windows-11-driver-for-imageCLASS-MF4890dw-doesn-t-work/m-p/578589
+- Canon imageCLASS LBP6000 — Windows 11: workaround (clean reinstall, duplicate entries removed) — https://community.usa.canon.com/t5/Office-Printers/trouble-setting-up-LBP6000-on-a-new-laptop/m-p/425252
+- Canon PIXMA MG2522 — Windows 11: workaround (clean reinstall of MP Drivers 1.02) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/Windows-11-want-read-the-scanner-for-MG2522/m-p/372795
+- Canon PIXMA MG6220 — Windows 11: broken (Canon: not supported; scanning lost) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/MG6200-and-Windows-11/m-p/365199
+- HP LaserJet Pro P1102w — Windows 11: workaround (HPSetup.exe from HP package) — https://h30434.www3.hp.com/t5/Printers-Archive-Read-Only/Installing-LaserJet-P1102W-on-Windows-11/td-p/8606506
+- HP OfficeJet 4630 e-All-in-One — Windows 11: works (HP agent: compatible, Full Feature Software) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Is-the-Officejet-printer-4630-compatible-with-Windows-11/m-p/9523746
+- Epson Expression Premium XP-820 — macOS: workaround (Sequoia Local Network permission for Epson Scan 2) — https://discussions.apple.com/thread/255894451
+
+New reports for existing devices:
+- Canon CanoScan LiDE 120 — macOS: broken (Canon: not supported on macOS 15, last Ventura) — https://community.usa.canon.com/t5/Scanners/CanoScan-LiDE-120-Error-Code-15-230-0/m-p/521268
+- Canon CanoScan 9000F — Windows 11: workaround (VueScan / older driver) — https://community.usa.canon.com/t5/Scanners/CanoScan-9000F-and-Windows-11/m-p/553742
+
+Checked but left out (no confirmed outcome): Samsung Xpress M2070W (Win 11 scan, ARM), HP DeskJet 2540 (Win 11 scan), Canon PIXMA MG7520, Epson V700 (macOS), Brother DCP-7065DN (macOS).
+
+User reports: no new open issues (only #1, already processed).
