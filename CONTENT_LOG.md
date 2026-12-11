@@ -73,3 +73,24 @@ New reports for existing devices:
 Checked but left out (no confirmed outcome): Samsung Xpress M2070W (Win 11 scan, ARM), HP DeskJet 2540 (Win 11 scan), Canon PIXMA MG7520, Epson V700 (macOS), Brother DCP-7065DN (macOS).
 
 User reports: no new open issues (only #1, already processed).
+
+## 2026-12-11 (run 2026-12-11e)
+
+New devices (file: src/data/devices-2026-12-11e.ts):
+- Canon i-SENSYS LBP2900 / LBP2900B — macOS: broken (no Canon macOS driver; Windows/Linux only) — https://discussions.apple.com/thread/255000694
+- Canon imageCLASS LBP6200d — Windows 11: workaround (older Canon driver instead of Jan 2025 one) — https://community.usa.canon.com/t5/Printer-Software-Networking/imageCLASS-LBP6200d-Windows-11-driver-not-compatible/m-p/541210
+- Canon PIXMA MP240 — Windows 11: workaround (Windows 8.1 64-bit driver + MP Navigator EX + Store scanner app) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/PIXMA-MP240-will-no-longer-scan-after-upgrading-to-Windows-11/m-p/582122
+- Canon PIXMA MP250 — Windows 11: partial (Canon: not compatible; print + single-page scan via Windows driver) — https://community.usa.canon.com/t5/Printer-Software-Networking/Pixma-250-scanner/td-p/367284
+- Canon SELPHY CP1500 — Windows 11: partial (IPP class driver only Letter/grayscale) — https://learn.microsoft.com/en-us/answers/a/12363813
+- Samsung ML-3050ND — Windows 11: partial (generic PostScript by IP, no duplex) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Samsung-ML-3050ND-Drivers-on-Windows-11/td-p/8369060
+- Brother DCP-1512E — Windows 11: workaround (clean removal + 32-bit Win10 package for scanning) — https://forums.tomshardware.com/threads/brother-dcp-1512e-cant-use-scanner-on-win11.3878684
+
+New reports for existing devices:
+- HP LaserJet Professional M1132 MFP — Windows 11: partial (print/copy ok, scan hangs) — https://h30434.www3.hp.com/t5/Scanning-Faxing-Copying/Windows-11-and-M1132-scanner-not-working/td-p/8276972
+- HP LaserJet M1005 MFP — Windows 11: partial (print only) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/M1005-MFP-WIN11/m-p/9078494
+- Canon CanoScan LiDE 210 — Windows 11: workaround (Win10 scanner driver Ver.17.0.5) — https://community.usa.canon.com/t5/Scanners/canoscan-lide-210-and-Windows-11-does-not-see-scanner/td-p/431484
+- HP LaserJet Pro P1102w — macOS: partial (Sequoia, AirPrint without duplex) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/p1102w-no-drivers-for-macOS-Sequoia/m-p/9210949
+
+Checked but left out (no confirmed outcome): Canon PIXMA MG3520 (macOS Sonoma), PIXMA MX492 (macOS Sequoia), PIXMA MP280 (Win 11), imageCLASS LBP6030w (Win 11), Samsung ML-2165W/ML-2525W/M2070W (Win 11), HP LaserJet 1010/P2055/M1319f/M1536dnf, DeskJet F2480/2131/2134 (Win 11), Brother HL-2270DW (Win 11 ARM), Epson V700/1640SU (macOS).
+
+User reports: no new open issues (only #1, already processed).
