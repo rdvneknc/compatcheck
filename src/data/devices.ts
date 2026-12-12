@@ -14,6 +14,7 @@ import { run20261211c, run20261211cExtra } from './devices-2026-12-11c';
 import { run20261211d, run20261211dExtra } from './devices-2026-12-11d';
 import { run20261211e, run20261211eExtra } from './devices-2026-12-11e';
 import { run20261211f, run20261211fExtra } from './devices-2026-12-11f';
+import { run20261212a, run20261212aExtra } from './devices-2026-12-12a';
 import { avDevices } from './devices-av';
 
 export type Localized<T> = Partial<Record<Lang, T>> & { en: T };
@@ -275,8 +276,8 @@ const baseDevices: Device[] = [
   },
 ];
 
-export const devices: Device[] = [...baseDevices, ...moreDevices, ...batch2, ...run20261211a, ...run20261211b, ...run20261211c, ...run20261211d, ...run20261211e, ...run20261211f, ...avDevices].map((d) => {
-  const extra = [...(extraReports[d.slug] ?? []), ...(batch2Extra[d.slug] ?? []), ...(run20261211aExtra[d.slug] ?? []), ...(run20261211bExtra[d.slug] ?? []), ...(run20261211cExtra[d.slug] ?? []), ...(run20261211dExtra[d.slug] ?? []), ...(run20261211eExtra[d.slug] ?? []), ...(run20261211fExtra[d.slug] ?? [])];
+export const devices: Device[] = [...baseDevices, ...moreDevices, ...batch2, ...run20261211a, ...run20261211b, ...run20261211c, ...run20261211d, ...run20261211e, ...run20261211f, ...run20261212a, ...avDevices].map((d) => {
+  const extra = [...(extraReports[d.slug] ?? []), ...(batch2Extra[d.slug] ?? []), ...(run20261211aExtra[d.slug] ?? []), ...(run20261211bExtra[d.slug] ?? []), ...(run20261211cExtra[d.slug] ?? []), ...(run20261211dExtra[d.slug] ?? []), ...(run20261211eExtra[d.slug] ?? []), ...(run20261211fExtra[d.slug] ?? []), ...(run20261212aExtra[d.slug] ?? [])];
   return extra.length ? { ...d, reports: [...d.reports, ...extra] } : d;
 });
 

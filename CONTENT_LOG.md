@@ -117,3 +117,26 @@ New reports for existing devices:
 Checked but left out (no confirmed outcome): HP LaserJet 1022n, DeskJet 2130/1510, ScanJet G2410/G3010, OfficeJet 6500 E710, M26nw (macOS), CP1025nw (Win 11); Brother HL-2140/MFC-7840W (Win 11), HL-L2340D/L2360D; Canon CanoScan LiDE 400 (macOS Sequoia, conflicting reports), 8800F, 5600F; Epson Perfection 1650/2480; Samsung M2020/SCX-3405.
 
 User reports: no new open issues (only #1, already processed).
+
+## 2026-12-12 (run 2026-12-12a)
+
+New devices (file: src/data/devices-2026-12-12a.ts):
+- Epson L220, L360, L3110, L3150 — Windows 11: works (Epson official Windows 11 support list) — https://download.epson.com.sg/generic_brochures/Windows_11.pdf
+- PreSonus AudioBox USB 96, AudioBox iTwo — Windows 11: works (Universal Control 3.6+) — https://support.presonus.com/hc/en-us/articles/4404160624653-Windows-11-Compatibility-with-PreSonus-Products
+- PreSonus AudioBox USB 96, AudioBox iTwo — macOS: works (macOS 26 Tahoe list) — https://support.presonus.com/hc/en-us/articles/39570418779277-macOS-26-Tahoe-iOS-26-iPadOS-26-Compatibility-with-PreSonus-products
+- Steinberg UR22, UR22mkII — Windows 11: works (Yamaha Steinberg USB Driver 2.0.4) — https://www.steinberg.help/r/windows-11-product-compatibility
+- Steinberg UR22, UR22mkII — macOS: works (macOS 26 Tahoe, driver 3.1.7, native on Apple silicon) — https://www.steinberg.help/r/macos-tahoe-steinberg-product-compatibility
+
+New reports for existing devices:
+- Brother HL-L2300D — Windows 11: works; macOS: works (up to macOS 27) — https://support.brother.com/g/b/oslist.aspx?c=us&lang=en&prod=hll2300d_us_eu_as
+- Brother HL-1110 — Windows 11: works; macOS: works (up to macOS 26) — https://support.brother.com/g/b/oslist.aspx?c=gb&lang=en&prod=hl1110_us_eu_as
+- Brother DCP-1510 — Windows 11: works; macOS: works (up to macOS 26) — https://support.brother.com/g/b/oslist.aspx?branch=apweb&tabid=2&c=as_ot&lang=en&prod=dcp1510_eu_as
+- Brother DCP-7055 — Windows 11: works; macOS: broken (ends at 10.15) — https://support.brother.com/g/b/oslist.aspx?c=us_ot&lang=en&prod=dcp7055_all
+- Brother HL-2140 — macOS: broken (ends at 10.15) — https://support.brother.com/g/b/oslist.aspx?c=us&lang=en&prod=hl2140_all
+- Brother MFC-7840W — macOS: broken (ends at 10.15) — https://support.brother.com/g/b/oslist.aspx?c=us&lang=en&prod=mfc7840w_all
+- Canon CanoScan LiDE 400 — macOS: works (AirPrint on macOS 14/15/26 per Canon list) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice?page=1
+- Canon PIXMA MP250 — macOS: broken (Canon Mac drivers end at 10.12) — https://asia.canon/en/support/0100564901?model=PIXMA+MP258
+
+Checked but left out (no confirmed outcome): Brother HL-2140 / MFC-7840W on Windows 11 (not on Brother's list, but no report of failure either); Behringer UMC202HD/UMC404HD (Win 11 threads without a fix); Razer Kiyo (macOS, unanswered); HP DeskJet 2540 (Win 11), LaserJet 1020 / P1102 (macOS Sequoia, only unconfirmed installer hacks); Epson L3110/L3152 (macOS, no confirmed fix); Canon MP240/MP480/MX452/MG2540S etc. (not on Canon Asia's macOS list).
+
+User reports: #2 (Canon LiDE 20, Windows 11) skipped — relies on an unofficial self-built driver from a third-party GitHub repo, which the site does not point to; marked processed.
