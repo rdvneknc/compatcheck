@@ -43,7 +43,7 @@ const schema = [
     '@type': 'TechArticle',
     headline: title,
     inLanguage: lang,
-    about: { '@type': 'Product', name, brand: { '@type': 'Brand', name: device.brand } },
+    about: { '@type': 'Thing', name: `${name}`, description: `${device.brand} ${typeName}` },
     citation: device.reports.map((r) => r.source.url),
   },
 ];
