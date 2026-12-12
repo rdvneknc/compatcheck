@@ -140,3 +140,16 @@ New reports for existing devices:
 Checked but left out (no confirmed outcome): Brother HL-2140 / MFC-7840W on Windows 11 (not on Brother's list, but no report of failure either); Behringer UMC202HD/UMC404HD (Win 11 threads without a fix); Razer Kiyo (macOS, unanswered); HP DeskJet 2540 (Win 11), LaserJet 1020 / P1102 (macOS Sequoia, only unconfirmed installer hacks); Epson L3110/L3152 (macOS, no confirmed fix); Canon MP240/MP480/MX452/MG2540S etc. (not on Canon Asia's macOS list).
 
 User reports: #2 (Canon LiDE 20, Windows 11) skipped — relies on an unofficial self-built driver from a third-party GitHub repo, which the site does not point to; marked processed.
+
+## 2026-12-13 (run 2026-12-13a)
+
+New devices (file: src/data/devices-2026-12-13a.ts):
+- Epson WorkForce WF-2630, WF-2650, WF-3620, WF-7610, Expression Home XP-400 — Windows 11: works (Epson official Windows 11 support list) — https://download.epson.com.sg/generic_brochures/Windows_11.pdf
+- Epson Perfection V39, V33 — Windows 11: works (same list) — https://download.epson.com.sg/generic_brochures/Windows_11.pdf
+- Focusrite Scarlett 2i2 (3rd Gen), Scarlett Solo (3rd Gen) — Windows 11: works — https://support.focusrite.com/hc/ja-jp/articles/4403683106066 ; macOS: works (Tahoe/Sequoia, Intel + Apple silicon) — https://support.focusrite.com/hc/en-gb/articles/12033372452754
+- Focusrite Saffire Pro 40 — Windows 11: broken (Saffire FireWire unsupported, development ended); macOS: broken (not compatible with Tahoe / Apple silicon) — same two Focusrite pages
+- Native Instruments Komplete Audio 6 MK2, Komplete Audio 2 — Windows 11: works — https://support.native-instruments.com/support/solutions/articles/69000879304-native-access-windows-11-compatibility-news ; macOS: works (Tahoe, native on Apple silicon) — https://support.native-instruments.com/support/solutions/articles/69000879296-compatibility-of-native-instruments-products-on-macos
+
+Checked but left out (no confirmed outcome): HP LaserJet 1022/1022n on Windows 11 (HP Community threads without a confirmed fix), Samsung ML-1610 / ML-2525W (Win 11, unresolved), Samsung CLP-360 (macOS Tahoe, unresolved), Brother MFC-9332CDW scanning on Tahoe (only untested suggestions), Canon PIXMA MX490 (Win 11, unanswered). Brother's Windows 11 / Tahoe support-statement pages could not be read (robots-blocked). NI Komplete Audio 6 MK1 (not in NI's macOS 26 table) and Saffire 6 USB (status depends on hardware revision) skipped.
+
+User reports: no new open issues (#1, #2 already processed).
