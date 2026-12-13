@@ -153,3 +153,18 @@ New devices (file: src/data/devices-2026-12-13a.ts):
 Checked but left out (no confirmed outcome): HP LaserJet 1022/1022n on Windows 11 (HP Community threads without a confirmed fix), Samsung ML-1610 / ML-2525W (Win 11, unresolved), Samsung CLP-360 (macOS Tahoe, unresolved), Brother MFC-9332CDW scanning on Tahoe (only untested suggestions), Canon PIXMA MX490 (Win 11, unanswered). Brother's Windows 11 / Tahoe support-statement pages could not be read (robots-blocked). NI Komplete Audio 6 MK1 (not in NI's macOS 26 table) and Saffire 6 USB (status depends on hardware revision) skipped.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-13 (run 2026-12-13b)
+
+New devices (file: src/data/devices-2026-12-13b.ts):
+- Epson L210, L355, L3210, L3250 — Windows 11: works (Epson official Windows 11 support list, ink-tank section) — https://download.epson.com.sg/generic_brochures/Windows_11.pdf
+- Canon PIXMA E410, E470 — macOS: works (CUPS driver on macOS 14/15/26) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice?page=1
+- Canon PIXMA G2010, G3010 — macOS: broken (marked Not Supported on macOS 14/15/26) — same Canon list
+- Elgato Facecam (webcam) — Windows 11: works — https://help.elgato.com/hc/en-us/articles/34707689669009-Elgato-Software-and-Windows-10-and-Windows-11-Support ; macOS: works (macOS 11+, Intel/Apple silicon) — https://help.elgato.com/hc/en-us/articles/4404226510733-Elgato-Facecam-Technical-Specifications
+- Elgato Cam Link 4K (first capture-card entry) — Windows 11: works; macOS: works (rev 1/2 High Sierra+, rev 3 Ventura+) — https://help.elgato.com/hc/en-us/articles/360028241671-Cam-Link-4K-System-Requirements
+- M-Audio AIR 192|4, M-Track 2x2 — Windows 11: works (latest driver) — https://support.m-audio.com/en/support/solutions/articles/69000810071-m-audio-windows-11-compatibility ; macOS: works (Tahoe, Intel + Apple silicon) — https://support.m-audio.com/en/support/solutions/articles/69000872803-m-audio-macos-26-tahoe-compatibility
+- M-Audio M-Track Solo — Windows 11: works (same M-Audio page)
+
+Checked but left out (no confirmed outcome): M-Track Solo/Duo on macOS Tahoe (M-Audio table entry ambiguous); Canon PIXMA MX360/MX340/MG3620 on Windows 11 (no confirmed result / threads unreadable); Canon MG2522, MX492, MG3620 etc. not on Canon Asia's macOS list; Brother HL-L2340D/L2360D/HL-2270DW Windows 11 (OS-list pages not reachable this run; HL-L2370DW system-requirements PDF predates Windows 11); HP Windows 11 printer lists (support.hp.com document not reachable).
+
+User reports: no new open issues (#1, #2 already processed).
