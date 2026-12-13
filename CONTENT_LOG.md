@@ -168,3 +168,23 @@ New devices (file: src/data/devices-2026-12-13b.ts):
 Checked but left out (no confirmed outcome): M-Track Solo/Duo on macOS Tahoe (M-Audio table entry ambiguous); Canon PIXMA MX360/MX340/MG3620 on Windows 11 (no confirmed result / threads unreadable); Canon MG2522, MX492, MG3620 etc. not on Canon Asia's macOS list; Brother HL-L2340D/L2360D/HL-2270DW Windows 11 (OS-list pages not reachable this run; HL-L2370DW system-requirements PDF predates Windows 11); HP Windows 11 printer lists (support.hp.com document not reachable).
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-13 (run 2026-12-13c)
+
+New devices (file: src/data/devices-2026-12-13c.ts):
+- Canon PIXMA MG2570, MG3070, PRO-100 — macOS: works (CUPS driver on macOS 14/15/26) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice?page=1
+- Canon PIXMA MG3570, iP2870 — macOS: broken (Not Supported on macOS 14/15/26) — same Canon list
+- Epson L380, L4150 — Windows 11: works (Epson official Windows 11 list, ink-tank section) — https://download.epson.com.sg/generic_brochures/Windows_11.pdf
+- Roland Rubix22, Rubix24 — Windows 11: works (Roland driver) — https://www.roland.com/us/support/support_news/25090811win1 ; macOS: works (built-in driver, Tahoe/Sequoia) — https://www.roland.com/us/support/support_news/25090811m1/
+- Roland QUAD-CAPTURE (UA-55) — Windows 11: works (driver auto-downloads); macOS: broken (no support listed for 14 or later) — https://www.roland.com/au/support/support_news/25090811m2
+- Roland DUO-CAPTURE EX (UA-22) — Windows 11: works — Roland Windows table
+- Roland UA-25EX — Windows 11: broken ("No", Windows 10 only) — Roland Windows table
+- Logitech C925e, C930e — Windows 11: works — https://hub.sync.logitech.com/zonewireless/post/logitech-business-personal-workspace-devices-compatible-with-windows-11-CT3WWkmyjw3ChCM ; macOS: works (UVC, macOS 10.7+) — https://hub.sync.logitech.com/c925e/post/compatibility-and-system-requirements-dndF6e9Q3kDqO6t
+
+New reports for existing devices:
+- HP DeskJet 2130 — Windows 11: workaround (full "Print and Scan Driver", OP confirmed) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Windows-11-OS-and-cannot-get-driver-for-HP-Deskjet-2132/m-p/8459794
+- Canon PIXMA MX922 — macOS: partial (prints, scanning unsupported on Sequoia per Canon expert) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/PIXMA-MX922-won-t-scan-on-macOS-15-1-1/td-p/518777
+
+Checked but left out (no confirmed outcome): HP LaserJet 1022n, OfficeJet 8600 (Win 11, no confirmed fix), HP DeskJet 2130 print failure thread (unanswered), Samsung SCX-4200 / ML-2510 (Win 11, unconfirmed), Canon MX492 scanning on Sequoia (no answer), Canon MX497 / MG5770 / E3170 (mixed macOS rows). Brother OS lists and support statements were not reachable (robots-blocked); Canon USA community/FAQ pages partly unreachable.
+
+User reports: no new open issues (#1, #2 already processed).

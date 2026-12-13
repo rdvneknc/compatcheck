@@ -6,8 +6,8 @@
 import type { Device, Localized, Report } from './devices';
 
 const INKJET_AIO: Localized<string> = { en: 'All-in-one', de: 'Multifunktionsgerät', fr: 'Multifonction', es: 'Multifunción', it: 'Multifunzione', ja: '複合機', nl: 'All-in-one', pt: 'Multifuncional', tr: 'Çok fonksiyonlu' };
-const AUDIO_KIND: Localized<string> = { en: 'USB audio interface', de: 'USB-Audiointerface', fr: 'Interface audio USB', es: 'Interfaz de audio USB', it: 'Interfaccia audio USB', ja: 'USB オーディオインターフェース', nl: 'USB-audio-interface', pt: 'Interface de áudio USB', tr: 'USB ses kartı' };
-const WEBCAM_KIND: Localized<string> = { en: 'USB webcam', de: 'USB-Webcam', fr: 'Webcam USB', es: 'Webcam USB', it: 'Webcam USB', ja: 'USB ウェブカメラ', nl: 'USB-webcam', pt: 'Webcam USB', tr: 'USB web kamerası' };
+export const AUDIO_KIND: Localized<string> = { en: 'USB audio interface', de: 'USB-Audiointerface', fr: 'Interface audio USB', es: 'Interfaz de audio USB', it: 'Interfaccia audio USB', ja: 'USB オーディオインターフェース', nl: 'USB-audio-interface', pt: 'Interface de áudio USB', tr: 'USB ses kartı' };
+export const WEBCAM_KIND: Localized<string> = { en: 'USB webcam', de: 'USB-Webcam', fr: 'Webcam USB', es: 'Webcam USB', it: 'Webcam USB', ja: 'USB ウェブカメラ', nl: 'USB-webcam', pt: 'Webcam USB', tr: 'USB web kamerası' };
 const CAPTURE_KIND: Localized<string> = { en: 'HDMI-to-USB capture device', de: 'HDMI-zu-USB-Capture-Gerät', fr: "Boîtier d'acquisition HDMI vers USB", es: 'Capturadora HDMI a USB', it: 'Dispositivo di acquisizione HDMI-USB', ja: 'HDMI-USB キャプチャーデバイス', nl: 'HDMI-naar-USB-capture-apparaat', pt: 'Dispositivo de captura HDMI para USB', tr: 'HDMI-USB yakalama cihazı' };
 
 // ---------------------------------------------------------------- Epson (official Windows 11 list)
@@ -32,7 +32,7 @@ function epsonInkTankW11(model: string): Report {
   };
 }
 
-function epsonInkTank(slug: string, model: string): Device {
+export function epsonInkTank(slug: string, model: string): Device {
   return { slug, type: 'printers', brand: 'Epson', model, kind: INKJET_AIO, reports: [epsonInkTankW11(model)] };
 }
 
@@ -40,7 +40,7 @@ function epsonInkTank(slug: string, model: string): Device {
 
 const CANON_MAC_SRC = { label: 'Canon Asia: macOS compatibility list for inkjet printers / scanners', url: 'https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice?page=1' };
 
-function canonMacCups(model: string): Report {
+export function canonMacCups(model: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {
@@ -59,7 +59,7 @@ function canonMacCups(model: string): Report {
   };
 }
 
-function canonMacUnsupported(model: string): Report {
+export function canonMacUnsupported(model: string): Report {
   return {
     system: 'macos', status: 'broken',
     summary: {
@@ -78,7 +78,7 @@ function canonMacUnsupported(model: string): Report {
   };
 }
 
-function canonPixma(slug: string, model: string, mac: Report): Device {
+export function canonPixma(slug: string, model: string, mac: Report): Device {
   return { slug, type: 'printers', brand: 'Canon', model, kind: INKJET_AIO, reports: [mac] };
 }
 
