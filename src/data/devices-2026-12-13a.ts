@@ -76,7 +76,7 @@ function scarlett3W11(model: string): Report {
   };
 }
 
-function scarlett3Mac(model: string): Report {
+export function scarlett3Mac(model: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {

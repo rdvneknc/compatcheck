@@ -201,3 +201,21 @@ New devices (file: src/data/devices-2026-12-14a.ts):
 Checked but left out (no confirmed outcome): HP LaserJet 1020 / 1020 Plus on Sequoia/Tahoe (Apple Community, unresolved), HP P1102 on Tahoe 26.2 (HP agent workaround, not confirmed), Samsung ML-2165W on Monterey (no answers), Behringer UM2 on Tahoe (no fix), Razer Kiyo on Mac (unit defective), Logitech C270/C615 Win 11 interference thread (no fix). Epson L120 is not on Epson's Windows 11 list. Brother OS-support pages still robots-blocked.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-14 (run 2026-12-14b)
+
+New devices (file: src/data/devices-2026-12-14b.ts):
+- Canon PIXMA MG2470, TS5070, iP7270 — macOS: works (CUPS driver on macOS 14/15/26) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice?page=1
+- Canon PIXMA MG2970, MG5470 — macOS: broken (Not Supported on macOS 14/15/26) — same Canon list
+- Focusrite Scarlett 6i6 (1st Gen) — Windows 11: works (24H2 Intel/AMD + ARM64) — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; macOS: works (Tahoe/Sequoia, Intel + Apple silicon) — https://support.focusrite.com/hc/en-gb/articles/12033372452754
+- Focusrite Forte — Windows 11: broken (unsupported, end of development) ; macOS: broken (not compatible with Tahoe/Sequoia) — same two Focusrite pages
+- PreSonus AudioBox 22VSL — Windows 11: works (Universal Control 3.6+, VSL discontinued) — https://support.presonus.com/hc/en-us/articles/4404160624653-Windows-11-Compatibility-with-PreSonus-Products ; macOS: partial (supported, but VSL software does not run on Tahoe) — https://support.presonus.com/hc/en-us/articles/39570418779277-macOS-26-Tahoe-iOS-26-iPadOS-26-Compatibility-with-PreSonus-products
+- Logitech BRIO (Brio 4K) — Windows 11: works — https://hub.sync.logitech.com/zonewireless/post/logitech-business-personal-workspace-devices-compatible-with-windows-11-CT3WWkmyjw3ChCM ; macOS: works (10.10+) — https://hub.sync.logitech.com/brio/post/system-requirements-and-video-collaboration-software-compatibility-RrNjN1qP8oD9fU4
+- Logitech C615 — Windows 11 + macOS (11/12 listed): works — https://support.logi.com/hc/en-us/articles/360023305914-Logitech-HD-Webcam-C615-Technical-Specifications
+
+New reports for existing devices:
+- HP LaserJet Professional P1102 — Windows 11: broken (HP software not supported on Windows 11, per HP Community expert) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Driver-windows-11-to-P1102/m-p/8232668
+
+Checked but left out: Canon MG2922 on Tahoe (only a guess in reply), HP DeskJet 2540 Win 11 (no confirmation), P1102W SmartInstall workaround on Microsoft Q&A (not confirmed by OP; P1102w already has a workaround report), M-Audio Tahoe table (unclear footnote), Audient Tahoe notice (no per-model list), Razer Kiyo (no official OS page found). Brother OS pages still robots-blocked.
+
+User reports: no new open issues (#1, #2 already processed).
