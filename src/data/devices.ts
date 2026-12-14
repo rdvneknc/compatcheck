@@ -18,6 +18,7 @@ import { run20261212a, run20261212aExtra } from './devices-2026-12-12a';
 import { run20261213a, run20261213aExtra } from './devices-2026-12-13a';
 import { run20261213b, run20261213bExtra } from './devices-2026-12-13b';
 import { run20261213c, run20261213cExtra } from './devices-2026-12-13c';
+import { run20261214a, run20261214aExtra } from './devices-2026-12-14a';
 import { avDevices } from './devices-av';
 
 export type Localized<T> = Partial<Record<Lang, T>> & { en: T };
@@ -279,8 +280,8 @@ const baseDevices: Device[] = [
   },
 ];
 
-export const devices: Device[] = [...baseDevices, ...moreDevices, ...batch2, ...run20261211a, ...run20261211b, ...run20261211c, ...run20261211d, ...run20261211e, ...run20261211f, ...run20261212a, ...run20261213a, ...run20261213b, ...run20261213c, ...avDevices].map((d) => {
-  const extra = [...(extraReports[d.slug] ?? []), ...(batch2Extra[d.slug] ?? []), ...(run20261211aExtra[d.slug] ?? []), ...(run20261211bExtra[d.slug] ?? []), ...(run20261211cExtra[d.slug] ?? []), ...(run20261211dExtra[d.slug] ?? []), ...(run20261211eExtra[d.slug] ?? []), ...(run20261211fExtra[d.slug] ?? []), ...(run20261212aExtra[d.slug] ?? []), ...(run20261213aExtra[d.slug] ?? []), ...(run20261213bExtra[d.slug] ?? []), ...(run20261213cExtra[d.slug] ?? [])];
+export const devices: Device[] = [...baseDevices, ...moreDevices, ...batch2, ...run20261211a, ...run20261211b, ...run20261211c, ...run20261211d, ...run20261211e, ...run20261211f, ...run20261212a, ...run20261213a, ...run20261213b, ...run20261213c, ...run20261214a, ...avDevices].map((d) => {
+  const extra = [...(extraReports[d.slug] ?? []), ...(batch2Extra[d.slug] ?? []), ...(run20261211aExtra[d.slug] ?? []), ...(run20261211bExtra[d.slug] ?? []), ...(run20261211cExtra[d.slug] ?? []), ...(run20261211dExtra[d.slug] ?? []), ...(run20261211eExtra[d.slug] ?? []), ...(run20261211fExtra[d.slug] ?? []), ...(run20261212aExtra[d.slug] ?? []), ...(run20261213aExtra[d.slug] ?? []), ...(run20261213bExtra[d.slug] ?? []), ...(run20261213cExtra[d.slug] ?? []), ...(run20261214aExtra[d.slug] ?? [])];
   return extra.length ? { ...d, reports: [...d.reports, ...extra] } : d;
 });
 

@@ -188,3 +188,16 @@ New reports for existing devices:
 Checked but left out (no confirmed outcome): HP LaserJet 1022n, OfficeJet 8600 (Win 11, no confirmed fix), HP DeskJet 2130 print failure thread (unanswered), Samsung SCX-4200 / ML-2510 (Win 11, unconfirmed), Canon MX492 scanning on Sequoia (no answer), Canon MX497 / MG5770 / E3170 (mixed macOS rows). Brother OS lists and support statements were not reachable (robots-blocked); Canon USA community/FAQ pages partly unreachable.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-14 (run 2026-12-14a)
+
+New devices (file: src/data/devices-2026-12-14a.ts):
+- Canon PIXMA G2000, G3000, MG3670 — macOS: works (CUPS driver on macOS 14/15/26) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice?page=1
+- Canon PIXMA G1010 — macOS: broken (Not Supported on macOS 14/15/26) — same Canon list
+- Epson L365, L565, L4160, L6170 — Windows 11: works (Epson official Windows 11 list, ink-tank section) — https://download.epson.com.sg/generic_brochures/Windows_11.pdf
+- HP LaserJet Pro P1106 — macOS: broken (Tahoe 26.2; HP's suggestions failed, 26.2 not listed as supported) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/HP-LaserJet-P1106-P1108-Driver-Compatibility-Issue-on-macOS/m-p/9583224
+- Steinberg UR12, UR22C, UR242, UR44 — Windows 11: works (versions 2.0.4 / 1.5.0 / 1.1.2 / 2.2.2) — https://helpcenter.steinberg.de/hc/en-us/articles/4407350910866-Windows-11-product-compatibility ; macOS 26 Tahoe: works (Intel + native Apple silicon; UR242/UR44 need USB Driver 3.1.7 over TOOLS) — https://helpcenter.steinberg.de/hc/en-us/articles/32601471585810-macOS-Tahoe-Steinberg-Product-Compatibility
+
+Checked but left out (no confirmed outcome): HP LaserJet 1020 / 1020 Plus on Sequoia/Tahoe (Apple Community, unresolved), HP P1102 on Tahoe 26.2 (HP agent workaround, not confirmed), Samsung ML-2165W on Monterey (no answers), Behringer UM2 on Tahoe (no fix), Razer Kiyo on Mac (unit defective), Logitech C270/C615 Win 11 interference thread (no fix). Epson L120 is not on Epson's Windows 11 list. Brother OS-support pages still robots-blocked.
+
+User reports: no new open issues (#1, #2 already processed).
