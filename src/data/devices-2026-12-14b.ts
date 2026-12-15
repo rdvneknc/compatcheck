@@ -17,7 +17,7 @@ const INKJET_PRINTER: Localized<string> = { en: 'Inkjet printer', de: 'Tintenstr
 const FOCUSRITE_WIN = { label: 'Focusrite: Windows compatibility', url: 'https://support.focusrite.com/hc/en-gb/articles/14369604878738' };
 const FOCUSRITE_MAC = { label: 'Focusrite: macOS compatibility', url: 'https://support.focusrite.com/hc/en-gb/articles/12033372452754' };
 
-function focusriteW11(model: string): Report {
+export function focusriteW11(model: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {

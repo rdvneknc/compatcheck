@@ -219,3 +219,25 @@ New reports for existing devices:
 Checked but left out: Canon MG2922 on Tahoe (only a guess in reply), HP DeskJet 2540 Win 11 (no confirmation), P1102W SmartInstall workaround on Microsoft Q&A (not confirmed by OP; P1102w already has a workaround report), M-Audio Tahoe table (unclear footnote), Audient Tahoe notice (no per-model list), Razer Kiyo (no official OS page found). Brother OS pages still robots-blocked.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-15 (run 2026-12-15a)
+
+New devices (file: src/data/devices-2026-12-15a.ts):
+- HP DeskJet F4180 — Windows 11: workaround (HP driver via Windows Update optional updates; printing only confirmed) — https://learn.microsoft.com/en-us/answers/a/7490975
+- Samsung Xpress M2070F — Windows 11 24H2: workaround (diagnostic utility from HP's support page, OP confirmed) — https://www.elevenforum.com/t/samsung-xpress-m2070f-printer.30594/latest
+- Brother HL-3140CW — Windows 11: workaround (driver reinstall fixed slow printing for OP; another user still slow in 2026-04) — https://learn.microsoft.com/en-us/answers/a/12132198
+- Canon imageCLASS LBP6030w — Windows 11: works (Canon support reply, UFRII LT 21.11) — https://community.usa.canon.com/t5/Office-Printers/is-imageCLASS-LBP6030w-compatible-with-windows-11-pro/m-p/440865
+- Epson LX-310, L5190 — Windows 11: works (Epson official list, SIDM / ink-tank sections) — https://download.epson.com.sg/generic_brochures/Windows_11.pdf
+- Canon PIXMA MP287 — macOS: works (CUPS driver on macOS 14/15/26) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice?page=1
+- Microsoft LifeCam Studio — Windows 11: workaround — https://learn.microsoft.com/en-us/answers/a/7993402
+- Microsoft LifeCam VX-3000 — Windows 11: workaround (Update Catalog Windows 7 x64 driver) — https://learn.microsoft.com/en-us/answers/a/6488905 ; contrary experience: https://learn.microsoft.com/en-us/answers/a/7225121
+- TASCAM US-2x2 — Windows 11 25H2: works — https://tascam.jp/int/magazines/detail/2522 ; macOS Tahoe: works — https://tascam.jp/int/magazines/detail/2479
+- Focusrite iTrack Solo, Saffire 6 USB (USB 2.0 version; USB 1.1 version differs, see summaries) — Windows 11 + macOS — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; https://support.focusrite.com/hc/en-gb/articles/12033372452754
+
+New reports for existing devices:
+- Canon CanoScan 8800F — Windows 11: workaround (Windows 7 software, install before connecting) — https://community.usa.canon.com/t5/Scanners/CanoScan-8800F-Trouble-installing-drivers-and-software/m-p/526285
+
+Checked but left out (no confirmed outcome): HP LaserJet 1010/1012/1022/1200/1320/P2055 on Windows 11, HP Officejet 4500, DeskJet F2480, Samsung M2020/ML-2165W, Canon MF3010 (scans but does not print, unanswered), CanoScan 8600F; HP P1102 on macOS (undated single post, modified Apple installer package); LifeCam VX-1000 (confirmed working, but steps only on a third-party page that was not read); Brother HL-2270DW on Windows 11 ARM (Xerox driver trick, ARM only). Elgato HD60 S page lists Windows 10 only. Brother OS lists still robots-blocked; discussions.apple.com threads redirect.
+Ideas for next runs: TASCAM US-4x4/US-16x08/US-1x2 (same TASCAM pages), Zoom U-22/U-44/UAC-2 (https://zoomcorp.com/en/jp/news/Windows11/ , https://zoomcorp.com/en/gb/news/macos_tahoe/), Focusrite Clarett USB.
+
+User reports: no new open issues (#1, #2 already processed).
