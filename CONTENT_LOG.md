@@ -241,3 +241,23 @@ Checked but left out (no confirmed outcome): HP LaserJet 1010/1012/1022/1200/132
 Ideas for next runs: TASCAM US-4x4/US-16x08/US-1x2 (same TASCAM pages), Zoom U-22/U-44/UAC-2 (https://zoomcorp.com/en/jp/news/Windows11/ , https://zoomcorp.com/en/gb/news/macos_tahoe/), Focusrite Clarett USB.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-15 (run 2026-12-15b)
+
+New devices (file: src/data/devices-2026-12-15b.ts):
+- Canon PIXMA MG6150 — Windows 11: workaround (clean reinstall of the Windows 10 driver, OP confirmed printing) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/Canon-MG6150-printer-won-t-run-on-new-Windows-11-laptop/td-p/446576
+- Canon PIXMA MG8120 — Windows 11: workaround (manual add + restart, OP printed a test page) — https://learn.microsoft.com/en-us/answers/questions/3859624/trouble-connecting-old-printer-to-new-pc
+- Canon PIXMA MG5250 — Windows 11: workaround (LPR port) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/MG5220-Driver-is-unavailable/m-p/360907
+- Canon PIXMA MX860 — Windows 11: workaround (Windows 8.1 x64 driver) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/PIXMA-MX860-and-Windows-11/m-p/458420
+- Canon PIXMA MP495 — Windows 11: workaround (manual add by IP) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/Canon-PIXMA-MP495-driver-cannot-be-installed-Windows-11/m-p/346398 ; partial (prints, scanner fails) — https://learn.microsoft.com/en-us/answers/questions/3830663/my-canon-pixma-mp495-scanner-no-longer-works-with
+- Epson Stylus Photo R300 — Windows 11: workaround (R320 entry from Windows Update list; single user) — https://learn.microsoft.com/en-us/answers/a/7416331
+- Epson Perfection V500 Photo — Windows 11: workaround (VueScan / Alt key) — https://www.photrio.com/forum/threads/help-with-epson-v500-and-windows-11-home.208702
+- Epson Perfection 3170 Photo — Windows 11: workaround (Vista 64-bit + TWAIN driver) — https://learn.microsoft.com/en-us/answers/a/7307621
+- TASCAM US-4x4, US-16x08 — Windows 11 25H2: works — https://tascam.com/us/learn/detail/93068 ; macOS 27: works — https://tascam.com/us/learn/detail/96181
+- Zoom U-22 — Windows 11: works — https://zoomcorp.com/en/gb/news/Windows11/ ; macOS Tahoe: works — https://zoomcorp.com/en/gb/news/macos_tahoe/
+- Microsoft Xbox 360 Wireless Receiver (first entry in Controllers) — Windows 11: workaround (USB selective suspend off, Insider build) — https://learn.microsoft.com/en-us/answers/questions/5947845/xbox-360-controllers-not-working-on-windows-11
+
+Checked but left out: HP LaserJet P2035n (fix used a driver from a third-party site), HP P1005 / Photosmart C4280 / OfficeJet J4580 / DeskJet F380 / LaserJet P2055dn (no confirmation from the asker), HP 1320 / 1606 / M1319f on macOS (unconfirmed), Samsung ML-1610 (unresolved), Epson Stylus C88+ (unresolved), Epson ES-400 (conflicting), Canon iP4850 (no fix), Behringer UMC202HD (no fix), Elgato HD60 X / HD60 S+ (pages list Windows 10 only). Canon MG5420 and iX6520: only a one-line mention. Canon MP550 and HP Photosmart C4780 threads could not be opened.
+Ideas for next runs: TASCAM US-1x2, Zoom U-24/U-44/UAC-2 (same pages); HP Photosmart C4780 thread 9711616 (marked solved).
+
+User reports: no new open issues (#1, #2 already processed).
