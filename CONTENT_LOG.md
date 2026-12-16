@@ -261,3 +261,29 @@ Checked but left out: HP LaserJet P2035n (fix used a driver from a third-party s
 Ideas for next runs: TASCAM US-1x2, Zoom U-24/U-44/UAC-2 (same pages); HP Photosmart C4780 thread 9711616 (marked solved).
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-16 (run 2026-12-16a)
+
+New devices (file: src/data/devices-2026-12-16a.ts):
+- Canon PIXMA MG7120 — Windows 11: workaround (Windows 10 driver package, OP confirmed) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/Couldn-t-get-Pixma-MG7120-working-on-new-laptop-under-Windows-11/td-p/404382
+- Canon PIXMA iP4820 — Windows 11: workaround (Windows 10 driver failed on one laptop, worked on another) — https://community.usa.canon.com/t5/Printer-Software-Networking/PIXMA-iP4820-Windows-11-Driver/m-p/440176
+- Canon PIXMA MX340 — Windows 11: workaround (Windows 10 driver, printing only) — https://community.usa.canon.com/t5/Desktop-Inkjet-Printers/MX340-and-Windows-11/m-p/357376
+- Canon PIXMA MP237 — macOS: works; PIXMA MG5670 — macOS: broken (not supported) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice
+- Epson Stylus Photo 1500W — Windows 11: workaround (reinstall from Epson's site) — https://learn.microsoft.com/en-us/answers/questions/4016089/epson78f216-(epson-stylus-photo-1500)-driver-is-un?forum=windows-all
+- Epson Perfection V550 Photo — Windows 11: workaround (Windows Scan app revived Epson Scan) — https://learn.microsoft.com/en-us/answers/questions/4006209/solution-for-epson-scanner-no-longer-works-after-w?page=5 ; unresolved cases: https://learn.microsoft.com/en-us/answers/questions/5849956/with-windows-11-the-epson-scan-application-associa
+- Brother MFC-9970CDW — Windows 11 24H2: workaround (re-pick scanner driver) — https://learn.microsoft.com/en-us/answers/questions/3931187/win-11-ver-24h2-causing-brother-scanning-driver-in
+- Samsung SCX-4623F — macOS 12 (M1): workaround (M288x Series entry; post date not visible) — https://forums.macrumors.com/threads/how-to-use-the-samsung-scx-4623-printer-scanner-or-other-older-ones-on-m1-macs-solved.2333396/
+- TASCAM US-1x2 — Windows 11 25H2: works — https://tascam.jp/int/magazines/detail/2522 ; macOS Tahoe: works — https://tascam.jp/int/magazines/detail/2479
+- Zoom UAC-2 — Windows 11: works — https://zoomcorp.com/en/us/news/Windows11 ; macOS Tahoe: works (Intel: class compliant switch ON) — https://zoomcorp.com/en/gb/news/macos_tahoe/
+- Focusrite Clarett USB — Windows 11 24H2: works — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; macOS 27/26/15: works — https://support.focusrite.com/hc/en-gb/articles/12033372452754-Focusrite-Compatibility-on-macOS
+- Logitech C310 — Windows 11: works (single user) — https://learn.microsoft.com/en-us/answers/questions/4173778/logitech-webcams-and-windows-11
+
+New reports for existing devices:
+- HP LaserJet Pro M1212nf MFP — macOS Tahoe: partial (AirPrint prints, scanner not detected) — https://h30434.www3.hp.com/t5/Scanning-Faxing-Copying/Scanning-with-an-HP-LaserJet-Pro-M1212nf-on-macOS-Tahoe-26/td-p/9633292
+- Brother MFC-7360N — Windows 11: workaround (printing; Memory Integrity blocks BrUsbSib.sys) — https://learn.microsoft.com/en-us/answers/questions/4333883/i-have-the-same-issue-as-described-in-installation
+- Brother MFC-L2710DW — Windows 11 24H2: workaround (scanner driver) — same thread as MFC-9970CDW
+
+Checked but left out (no confirmed outcome): HP LaserJet 1010 / 1012 / 1022, HP P2035 and P2055dn on macOS, CanoScan LiDE 200 and 5600F, Brother HL-2030, Samsung M2020 / ML-2165W on macOS, SCX-4200, M2870FW, Epson Stylus Pro 7600, Epson 4180, Logitech Orbit (only worked via a third-party driver pack). HP Photosmart C4780 / C4700, Canon iP2820 and MG5420 threads could not be opened.
+Ideas for next runs: Zoom U-24 / U-44 and TASCAM US-1x2HR (same pages), Focusrite Clarett Thunderbolt and Saffire Pro 24 (same Focusrite pages), Epson L360 on macOS Tahoe (MacRumors thread 2469554).
+
+User reports: no new open issues (#1, #2 already processed).
