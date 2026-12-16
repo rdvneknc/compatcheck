@@ -287,3 +287,29 @@ Checked but left out (no confirmed outcome): HP LaserJet 1010 / 1012 / 1022, HP 
 Ideas for next runs: Zoom U-24 / U-44 and TASCAM US-1x2HR (same pages), Focusrite Clarett Thunderbolt and Saffire Pro 24 (same Focusrite pages), Epson L360 on macOS Tahoe (MacRumors thread 2469554).
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-16 (run 2026-12-16b)
+
+New devices (file: src/data/devices-2026-12-16b.ts):
+- Canon PIXMA MX410 — Windows 11: workaround (Windows 10 driver, network or USB 2.0) — https://community.usa.canon.com/t5/Printer-Software-Networking/Driver-Issue-Windows-11-Support-for-PIXMA-MX410/td-p/360780
+- Epson Expression Home XP-243 — Windows 11: workaround (drivers from the XP-245 page, OP confirmed) — https://www.elevenforum.com/t/printer-question.30376/
+- HP OfficeJet Pro 8600 Plus — Windows 11: workaround (OP found working drivers; accepted answer links HP's basic package) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/HP-Officejet-Pro-8600-Plus-Windows-11-drivers/td-p/8998838
+- HP Photosmart 7760 — Windows 11: broken — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Can-not-connect-HP-Photosmart-7760-printer-to-a-windows-11/td-p/9590969
+- Brother HL-2280DW — Windows 11: works — https://support.brother.com/g/b/oscontents.aspx?c=us&lang=en&ossid=13
+- Brother MFC-J430W — Windows 11: works — https://support.brother.com/g/b/oscontents.aspx?c=us&lang=en&ossid=14
+- Roland OCTA-CAPTURE — Windows 11: works — https://www.roland.com/us/support/support_news/25090811win1 ; macOS 27/26/15: works — https://www.roland.com/global/support/support_news/25090811m1/
+- Roland DUO-CAPTURE mk2 — Windows 11: broken (listed as "No") — same Roland Windows page
+- BOSS GT-1 — Windows 11: works — https://www.boss.info/au/support/support_news/25090811win1 ; macOS 26/15: works (27 under testing) — https://www.boss.info/global/support/support_news/25090811m1/
+- Logitech C525 — Windows 11: workaround (generic USB video driver) — https://learn.microsoft.com/fr-fr/answers/questions/3884641/pilote-camera-logitech-c525-pour-windows-11
+- Microsoft LifeCam HD-5000 — Windows 11: works (single user) — https://learn.microsoft.com/en-us/answers/questions/4003916/windows-11-and-lifecam-hd-5000-working
+
+New reports for existing devices:
+- HP ScanJet 5590 — Windows 11: workaround (older HP software; thread does not say which package) — https://learn.microsoft.com/en-us/answers/questions/5af90fff-fd7d-46de-85e0-abf037690d29/widnows-11-not-seeing-my-hp-scanjet-5590-scanner?forum=windows-all
+- Brother HL-2270DW — Windows 11: works (Brother laser list above); Windows 11 ARM: workaround (Xerox ARM64 driver, single user) — https://learn.microsoft.com/en-us/answers/questions/5650102/brother-hl-2270dw-driver-not-working-with-win-11-a
+- Brother HL-2240D — Windows 11: works (Brother laser list above)
+- Brother HL-L2340D / HL-L2360D — macOS Tahoe 26: works (DW versions listed) — https://support.brother.com/g/b/oscontents.aspx?c=us&lang=en&ossid=43
+
+Checked but left out: HP Photosmart C4180 / C4480 (fix only via a file on transfer.it), HP LaserJet 1320, 6P, P3015, P2055dn on macOS, ScanJet G3010 / 4370, Canon MP280 / MG5220, Epson PX710W, CX8400, XP-245, XP-410 (no confirmed outcome), LifeCam VX-1000 (confirmed, but the steps are only on a third-party site), Behringer UMC404HD (no fix). Canon MF4770n and MX892 threads and Apple Community threads could not be opened.
+Ideas for next runs: more models from the Brother, Roland and BOSS lists above (Roland STUDIO-CAPTURE, TRI-CAPTURE; BOSS GT-1000, KATANA, ME-80); Canon MF4770n thread 518401.
+
+User reports: no new open issues (#1, #2 already processed).
