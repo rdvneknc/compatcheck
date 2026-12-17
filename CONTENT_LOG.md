@@ -313,3 +313,23 @@ Checked but left out: HP Photosmart C4180 / C4480 (fix only via a file on transf
 Ideas for next runs: more models from the Brother, Roland and BOSS lists above (Roland STUDIO-CAPTURE, TRI-CAPTURE; BOSS GT-1000, KATANA, ME-80); Canon MF4770n thread 518401.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-17 (run 2026-12-17a)
+
+New devices (file: src/data/devices-2026-12-17a.ts):
+- Canon PIXMA MX892 — Windows 11: workaround (Windows 10 driver package; one user confirms, another unresolved) — https://community.usa.canon.com/t5/Printer-Software-Networking/PIXMA-MX892-Windows-11-Drivers-Needed/m-p/405614
+- Canon imageCLASS MF3010 — Windows 11: workaround (USB unplugged, driver unpacked again, reconnected; asker confirmed) — https://learn.microsoft.com/en-us/answers/questions/5547614/trying-to-get-printer-to-work-in-windows-11
+- HP Photosmart C5280 — Windows 11: workaround (HP's Windows 10 package, asker confirmed) — https://h30434.www3.hp.com/t5/Printers-Archive-Read-Only/Printer-HP-Photosmart-C5280-All-in-One-scanner-windows-11/td-p/8286395
+- Epson Perfection V30 — Windows 11: workaround (EPSON Scan 3.50, compatibility mode, WIA restart) — https://learn.microsoft.com/en-us/answers/questions/4006209/solution-for-epson-scanner-no-longer-works-after-w?page=6
+- Brother HL-2130 — Windows 11: works — https://support.brother.com/g/b/oscontents.aspx?c=nz&lang=en&ossid=13
+- Brother HL-3170CDW, MFC-7860DW — Windows 11: works — https://support.brother.com/g/b/oscontents.aspx?c=ca&lang=en&ossid=13
+- Logitech C170 — Windows 11: works (single user) — https://learn.microsoft.com/en-us/answers/questions/4085428/logitech-webcam-c170-hez-keresek-illeszt-programot
+- Roland STUDIO-CAPTURE — Windows 11: works — https://www.roland.com/global/support/support_news/25090811win1/ ; macOS 27/26/15: works — https://www.roland.com/global/support/support_news/25090811m1/
+- Roland TRI-CAPTURE — Windows 11: works — same Roland Windows page (macOS row not found)
+- BOSS KATANA-50 MkII — Windows 11: works — https://www.boss.info/global/support/support_news/25090811win1/ ; macOS 26/15: works (27 under testing) — https://www.boss.info/global/support/support_news/25090811m1/
+- Focusrite Clarett (Thunderbolt) — Windows 11: partial — https://support.focusrite.com/hc/en-gb/articles/213119829-Clarett-Thunderbolt-3-4-5-Windows-Support ; macOS 26: partial (no MIDI) — https://support.focusrite.com/hc/en-gb/articles/12033372452754-Focusrite-Compatibility-on-macOS
+
+Checked but left out: HP LaserJet 6L (HP PCL5 universal driver steps, but no explicit test result), HP LaserJet 1022, P2055, Photosmart 6520, OfficeJet 6700 (confirmed on macOS 12 only), DeskJet 2130, Samsung ML-1630 / ML-2525 / M2026W / SCX-3400 / SCX-3405 (no confirmed outcome), ML-1640 on macOS 11 (single post, third-party unpacking tool), HP LaserJet 4000/4100 on macOS 26 (needs a modified installer package), CanoScan LiDE 200 / 8400F / 4200F, Epson C88 / SX415 / 3490 / 2400 / XP-430 (no confirmed outcome), Canon MF4770n (fix confirmed only for other MF models). Canon MG8220, MX882, MG6100, MF4350d, MF4450 and Pro-10 threads could not be opened.
+Ideas for next runs: more models from Brother's regional Windows 11 lists, Canon MF750C / MF465dw on Windows 11 24H2 (thread 518766), BOSS GT-1000 / ME-80.
+
+User reports: no new open issues (#1, #2 already processed).

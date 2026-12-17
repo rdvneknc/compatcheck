@@ -5,10 +5,10 @@
 import type { Device, Localized, Report } from './devices';
 import { AUDIO_KIND, WEBCAM_KIND } from './devices-2026-12-13b';
 
-const INKJET_AIO: Localized<string> = { en: 'All-in-one', de: 'Multifunktionsgerät', fr: 'Multifonction', es: 'Multifunción', it: 'Multifunzione', ja: '複合機', nl: 'All-in-one', pt: 'Multifuncional', tr: 'Çok fonksiyonlu' };
-const LASER_AIO: Localized<string> = { en: 'Laser all-in-one', de: 'Laser-Multifunktionsgerät', fr: 'Multifonction laser', es: 'Multifunción láser', it: 'Multifunzione laser', ja: 'レーザー複合機', nl: 'Laser-all-in-one', pt: 'Multifuncional a laser', tr: 'Lazer çok fonksiyonlu' };
+export const INKJET_AIO: Localized<string> = { en: 'All-in-one', de: 'Multifunktionsgerät', fr: 'Multifonction', es: 'Multifunción', it: 'Multifunzione', ja: '複合機', nl: 'All-in-one', pt: 'Multifuncional', tr: 'Çok fonksiyonlu' };
+export const LASER_AIO: Localized<string> = { en: 'Laser all-in-one', de: 'Laser-Multifunktionsgerät', fr: 'Multifonction laser', es: 'Multifunción láser', it: 'Multifunzione laser', ja: 'レーザー複合機', nl: 'Laser-all-in-one', pt: 'Multifuncional a laser', tr: 'Lazer çok fonksiyonlu' };
 const PHOTO_PRINTER: Localized<string> = { en: 'Photo inkjet printer', de: 'Foto-Tintenstrahldrucker', fr: "Imprimante photo à jet d'encre", es: 'Impresora fotográfica de inyección de tinta', it: "Stampante fotografica a getto d'inchiostro", ja: 'インクジェットフォトプリンター', nl: 'Foto-inkjetprinter', pt: 'Impressora fotográfica jato de tinta', tr: 'Mürekkep püskürtmeli fotoğraf yazıcısı' };
-const USB_PEDAL: Localized<string> = { en: 'Guitar multi-effects with USB audio', de: 'Gitarren-Multieffektgerät mit USB-Audio', fr: 'Multi-effets guitare avec audio USB', es: 'Multiefectos de guitarra con audio USB', it: 'Multieffetto per chitarra con audio USB', ja: 'USB オーディオ対応ギター用マルチエフェクター', nl: 'Gitaar-multi-effect met USB-audio', pt: 'Multiefeitos de guitarra com áudio USB', tr: 'USB ses destekli gitar multi-efekt pedalı' };
+export const USB_PEDAL: Localized<string> = { en: 'Guitar multi-effects with USB audio', de: 'Gitarren-Multieffektgerät mit USB-Audio', fr: 'Multi-effets guitare avec audio USB', es: 'Multiefectos de guitarra con audio USB', it: 'Multieffetto per chitarra con audio USB', ja: 'USB オーディオ対応ギター用マルチエフェクター', nl: 'Gitaar-multi-effect met USB-audio', pt: 'Multiefeitos de guitarra com áudio USB', tr: 'USB ses destekli gitar multi-efekt pedalı' };
 
 // ---------------------------------------------------------------- Printers and scanners, Windows 11
 
@@ -135,7 +135,7 @@ const scanjet5590W11: Report = {
 const BROTHER_W11_LASER = 'https://support.brother.com/g/b/oscontents.aspx?c=us&lang=en&ossid=13';
 const BROTHER_W11_INKJET = 'https://support.brother.com/g/b/oscontents.aspx?c=us&lang=en&ossid=14';
 
-function brotherW11(model: string, url: string): Report {
+export function brotherW11(model: string, url: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {

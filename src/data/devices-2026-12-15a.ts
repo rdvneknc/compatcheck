@@ -10,8 +10,8 @@ import { focusriteW11 } from './devices-2026-12-14b';
 
 const INKJET_AIO: Localized<string> = { en: 'All-in-one', de: 'Multifunktionsgerät', fr: 'Multifonction', es: 'Multifunción', it: 'Multifunzione', ja: '複合機', nl: 'All-in-one', pt: 'Multifuncional', tr: 'Çok fonksiyonlu' };
 const LASER_AIO: Localized<string> = { en: 'Laser all-in-one', de: 'Laser-Multifunktionsgerät', fr: 'Multifonction laser', es: 'Multifunción láser', it: 'Multifunzione laser', ja: 'レーザー複合機', nl: 'Laser-all-in-one', pt: 'Multifuncional a laser', tr: 'Lazer çok fonksiyonlu' };
-const LASER: Localized<string> = { en: 'Mono laser printer', de: 'Schwarzweiß-Laserdrucker', fr: 'Imprimante laser monochrome', es: 'Impresora láser monocromo', it: 'Stampante laser monocromatica', ja: 'モノクロレーザープリンター', nl: 'Zwart-wit laserprinter', pt: 'Impressora laser monocromática', tr: 'Siyah beyaz lazer yazıcı' };
-const COLOR_LED: Localized<string> = { en: 'Color LED printer', de: 'Farb-LED-Drucker', fr: 'Imprimante LED couleur', es: 'Impresora LED a color', it: 'Stampante LED a colori', ja: 'カラー LED プリンター', nl: 'Kleuren-ledprinter', pt: 'Impressora LED colorida', tr: 'Renkli LED yazıcı' };
+export const LASER: Localized<string> = { en: 'Mono laser printer', de: 'Schwarzweiß-Laserdrucker', fr: 'Imprimante laser monochrome', es: 'Impresora láser monocromo', it: 'Stampante laser monocromatica', ja: 'モノクロレーザープリンター', nl: 'Zwart-wit laserprinter', pt: 'Impressora laser monocromática', tr: 'Siyah beyaz lazer yazıcı' };
+export const COLOR_LED: Localized<string> = { en: 'Color LED printer', de: 'Farb-LED-Drucker', fr: 'Imprimante LED couleur', es: 'Impresora LED a color', it: 'Stampante LED a colori', ja: 'カラー LED プリンター', nl: 'Kleuren-ledprinter', pt: 'Impressora LED colorida', tr: 'Renkli LED yazıcı' };
 const DOT_MATRIX: Localized<string> = { en: 'Dot-matrix printer', de: 'Nadeldrucker', fr: 'Imprimante matricielle', es: 'Impresora matricial', it: 'Stampante ad aghi', ja: 'ドットインパクトプリンター', nl: 'Matrixprinter', pt: 'Impressora matricial', tr: 'Nokta vuruşlu yazıcı' };
 
 // ---------------------------------------------------------------- Printers and scanners, Windows 11
