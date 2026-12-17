@@ -161,7 +161,7 @@ const camLink4kMac: Report = {
 const MAUDIO_W11 = { label: 'M-Audio: Windows 11 compatibility', url: 'https://support.m-audio.com/en/support/solutions/articles/69000810071-m-audio-windows-11-compatibility' };
 const MAUDIO_TAHOE = { label: 'M-Audio: macOS 26 Tahoe compatibility', url: 'https://support.m-audio.com/en/support/solutions/articles/69000872803-m-audio-macos-26-tahoe-compatibility' };
 
-function mAudioW11(model: string): Report {
+export function mAudioW11(model: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {
@@ -179,7 +179,7 @@ function mAudioW11(model: string): Report {
   };
 }
 
-function mAudioTahoe(model: string): Report {
+export function mAudioTahoe(model: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {

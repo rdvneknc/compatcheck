@@ -7,8 +7,8 @@
 import type { Device, Localized, Report } from './devices';
 import { AUDIO_KIND, WEBCAM_KIND, canonMacCups, canonMacUnsupported, canonPixma, epsonInkTank } from './devices-2026-12-13b';
 
-const INKJET_PRINTER: Localized<string> = { en: 'Inkjet printer', de: 'Tintenstrahldrucker', fr: 'Imprimante jet d\'encre', es: 'Impresora de inyección de tinta', it: 'Stampante a getto d\'inchiostro', ja: 'インクジェットプリンター', nl: 'Inkjetprinter', pt: 'Impressora jato de tinta', tr: 'Mürekkep püskürtmeli yazıcı' };
-const PHOTO_PRINTER: Localized<string> = { en: 'Photo inkjet printer (A3+)', de: 'Foto-Tintenstrahldrucker (A3+)', fr: 'Imprimante photo jet d\'encre (A3+)', es: 'Impresora fotográfica de inyección de tinta (A3+)', it: 'Stampante fotografica a getto d\'inchiostro (A3+)', ja: 'フォト用インクジェットプリンター（A3ノビ）', nl: 'Foto-inkjetprinter (A3+)', pt: 'Impressora fotográfica jato de tinta (A3+)', tr: 'Fotoğraf mürekkep püskürtmeli yazıcı (A3+)' };
+export const INKJET_PRINTER: Localized<string> = { en: 'Inkjet printer', de: 'Tintenstrahldrucker', fr: 'Imprimante jet d\'encre', es: 'Impresora de inyección de tinta', it: 'Stampante a getto d\'inchiostro', ja: 'インクジェットプリンター', nl: 'Inkjetprinter', pt: 'Impressora jato de tinta', tr: 'Mürekkep püskürtmeli yazıcı' };
+export const PHOTO_PRINTER: Localized<string> = { en: 'Photo inkjet printer (A3+)', de: 'Foto-Tintenstrahldrucker (A3+)', fr: 'Imprimante photo jet d\'encre (A3+)', es: 'Impresora fotográfica de inyección de tinta (A3+)', it: 'Stampante fotografica a getto d\'inchiostro (A3+)', ja: 'フォト用インクジェットプリンター（A3ノビ）', nl: 'Foto-inkjetprinter (A3+)', pt: 'Impressora fotográfica jato de tinta (A3+)', tr: 'Fotoğraf mürekkep püskürtmeli yazıcı (A3+)' };
 
 // ---------------------------------------------------------------- Roland (official compatibility tables)
 

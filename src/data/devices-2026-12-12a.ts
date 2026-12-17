@@ -38,7 +38,7 @@ function epsonL(slug: string, model: string): Device {
 const PRESONUS_W11 = { label: 'PreSonus: Windows 11 compatibility with PreSonus products', url: 'https://support.presonus.com/hc/en-us/articles/4404160624653-Windows-11-Compatibility-with-PreSonus-Products' };
 const PRESONUS_TAHOE = { label: 'PreSonus: macOS 26 Tahoe compatibility with PreSonus products', url: 'https://support.presonus.com/hc/en-us/articles/39570418779277-macOS-26-Tahoe-iOS-26-iPadOS-26-Compatibility-with-PreSonus-products' };
 
-function presonusW11(model: string): Report {
+export function presonusW11(model: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {
@@ -57,7 +57,7 @@ function presonusW11(model: string): Report {
   };
 }
 
-function presonusMac(model: string): Report {
+export function presonusMac(model: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {

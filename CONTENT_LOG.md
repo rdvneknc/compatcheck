@@ -333,3 +333,26 @@ Checked but left out: HP LaserJet 6L (HP PCL5 universal driver steps, but no exp
 Ideas for next runs: more models from Brother's regional Windows 11 lists, Canon MF750C / MF465dw on Windows 11 24H2 (thread 518766), BOSS GT-1000 / ME-80.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-17 (run 2026-12-17b)
+
+New devices (file: src/data/devices-2026-12-17b.ts):
+- Canon PIXMA Pro9000 Mark II — Windows 11: workaround (Canon's Windows 10 driver, re-detect the printer; three users confirm) — https://community.usa.canon.com/t5/Professional-Photo-Printers/PIXMA-Pro9000-Mark-II-on-Windows-11/m-p/479599
+- Canon PIXMA MP470 — Windows 11: workaround (driver from the original CD, single user) — https://learn.microsoft.com/en-us/answers/questions/4173276/cannot-find-a-driver-for-canon-pixma-mp470-with-wi
+- Canon PIXMA PRO-10, PIXMA iX6870 — macOS 14/15/26: works (Canon CUPS driver) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice?page=1
+- HP OfficeJet 7110 — Windows 11: workaround (generic HP driver, asker confirmed) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Looking-for-drivers-for-Officejet-7110-Win-11/m-p/9598535
+- HP Officejet Pro K8600 — Windows 11: partial (Windows Update driver, no 11x17 / 13x19) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/hp-officejet-pro-k8600-wide-format-software-not-working/td-p/9321414
+- Dell 1100 — Windows 11 23H2: workaround (Microsoft Update Catalog driver, "Have Disk"; asker confirmed) — https://www.elevenforum.com/t/dell-1100-mono-laser-printer-driver-for-windows-11.21942/post-406164
+- Epson Stylus Pro 3880 — Windows 11: works — https://dl-c.com/forums/viewtopic.php?p=14690
+- PreSonus Studio 24c — Windows 11: works — https://support.presonus.com/hc/en-us/articles/4404160624653-Windows-11-Compatibility-with-PreSonus-Products ; macOS Tahoe: works — https://support.presonus.com/hc/en-us/articles/39570418779277-macOS-26-Tahoe-iOS-26-iPadOS-26-Compatibility-with-PreSonus-products
+- M-Audio AIR 192|6 — Windows 11: works — https://support.m-audio.com/en/support/solutions/articles/69000810071-m-audio-windows-11-compatibility ; macOS Tahoe: works — https://support.m-audio.com/en/support/solutions/articles/69000872803-m-audio-macos-26-tahoe-compatibility
+- Logitech C920e — Windows 11, macOS: works — https://hub.sync.logitech.com/c920e/post/specifications---c920e-business-webcam-TKnike7FetCzuAt
+- Logitech StreamCam — Windows 11: works — https://support.logi.com/hc/en-us/articles/360042073534-What-are-the-system-requirements-for-Logitech-StreamCam-when-used-with-Logitech-Capture
+
+New reports for existing devices:
+- HP LaserJet 1022n — Windows 11: works (class driver; documents print, test page does not) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/How-to-get-HP1022-printer-to-work-in-Windows-11/m-p/9184376
+
+Checked but left out (no confirmed outcome): HP OfficeJet J4580 / J4680 / 2610 / 4500, DeskJet F4580 / 950C, LaserJet 1010 / 1160 / 1200 / P1505 / P3015, Samsung ML-1610 / ML-2510 / M2020 / M2070W / SCX-4826 / SCX-4200 (fix not reproducible), Canon MP190 / MG2920 / MG5650, Epson C88 / ES-400 / FF-680W, Behringer UMC404HD, Razer Kiyo on Mac. HP Photosmart C4599: fix only via a file on transfer.it. M-Audio M-Track Solo / Duo on macOS 26: listed "Not Supported", but the legend only means "not confirmed". Canon PIXMA iP110 / MG5770: supported up to macOS 15, not on 26 (one status per system cannot show this well). Brother's Windows 11 / macOS lists, Canon MG2922 and Apple Community threads could not be opened this time.
+Ideas for next runs: PreSonus AudioBox iOne / Studio 68c, M-Audio AIR 192|8, Canon PIXMA iP8770 (same pages).
+
+User reports: no new open issues (#1, #2 already processed).
