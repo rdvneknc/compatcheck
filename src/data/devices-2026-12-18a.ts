@@ -11,7 +11,7 @@ import { INKJET_AIO } from './devices-2026-12-16b';
 
 // ---------------------------------------------------------------- Canon, Windows 11 (Canon Asia driver pages)
 
-function canonAsiaW11(model: string, driver: string, url: string, reported: string): Report {
+export function canonAsiaW11(model: string, driver: string, url: string, reported: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {

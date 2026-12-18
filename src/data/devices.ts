@@ -27,6 +27,7 @@ import { run20261216b, run20261216bExtra } from './devices-2026-12-16b';
 import { run20261217a, run20261217aExtra } from './devices-2026-12-17a';
 import { run20261217b, run20261217bExtra } from './devices-2026-12-17b';
 import { run20261218a, run20261218aExtra } from './devices-2026-12-18a';
+import { run20261218b, run20261218bExtra } from './devices-2026-12-18b';
 import { avDevices } from './devices-av';
 
 export type Localized<T> = Partial<Record<Lang, T>> & { en: T };
@@ -288,8 +289,8 @@ const baseDevices: Device[] = [
   },
 ];
 
-export const devices: Device[] = [...baseDevices, ...moreDevices, ...batch2, ...run20261211a, ...run20261211b, ...run20261211c, ...run20261211d, ...run20261211e, ...run20261211f, ...run20261212a, ...run20261213a, ...run20261213b, ...run20261213c, ...run20261214a, ...run20261214b, ...run20261215a, ...run20261215b, ...run20261216a, ...run20261216b, ...run20261217a, ...run20261217b, ...run20261218a, ...avDevices].map((d) => {
-  const extra = [...(extraReports[d.slug] ?? []), ...(batch2Extra[d.slug] ?? []), ...(run20261211aExtra[d.slug] ?? []), ...(run20261211bExtra[d.slug] ?? []), ...(run20261211cExtra[d.slug] ?? []), ...(run20261211dExtra[d.slug] ?? []), ...(run20261211eExtra[d.slug] ?? []), ...(run20261211fExtra[d.slug] ?? []), ...(run20261212aExtra[d.slug] ?? []), ...(run20261213aExtra[d.slug] ?? []), ...(run20261213bExtra[d.slug] ?? []), ...(run20261213cExtra[d.slug] ?? []), ...(run20261214aExtra[d.slug] ?? []), ...(run20261214bExtra[d.slug] ?? []), ...(run20261215aExtra[d.slug] ?? []), ...(run20261215bExtra[d.slug] ?? []), ...(run20261216aExtra[d.slug] ?? []), ...(run20261216bExtra[d.slug] ?? []), ...(run20261217aExtra[d.slug] ?? []), ...(run20261217bExtra[d.slug] ?? []), ...(run20261218aExtra[d.slug] ?? [])];
+export const devices: Device[] = [...baseDevices, ...moreDevices, ...batch2, ...run20261211a, ...run20261211b, ...run20261211c, ...run20261211d, ...run20261211e, ...run20261211f, ...run20261212a, ...run20261213a, ...run20261213b, ...run20261213c, ...run20261214a, ...run20261214b, ...run20261215a, ...run20261215b, ...run20261216a, ...run20261216b, ...run20261217a, ...run20261217b, ...run20261218a, ...run20261218b, ...avDevices].map((d) => {
+  const extra = [...(extraReports[d.slug] ?? []), ...(batch2Extra[d.slug] ?? []), ...(run20261211aExtra[d.slug] ?? []), ...(run20261211bExtra[d.slug] ?? []), ...(run20261211cExtra[d.slug] ?? []), ...(run20261211dExtra[d.slug] ?? []), ...(run20261211eExtra[d.slug] ?? []), ...(run20261211fExtra[d.slug] ?? []), ...(run20261212aExtra[d.slug] ?? []), ...(run20261213aExtra[d.slug] ?? []), ...(run20261213bExtra[d.slug] ?? []), ...(run20261213cExtra[d.slug] ?? []), ...(run20261214aExtra[d.slug] ?? []), ...(run20261214bExtra[d.slug] ?? []), ...(run20261215aExtra[d.slug] ?? []), ...(run20261215bExtra[d.slug] ?? []), ...(run20261216aExtra[d.slug] ?? []), ...(run20261216bExtra[d.slug] ?? []), ...(run20261217aExtra[d.slug] ?? []), ...(run20261217bExtra[d.slug] ?? []), ...(run20261218aExtra[d.slug] ?? []), ...(run20261218bExtra[d.slug] ?? [])];
   return extra.length ? { ...d, reports: [...d.reports, ...extra] } : d;
 });
 

@@ -375,3 +375,28 @@ Checked but left out (no confirmed outcome): HP LaserJet P2055 / 1320 / M1319f /
 Ideas for next runs: Canon PIXMA MX477 / iP2772 / E560 (same Canon Asia pages), Audient iD22 / iD44, Brother lists when reachable.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-18 (run 2026-12-18b)
+
+New devices (file: src/data/devices-2026-12-18b.ts):
+- Canon PIXMA MX477 — Windows 11: works — https://asia.canon/en/support/0100571501?model=PIXMA+MX477 ; macOS 14/15/26: works (CUPS) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice?page=1
+- Canon PIXMA E560 — Windows 11: works — https://asia.canon/en/support/0100574301?model=PIXMA+E560 ; macOS: works (CUPS) — Canon Asia macOS list (above)
+- Canon PIXMA iX6770 — Windows 11: works — https://asia.canon/en/support/0100683301?model=PIXMA+iX6770 ; macOS: works (CUPS) — Canon Asia macOS list
+- PreSonus AudioBox iOne, Studio 26c, Studio 68c — Windows 11: works — https://support.presonus.com/hc/en-us/articles/4404160624653-Windows-11-Compatibility-with-PreSonus-Products ; macOS 26: works — https://support.presonus.com/hc/en-us/articles/39570418779277-macOS-26-Tahoe-iOS-26-iPadOS-26-Compatibility-with-PreSonus-products
+- Audient iD24, iD44 (MKI/MKII) — Windows 10/11, macOS 10.13.6–Tahoe: works — https://support.audient.com/hc/en-us/articles/7931530978196-ID-Range-Compatibility
+- Audient iD22 — Windows 11 / macOS Tahoe: works, last officially supported OSes (end of life) — https://audient.com/news/2025/11/18/sono-id22-eol/
+- Logitech Brio 500 (Windows 8+, macOS 10.10+) — https://support.logi.com/hc/en-au/articles/8076748576663-Specification-BRIO-500
+- Logitech Brio 101 (Windows 10+, macOS 10.15+) — https://support.logi.com/hc/en-us/articles/16131499767191-Specification-Brio-101
+- Logitech C505e (Windows 10+, macOS) — https://hub.sync.logitech.com/c505e/post/specifications---c505e-hd-webcam-NlzX5xP4EM9qu1O
+
+Windows 11 reports added to devices that only had macOS (Canon Asia driver pages listing Windows 11):
+- PIXMA E410 — https://asia.canon/en/support/0100763513?model=PIXMA+E410
+- PIXMA E470 — https://asia.canon/en/support/0100763713?model=PIXMA+E470
+- PIXMA MG2570 — https://asia.canon/en/support/0100533326?model=PIXMA+MG2570
+- PIXMA iP7270 — https://asia.canon/en/support/0100454601?model=PIXMA+iP7270
+- PIXMA MP287 — https://asia.canon/en/support/0100290701?model=PIXMA+MP287
+
+Left out: PIXMA MX497 (macOS 14 supported, 15/26 not — one status per system can't show it), AudioBox 44VSL / 1818VSL (hardware supported on Tahoe but VSL software not; needs a careful partial entry), PIXMA iP2772 (already covered by canon-pixma-ip2770).
+Ideas for next runs: Canon MP237 / MG2470 Windows 11 (they still only have macOS), PreSonus Studio 1810c / 1824c, Logitech C310 macOS.
+
+User reports: no new open issues (#1, #2 already processed).
