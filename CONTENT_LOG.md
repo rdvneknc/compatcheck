@@ -356,3 +356,22 @@ Checked but left out (no confirmed outcome): HP OfficeJet J4580 / J4680 / 2610 /
 Ideas for next runs: PreSonus AudioBox iOne / Studio 68c, M-Audio AIR 192|8, Canon PIXMA iP8770 (same pages).
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-18 (run 2026-12-18a)
+
+New devices (file: src/data/devices-2026-12-18a.ts):
+- Canon PIXMA iP8770 — Windows 11: works — https://asia.canon/en/support/0100683014?model=PIXMA+iP8770 ; macOS: works (CUPS) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice?page=1
+- Canon PIXMA MX537 — Windows 11: works — https://asia.canon/en/support/0100571901?model=PIXMA+MX537 ; macOS: works (CUPS) — Canon Asia macOS list (above)
+- Canon PIXMA E510 — Windows 11: works — https://asia.canon/en/support/0100427401?model=PIXMA+E510 ; macOS: works (CUPS) — Canon Asia macOS list
+- Canon PIXMA MG3270 — Windows 11: works — https://asia.canon/en/support/0100426401?model=PIXMA+MG3270 ; macOS: broken (Not Supported on 14/15/26) — Canon Asia macOS list
+- Audient iD4 / iD14 (MKI & MKII) — Windows 11: works, macOS 10.13.6–26: works — https://support.audient.com/hc/en-us/articles/7931530978196-ID-Range-Compatibility
+- Focusrite Scarlett 18i8 (2nd Gen), Scarlett 4i4 (3rd Gen) — Windows 11 24H2: works — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; macOS 15/26: works — https://support.focusrite.com/hc/en-gb/articles/12033372452754
+- Logitech Brio 300 — Windows 10+ / macOS 10.15+: works — https://support.logi.com/hc/en-au/articles/11403607280919-Specification-Brio-300
+
+Extra reports for existing devices:
+- Logitech C920 — Windows 11: works ("Windows 10 or later") — https://support.logi.com/hc/en-us/articles/360023307294-C920-Technical-Specifications
+
+Checked but left out (no confirmed outcome): HP LaserJet P2055 / 1320 / M1319f / M1536dnf, DeskJet 2540, Samsung ML-2525W (HP Community suggestions without confirmation), Canon CanoScan 5600F / 9000F / LiDE on 24H2, PIXMA MX360 (Canon says no W11 driver; W10 driver untested), Behringer UMC404HD, Razer Kiyo (no OS info on Razer's pages). Brother support pages, HP's Windows 11 lists, the Epson Windows 11 PDF and Canon Europe's OS check could not be read this time.
+Ideas for next runs: Canon PIXMA MX477 / iP2772 / E560 (same Canon Asia pages), Audient iD22 / iD44, Brother lists when reachable.
+
+User reports: no new open issues (#1, #2 already processed).
