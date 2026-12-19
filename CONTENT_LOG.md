@@ -400,3 +400,29 @@ Left out: PIXMA MX497 (macOS 14 supported, 15/26 not — one status per system c
 Ideas for next runs: Canon MP237 / MG2470 Windows 11 (they still only have macOS), PreSonus Studio 1810c / 1824c, Logitech C310 macOS.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-19 (run 2026-12-19a)
+
+New devices (file: src/data/devices-2026-12-19a.ts):
+- Canon PIXMA G1020 — Windows 11: works — https://asia.canon/en/support/0101091203 ; macOS 14/15/26: works (AirPrint) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice
+- Canon PIXMA G2020 — Windows 11: works — https://asia.canon/en/support/0101091503 ; macOS: works (AirPrint) — Canon Asia macOS list (above)
+- Canon PIXMA G3020 — Windows 11: works — https://asia.canon/en/support/0101091402?model=4468C ; macOS: works (AirPrint) — Canon Asia macOS list
+- PreSonus Studio 1810c, Studio 1824c — Windows 11: works — https://support.presonus.com/hc/en-us/articles/4404160624653-Windows-11-Compatibility-with-PreSonus-Products ; macOS 26: works — https://support.presonus.com/hc/en-us/articles/39570418779277-macOS-26-Tahoe-iOS-26-iPadOS-26-Compatibility-with-PreSonus-products
+- Focusrite Scarlett 2i2 4th Gen, Scarlett 8i6 3rd Gen — Windows 11 24H2 (Intel/AMD + ARM64): works — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; macOS 26/15: works — https://support.focusrite.com/hc/en-gb/articles/12033372452754
+- Focusrite Saffire Pro 24 DSP — Windows 11: broken (end of development support), macOS 26 / Apple silicon: broken — same two Focusrite pages
+
+Windows 11 reports added to devices that only had macOS (Canon Asia driver pages listing Windows 11):
+- PIXMA MP237 — https://asia.canon/en/support/0100427001
+- PIXMA MG2470 — https://asia.canon/en/support/0100533213
+- PIXMA G1010 — https://asia.canon/en/support/0100911416
+- PIXMA G2000 — https://asia.canon/en/support/0100698015
+- PIXMA G2010 — https://asia.canon/en/support/0100911515
+- PIXMA G3000 — https://asia.canon/en/support/0100698415
+- PIXMA G3010 — https://asia.canon/en/support/0100911616
+- PIXMA MG3070 — https://asia.canon/en/support/0100761114?model=PIXMA+MG3070__+MG3070S__+MG3077
+- PIXMA iP2870 — https://asia.canon/en/support/0100570901
+
+Left out: Logitech C310 macOS (Logitech's pages list only Windows XP/Vista/7 at release and say Mac is not supported; real-world UVC use not documented by a source), Logitech StreamCam macOS (Logitech page covers Logitech Capture software, not the camera), PIXMA MG3570 Windows 11 (Canon Asia's MG3500 driver lists up to Windows 10), PIXMA MP280 (Canon Asia only lists the MP287 for that driver).
+Ideas for next runs: Canon TS207 / TS3170 (AirPrint on Canon's list), Canon G2060/G3060, PreSonus Studio 192, Scarlett 18i20 3rd Gen / Solo 4th Gen.
+
+User reports: no new open issues (#1, #2 already processed).
