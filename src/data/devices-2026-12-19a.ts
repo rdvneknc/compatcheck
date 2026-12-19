@@ -31,7 +31,7 @@ const g3020W11 = canonAsiaW11('PIXMA G3020', 'G3020/G3060 series MP Driver Ver.1
 
 const CANON_MAC_SRC = { label: 'Canon Asia: macOS compatibility list for inkjet printers / scanners', url: 'https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice' };
 
-function canonMacAirPrint(model: string): Report {
+export function canonMacAirPrint(model: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {
@@ -54,7 +54,7 @@ function canonMacAirPrint(model: string): Report {
 const FOCUSRITE_WIN = { label: 'Focusrite: Windows compatibility', url: 'https://support.focusrite.com/hc/en-gb/articles/14369604878738' };
 const FOCUSRITE_MAC = { label: 'Focusrite: macOS compatibility', url: 'https://support.focusrite.com/hc/en-gb/articles/12033372452754' };
 
-function scarlettRangeW11(model: string, range: string): Report {
+export function scarlettRangeW11(model: string, range: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {
@@ -73,7 +73,7 @@ function scarlettRangeW11(model: string, range: string): Report {
   };
 }
 
-function scarlettRangeMac(model: string, range: string): Report {
+export function scarlettRangeMac(model: string, range: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {

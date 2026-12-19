@@ -426,3 +426,30 @@ Left out: Logitech C310 macOS (Logitech's pages list only Windows XP/Vista/7 at 
 Ideas for next runs: Canon TS207 / TS3170 (AirPrint on Canon's list), Canon G2060/G3060, PreSonus Studio 192, Scarlett 18i20 3rd Gen / Solo 4th Gen.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-19 (run 2026-12-19b)
+
+New devices (file: src/data/devices-2026-12-19b.ts):
+- Canon PIXMA TS207 — Windows 11: works — https://asia.canon/en/support/0100904814?model=PIXMA+TS207 ; macOS 14/15/26: works (AirPrint) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice
+- Canon PIXMA TS3170 — Windows 11: works — https://asia.canon/en/support/0100875914?model=PIXMA+TS3170 ; macOS: works (AirPrint) — Canon Asia macOS list (above)
+- Canon PIXMA G2060 — Windows 11: works — https://asia.canon/en/support/0101091503 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA G3060 — Windows 11: works — https://asia.canon/en/support/0101091402 ; macOS: works (AirPrint) — Canon Asia macOS list
+- PreSonus Studio 192 — Windows 11: works — https://support.presonus.com/hc/en-us/articles/4404160624653-Windows-11-Compatibility-with-PreSonus-Products ; macOS 26: works — https://support.presonus.com/hc/en-us/articles/39570418779277-macOS-26-Tahoe-iOS-26-iPadOS-26-Compatibility-with-PreSonus-products
+- Focusrite Scarlett Solo 4th Gen, Scarlett 18i20 3rd Gen, Scarlett 18i20 2nd Gen — Windows 11 24H2 (Intel/AMD + ARM64): works — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; macOS 26/15: works — https://support.focusrite.com/hc/en-gb/articles/12033372452754
+
+Windows 11 reports added to devices that only had macOS (Canon Asia driver pages listing Windows 11):
+- PIXMA MG3670 — https://asia.canon/en/support/0100669214
+- PIXMA iX6870 — https://asia.canon/en/support/0100683114?model=PIXMA+iX6870
+- PIXMA PRO-10 — https://asia.canon/en/support/0100454401?model=PIXMA+PRO-10
+- PIXMA PRO-100 — https://asia.canon/en/support/0100452901?model=PIXMA+PRO-100
+- PIXMA MG5670 — https://asia.canon/en/support/0100600501?model=PIXMA+MG5670
+- PIXMA MG2970 — https://asia.canon/en/support/0100599501?model=PIXMA+MG2970
+- PIXMA TS5070 — https://asia.canon/en/support/0100768416?model=PIXMA+TS5070
+
+macOS report added:
+- Logitech C310 — works (listed as officially supported on Mac via the built-in UVC driver) — https://support.logi.com/hc/en-us/articles/360023207634
+
+Left out: Elgato HD60 S (Elgato lists only Windows 10 and says not compatible with Apple silicon; no clear Windows 11 statement), Logitech C525 / C170 / QuickCam Pro 9000 macOS (Logitech lists them as "not officially supported" on Mac, which is not a clear status), PIXMA MG3620 Windows 11 (Canon community threads could not be opened), PIXMA MG5470 (no Canon Asia driver page found), Razer Kiyo (only forum threads).
+Ideas for next runs: Canon MG3620/MG5470 Windows 11 via Canon USA/Europe pages, Logitech webcams on the same UVC Mac page (C910, C510), Focusrite Vocaster/Clarett+.
+
+User reports: no new open issues (#1, #2 already processed).
