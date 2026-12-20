@@ -453,3 +453,26 @@ Left out: Elgato HD60 S (Elgato lists only Windows 10 and says not compatible wi
 Ideas for next runs: Canon MG3620/MG5470 Windows 11 via Canon USA/Europe pages, Logitech webcams on the same UVC Mac page (C910, C510), Focusrite Vocaster/Clarett+.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-20 (run 2026-12-20a)
+
+New devices (file: src/data/devices-2026-12-20a.ts):
+- Canon PIXMA TS3370 — Windows 11: works — https://asia.canon/en/support/0101035514?model=PIXMA+TS3370 ; macOS 14/15/26: works (AirPrint) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice
+- Canon PIXMA TS3470 — Windows 11: works — https://asia.canon/en/support/0101091814?model=PIXMA+TS3470 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA G570 — Windows 11: works — https://asia.canon/en/support/0101102914?model=PIXMA+G570 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA G670 — Windows 11: works — https://asia.canon/en/support/0101102616?model=PIXMA+G670 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Logitech HD Pro Webcam C910, HD Webcam C510 — macOS: works (listed as supported on Mac via the built-in UVC driver) — https://support.logi.com/hc/en-us/articles/360023207634
+- Focusrite Clarett+ 2Pre — Windows 11 24H2 (Intel/AMD + ARM64): works — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; macOS 26/15: works — https://support.focusrite.com/hc/en-gb/articles/12033372452754
+- Focusrite Vocaster One, Vocaster Two — Windows 11 24H2: works, with Focusrite's warning about Vocaster Hub freezing (Intel/AMD) and Hub not running on ARM64 (standalone driver 4.150.0) — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; macOS 26/15: works — https://support.focusrite.com/hc/en-gb/articles/12033372452754
+
+Windows 11 reports added to existing devices (Canon Asia driver pages listing Windows 11):
+- CanoScan LiDE 120 — https://hk.canon/en/support/0101095401
+- CanoScan LiDE 220 — https://asia.canon/en/support/0101095502
+- CanoScan LiDE 400 — https://asia.canon/en/support/0100963702
+- CanoScan 9000F Mark II — https://asia.canon/en/support/0101095301
+- PIXMA MG3570 — https://asia.canon/en/support/0100609201?model=PIXMA+MG3570
+
+Left out: Canon LBP2900 Windows 11 (Canon Asia 64-bit CAPT driver lists only up to Windows 10; no solid confirmation found), PIXMA MG5470 Windows 11 (Canon Asia driver lists only up to Windows 10), Epson macOS reports (Epson pages give no per-model list), Brother Windows 11 statements (Brother support pages could not be opened this run), HP DeskJet 2540 / LaserJet P2055dn (only volunteer forum answers without confirmation), MFC-7840W (Microsoft Q&A thread without a confirmed fix).
+Ideas for next runs: HP models via HP support documents, Brother via regional oslist pages, Focusrite Clarett+ 4Pre/8Pre, Logitech C920 on Windows 11.
+
+User reports: no new open issues (#1, #2 already processed).
