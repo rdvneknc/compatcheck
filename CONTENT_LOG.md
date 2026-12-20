@@ -476,3 +476,22 @@ Left out: Canon LBP2900 Windows 11 (Canon Asia 64-bit CAPT driver lists only up 
 Ideas for next runs: HP models via HP support documents, Brother via regional oslist pages, Focusrite Clarett+ 4Pre/8Pre, Logitech C920 on Windows 11.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-20 (run 2026-12-20b)
+
+New devices (file: src/data/devices-2026-12-20b.ts):
+- Canon PIXMA G4000 — Windows 11: works — https://asia.canon/en/support/0100799016?model=PIXMA+G4000 ; macOS 14/15/26: works (Canon CUPS driver) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice
+- Canon PIXMA G4010 — Windows 11: works — https://asia.canon/en/support/0100911714?model=PIXMA+G4010 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA TS5170 — Windows 11: works — https://asia.canon/en/support/0100877116 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA TS5370 — Windows 11: works — https://asia.canon/en/support/0101035815?model=PIXMA+TS5370 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA TS6370 — Windows 11: works — https://asia.canon/en/support/0101036115?model=PIXMA+TS6370 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA TS8370 — Windows 11: works — https://asia.canon/en/support/0101036415?model=PIXMA+TS8370 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA E4570 — Windows 11: works — https://asia.canon/en/support/0101116816?model=PIXMA+E4570 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Focusrite Clarett+ 4Pre, Clarett+ 8Pre — Windows 11 24H2 (Intel/AMD + ARM64): works ("Clarett+" range row) — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; macOS 26/15: works — https://support.focusrite.com/hc/en-gb/articles/12033372452754
+- Native Instruments Komplete Audio 1 — Windows 11: works — https://support.native-instruments.com/support/solutions/articles/69000879304-native-access-windows-11-compatibility-news ; macOS 26 Tahoe: works — https://support.native-instruments.com/hc/en-us/articles/30349331442717-macOS-26-Tahoe-Compatibility-Statement
+- Native Instruments Komplete Audio 6 (MK1) — Windows 11: works — NI Windows 11 table (above). macOS left out: MK1 not named on the Tahoe statement.
+
+Left out: Brother Windows 11 statements (support.brother.com not reachable from this run), HP LaserJet P1005 Windows 11 (only community threads), Behringer UMC (no manufacturer page found; only driver-download sites).
+Ideas for next runs: Canon TS6170/TS8170/TS9170, G5070/G6070, Scarlett 4i4/16i16 4th Gen, Traktor Audio 2 MK2/6/10.
+
+User reports: no new open issues (#1, #2 already processed).
