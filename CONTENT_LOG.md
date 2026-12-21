@@ -495,3 +495,24 @@ Left out: Brother Windows 11 statements (support.brother.com not reachable from 
 Ideas for next runs: Canon TS6170/TS8170/TS9170, G5070/G6070, Scarlett 4i4/16i16 4th Gen, Traktor Audio 2 MK2/6/10.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-21 (run 2026-12-21a)
+
+New devices (file: src/data/devices-2026-12-21a.ts):
+- Canon PIXMA TS9170 — Windows 11: works — https://asia.canon/en/support/0100883915 ; macOS 14/15/26: works (AirPrint) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice
+- Canon PIXMA TS9570 — Windows 11: works — https://asia.canon/en/support/0100964615?model=PIXMA+TS9570 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA TS6070 — Windows 11: works — https://asia.canon/en/support/0100767617 ; macOS 14/15/26: broken ("Not Supported" on Canon Asia macOS list)
+- Canon PIXMA G5070 — Windows 11: works — https://asia.canon/en/support/0101030913 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA G6070 — Windows 11: works — https://asia.canon/en/support/0101026714 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA G7070 — Windows 11: works — https://asia.canon/en/support/0101047013?model=3114C ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon MAXIFY GX6070 — Windows 11: works — https://asia.canon/en/support/0101103803 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Focusrite Scarlett 4i4 4th Gen, Scarlett 16i16 4th Gen — Windows 11 24H2 (Intel/AMD + ARM64): works ("Scarlett 4th Gen" row) — https://support.focusrite.com/hc/en-gb/articles/14369604878738-Focusrite-compatibility-on-Windows ; macOS 26/15: works — https://support.focusrite.com/hc/en-gb/articles/12033372452754-Focusrite-Compatibility-on-macOS
+- Behringer U-Phoria UMC202HD — macOS: works (product page: "Mac: No driver required / CoreAudio supported", no macOS version named) — https://www.behringer.com/en/products/0805-AAR
+- Behringer U-Phoria UMC22 — macOS: works (same statement) — https://www.behringer.com/en/products/0805-AAJ
+- Elgato Facecam Pro — Windows 10 64-bit or newer / macOS 11+ (Intel + Apple silicon), USB 3.0 USB-C — https://help.elgato.com/hc/en-us/articles/15617788822029-Elgato-Facecam-Pro-System-Requirements
+- Elgato Facecam MK.2 — Windows 10 64-bit or newer (Intel/AMD) / macOS 12+ (Intel + Apple silicon) — https://help.elgato.com/hc/en-us/articles/24162241010317-Elgato-Facecam-MK-2-System-Requirements
+
+Left out: Canon TS8170 / TS8270 macOS (Canon list: AirPrint on 14/15 but "Not Supported" on 26 — needs a split-version report), TS8070 Windows 11 (driver page could not be read this run, fetch rate limit), Behringer UMC on Windows 11 (only an unresolved Microsoft Q&A thread and a Plugable forum question), Razer Kiyo on macOS (Razer Insider threads only discuss missing Synapse, no confirmation), Logitech C525/QuickCam Pro 9000 on macOS (Logitech lists them as "not officially supported" without saying what works).
+Ideas for next runs: TS8070 Windows 11 + macOS unsupported, TS6170/TS6270 (not on the Canon macOS list), Behringer UMC404HD/UMC204HD product pages, Brother via regional oslist pages.
+
+User reports: no new open issues (#1, #2 already processed).
