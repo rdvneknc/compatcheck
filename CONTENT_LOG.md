@@ -516,3 +516,24 @@ Left out: Canon TS8170 / TS8270 macOS (Canon list: AirPrint on 14/15 but "Not Su
 Ideas for next runs: TS8070 Windows 11 + macOS unsupported, TS6170/TS6270 (not on the Canon macOS list), Behringer UMC404HD/UMC204HD product pages, Brother via regional oslist pages.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-21 (run 2026-12-21b)
+
+New devices (file: src/data/devices-2026-12-21b.ts):
+- Canon PIXMA TS8070 — Windows 11: works — https://asia.canon/en/support/0100770616?model=PIXMA+TS8070 ; macOS 14/15/26: broken ("Not Supported") — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice
+- Canon PIXMA TS8170 — Windows 11: works — https://asia.canon/en/support/0100881815?model=PIXMA+TS8170 ; macOS: partial (AirPrint on 14/15, "Not Supported" on 26) — Canon Asia macOS list
+- Canon PIXMA TS8270 — Windows 11: works — https://asia.canon/en/support/0100963415?model=PIXMA+TS8270 ; macOS: partial (AirPrint on 14/15, not 26) — Canon Asia macOS list
+- Canon PIXMA MG5770 — Windows 11: works — https://asia.canon/en/support/0100669916?model=PIXMA+MG5770 ; macOS: partial (CUPS driver on 14/15, not 26) — Canon Asia macOS list
+- Canon PIXMA MG7770 — Windows 11: works — https://asia.canon/en/support/0100670216?model=PIXMA+MG7770 ; macOS 14/15/26: broken ("Not Supported") — Canon Asia macOS list
+- Canon PIXMA E3370 — Windows 11: works — https://asia.canon/en/support/0101035605?model=PIXMA+E3370 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA E4270 — Windows 11: works — https://asia.canon/en/support/0100963105?model=PIXMA+E4270 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA TR8570 — Windows 11: works — https://asia.canon/en/support/0100877615?model=PIXMA+TR8570 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Behringer U-Phoria UMC404HD — macOS: works ("Mac: No driver required / CoreAudio supported") — https://www.behringer.com/en/products/0805-AAT
+- Behringer U-Phoria UMC204HD — macOS: works (same statement) — https://www.behringer.com/en/products/0805-aas
+- Focusrite Scarlett 18i8 3rd Gen, Scarlett 6i6 2nd Gen — Windows 11 24H2 (Intel/AMD + ARM64): works (range rows) — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; macOS 26/15: works — https://support.focusrite.com/hc/en-gb/articles/12033372452754
+- Elgato Game Capture HD60 X — macOS 11+ (M1 or Intel 4th-gen i5): works — https://help.elgato.com/hc/ko/articles/5293623183501
+- Elgato Game Capture 4K X — macOS 11+: works — https://help.elgato.com/hc/en-us/articles/23635913547021-Elgato-Game-Capture-4K-X-System-Requirements
+
+Note: macOS split support (14/15 yes, 26 no) is shown as "partial", since the page status shows the best report per system.
+Left out: Elgato HD60 X / 4K X / HD60 S on Windows 11 (pages only say "Windows 10 (64-bit)"), Razer Kiyo Pro (razer.com lists no OS versions), MX497 (CUPS on macOS 14 only; no W11 page checked), Brother (support.brother.com blocks fetching).
+User reports: no new open issues (#1, #2 already processed).

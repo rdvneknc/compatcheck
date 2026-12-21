@@ -22,7 +22,7 @@ const gx6070W11 = canonAsiaW11('MAXIFY GX6070', 'GX6000 series Driver setup pack
 
 // ---------------------------------------------------------------- Behringer U-Phoria (product pages)
 
-function behringerMac(model: string, url: string): Report {
+export function behringerMac(model: string, url: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {
