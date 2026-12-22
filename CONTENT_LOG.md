@@ -557,3 +557,17 @@ Left out: MAXIFY MB5170/MB5470 W11 pages with suffix …27 (Windows Server-only 
 Ideas for next runs: iP110 (CUPS on 14/15, not 26), PRO-200 / PRO-200S (AirPrint), TR4570S / TR4670, TS7770, MAXIFY GX7070, MAXIFY iB4170.
 
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-22 (run 2026-12-22b)
+
+New devices (file: src/data/devices-2026-12-22b.ts):
+- Canon PIXMA MG2570S — Windows 11: works (MG2570S MP Drivers Ver.1.04) — https://asia.canon/en/support/0100533327?model=PIXMA+MG2570S ; macOS 14/15/26: works (CUPS driver) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice
+- Audient EVO 4, EVO 8, EVO 16 — Windows 10/11: works; macOS 10.13.6–15 (Intel + Apple silicon): works (page updated Dec 2026, does not yet name macOS 26) — https://support.audient.com/hc/en-us/articles/7956519800852-EVO-Range-Compatibility
+- Steinberg UR24C, UR44C, UR816C — Windows 11: compatible (version 1.5.0) — https://www.steinberg.help/r/windows-11-product-compatibility ; macOS 26 Tahoe: compatible on Intel, native on Apple silicon (driver 4.1.0) — https://www.steinberg.help/r/macos-tahoe-steinberg-product-compatibility
+- Steinberg IXO22 — Windows 11: compatible ("IXO Series", 2.1.6); macOS 26 Tahoe: compatible/native (driver 3.1.7) — same two Steinberg pages
+
+Extra reports for existing devices:
+- HP LaserJet Professional P1102 — macOS 26.2: broken (could not be added; HP community expert says HP does not list 26.2 as supported) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/P1102-MacOS-Tahoe-26-2/m-p/9583270
+
+Left out: MP237 / MP287 / MG2470 / MG2570 / MG3070 / MG3670 (already on the site with the same sources), HP LaserJet 1020 Plus on macOS 26 (single unresolved thread), Logitech StreamCam macOS (Logitech page covers only the Capture app), Arturia MiniFuse (Windows 11 page names no models), Epson / Brother macOS lists (Epson has no per-model list; support.brother.com blocks fetching).
+User reports: no new open issues (#1, #2 already processed).
