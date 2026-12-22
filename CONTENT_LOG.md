@@ -537,3 +537,23 @@ New devices (file: src/data/devices-2026-12-21b.ts):
 Note: macOS split support (14/15 yes, 26 no) is shown as "partial", since the page status shows the best report per system.
 Left out: Elgato HD60 X / 4K X / HD60 S on Windows 11 (pages only say "Windows 10 (64-bit)"), Razer Kiyo Pro (razer.com lists no OS versions), MX497 (CUPS on macOS 14 only; no W11 page checked), Brother (support.brother.com blocks fetching).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-22 (run 2026-12-22a)
+
+New devices (file: src/data/devices-2026-12-22a.ts):
+- Canon PIXMA MG5570 — Windows 11: works (MG5500 series MP Drivers Ver. 1.02) — https://asia.canon/en/support/0100609501?model=PIXMA+MG5570 ; macOS 14/15/26: broken ("Not Supported") — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice
+- Canon PIXMA MG7570 — Windows 11: works (MG7500 series MP Drivers Ver. 1.01) — https://asia.canon/en/support/0100601101?model=PIXMA+MG7570 ; macOS: broken ("Not Supported") — Canon Asia macOS list
+- Canon PIXMA MX497 — Windows 11: works (MX490 series MP Drivers Ver. 1.02) — https://asia.canon/en/support/0100652501?model=PIXMA+MX497 ; macOS: partial (CUPS driver on 14 only, not 15/26) — Canon Asia macOS list
+- Canon MAXIFY MB5170 — Windows 11: works (MB5170 MP Drivers Ver.1.05) — https://asia.canon/en/support/0100733226?model=MAXIFY+MB5170 ; macOS 14/15/26: works (CUPS driver) — Canon Asia macOS list
+- Canon MAXIFY MB5470 — Windows 11: works (MB5470 MP Drivers Ver.1.05) — https://asia.canon/en/support/0100735526?model=MAXIFY+MB5470 ; macOS 14/15/26: works (CUPS driver) — Canon Asia macOS list
+- Solid State Logic SSL 2, SSL 2+ — Windows 10+ with SSL ASIO/WDM driver (no Windows on ARM): works; macOS (class compliant, Apple-maintained versions, M1–M4): works; Linux: works for basic I/O in SSL's tests (Ubuntu 18.04.3/19.10/20.04, Fedora 32), not officially supported — https://support.solidstatelogic.com/hc/en-gb/articles/4408964173073-SSL-2-and-2-compatibility
+- Universal Audio Volt 2, Volt 276 — Windows 10/11 64-bit (ASIO recommended, no ARM): works; macOS 11+ Intel/Apple silicon: works — https://help.uaudio.com/hc/en-us/articles/4409494301204 (updated Sept 2026)
+
+Extra reports for existing devices:
+- CanoScan LiDE 220 — macOS 14/15/26: works with Canon's ICA scanner driver — Canon Asia macOS list
+- CanoScan LiDE 120 — macOS 14/15/26: broken ("Not Supported") — Canon Asia macOS list
+
+Left out: MAXIFY MB5170/MB5470 W11 pages with suffix …27 (Windows Server-only variant; the …26 pages list Windows 11 and are used), MG5470 / MG6470 Windows 11 (Canon pages list Windows 10 only), iP110 and PRO-200 (driver pages could not be read this run, fetch rate limit), MOTU M2/M4 (MOTU's Windows 11 note names no models).
+Ideas for next runs: iP110 (CUPS on 14/15, not 26), PRO-200 / PRO-200S (AirPrint), TR4570S / TR4670, TS7770, MAXIFY GX7070, MAXIFY iB4170.
+
+User reports: no new open issues (#1, #2 already processed).
