@@ -16,7 +16,7 @@ const ROLAND_WIN = { label: 'Roland: Compatibility with Windows', url: 'https://
 const ROLAND_MAC = { label: 'Roland: Compatibility with macOS', url: 'https://www.roland.com/us/support/support_news/25090811m1/' };
 const ROLAND_MAC_OLD = { label: 'Roland: Compatibility with macOS (four generations and earlier)', url: 'https://www.roland.com/au/support/support_news/25090811m2' };
 
-function rolandW11Driver(model: string): Report {
+export function rolandW11Driver(model: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {
@@ -35,7 +35,7 @@ function rolandW11Driver(model: string): Report {
   };
 }
 
-function rolandW11AutoDriver(model: string): Report {
+export function rolandW11AutoDriver(model: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {
@@ -54,7 +54,7 @@ function rolandW11AutoDriver(model: string): Report {
   };
 }
 
-function rubixMac(model: string): Report {
+export function rubixMac(model: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {

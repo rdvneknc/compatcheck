@@ -592,3 +592,21 @@ Extra reports for existing devices:
 
 Left out: CanoScan 5600F Windows 11 (Canon pages list up to Windows 10 only), Epson Perfection 2480 (Epson page shows no files, no statement), HP DeskJet 2540 / LaserJet P2055 / LaserJet 1320 on Windows 11 (threads without a confirmed fix), Creative Sound Blaster X G6 / X3 (no OS versions on Creative pages), MOTU M2/M4 (only a 2023 Sonoma note), Brother / Epson Korea Tahoe lists (pages could not be fetched).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-23 (run 2026-12-23b)
+
+New devices (file: src/data/devices-2026-12-23b.ts):
+- Canon PIXMA G1000 — Windows 11: works (G1000 series Printer Driver Ver.2.91) — https://asia.canon/en/support/0100697702?model=PIXMA+G1000 ; macOS 14/15/26: works (CUPS driver) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice
+- Canon PIXMA TR150 — Windows 11: works (TR150 series Printer Driver Ver.1.03) — https://asia.canon/en/support/0101069903?model=PIXMA+TR150 ; macOS 14/15/26: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA iX6560 — Windows 11: works (iX6500 series Printer Driver Ver. 2.56c) — https://asia.canon/en/support/0100683201?model=PIXMA+iX6560 ; macOS 14/15/26: broken ("Not Supported"; last CUPS driver 16.60.0.0 covers macOS 11–12 only) — Canon Asia macOS list
+- Canon PIXMA MG6670 — Windows 11: works (MG6600 series MP Drivers Ver. 1.01) — https://asia.canon/en/support/0100598901?model=PIXMA+MG6670 ; macOS 14/15/26: broken ("Not Supported") — Canon Asia macOS list
+- Canon PIXMA E480 — Windows 11: works (E480 series MP Drivers Ver. 1.02) — https://asia.canon/en/support/0100653601?model=PIXMA+E480 ; macOS 14/15/26: broken ("Not Supported") — Canon Asia macOS list
+- Canon PIXMA GM2070 — Windows 11: works (GM2070 Printer Driver Ver.1.02) — https://asia.canon/en/support/0101026913?model=PIXMA+GM2070 ; macOS 14/15/26: broken ("Not Supported") — Canon Asia macOS list
+- Canon PIXMA GM4070 — Windows 11: works (GM4070 MP Drivers Ver.1.02) — https://asia.canon/en/support/0101046813?model=PIXMA+GM4070 ; macOS 14/15/26: broken ("Not Supported") — Canon Asia macOS list
+- Roland Rubix44 — Windows 11: works (Roland driver) — https://www.roland.com/us/support/support_news/25090811win1 ; macOS 26/15: works (built-in driver) — https://www.roland.com/us/support/support_news/25090811m1/
+- Roland UA-4FX2 — Windows 11: works (driver downloads automatically) — Roland Windows table
+- Roland UA-101, UA-4FX — Windows 11: broken ("No", no plans to support) — Roland Windows table
+- Razer Kiyo Pro — macOS: partial (works as a generic UVC webcam; no Synapse for Mac, settings / 120° FOV only via third-party apps) — https://insider.razer.com/broadcaster-13/why-is-there-no-mac-software-for-the-kiyo-pro-44961
+
+Left out: Canon imageCLASS MF4450 / i-SENSYS MF4400 Windows 11 (Canon Asia driver lists Windows 10 as newest; Canon USA community thread unresolved), Canon imageCLASS MF4350d (thread could not be opened), Razer Kiyo / Kiyo Pro Windows 11 (Razer's product pages give no OS list), Roland UA-4FX2 macOS ("-" in Roland's table), Brother Tahoe statement (support.brother.com blocks fetching).
+User reports: no new open issues (#1, #2 already processed).
