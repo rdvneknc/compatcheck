@@ -131,7 +131,7 @@ function sslLinux(model: string): Report {
 
 const VOLT_SRC = { label: 'Universal Audio: Volt system requirements', url: 'https://help.uaudio.com/hc/en-us/articles/4409494301204' };
 
-function voltW11(model: string): Report {
+export function voltW11(model: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {
@@ -150,7 +150,7 @@ function voltW11(model: string): Report {
   };
 }
 
-function voltMac(model: string): Report {
+export function voltMac(model: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {

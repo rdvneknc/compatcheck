@@ -571,3 +571,24 @@ Extra reports for existing devices:
 
 Left out: MP237 / MP287 / MG2470 / MG2570 / MG3070 / MG3670 (already on the site with the same sources), HP LaserJet 1020 Plus on macOS 26 (single unresolved thread), Logitech StreamCam macOS (Logitech page covers only the Capture app), Arturia MiniFuse (Windows 11 page names no models), Epson / Brother macOS lists (Epson has no per-model list; support.brother.com blocks fetching).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-23 (run 2026-12-23a)
+
+New devices (file: src/data/devices-2026-12-23a.ts):
+- Canon PIXMA iP110 — Windows 11: works (iP110 series Printer Driver Ver. 1.01) — https://id.canon/en/support/0100617601 ; macOS: partial (CUPS driver on 14/15, "Not Supported" on 26) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice
+- Canon PIXMA TR4570S — Windows 11: works (TR4500 series Full Driver & Software Package 1.4) — https://in.canon/en/support/0100961803 ; macOS 14/15/26: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA TR4670S — Windows 11: works (TR4670S/E4570 series MP Driver Ver.1.05) — https://asia.canon/en/support/0101116816?model=PIXMA+E4570 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon PIXMA TS7770 — Windows 11: works (TS7770 MP Drivers v.1.04) — https://asia.canon/en/support/0101198814?model=PIXMA+TS7770 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon MAXIFY GX7070 — Windows 11: works (GX7070 MP Driver Ver.1.04) — https://asia.canon/en/support/0101102518?model=MAXIFY+GX7070 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Canon MAXIFY iB4170 — Windows 11: works (iB4170 Printer Driver Ver.1.02) — https://asia.canon/en/support/0100741126?model=MAXIFY+iB4170 ; macOS: works (CUPS on 14, AirPrint on 15/26) — Canon Asia macOS list
+- Canon PIXMA PRO-200 — Windows 11: works (PRO-200 Printer Driver Ver.1.02) — https://asia.canon/en/support/0101085403?model=PIXMA+PRO-200 ; macOS: works (AirPrint) — Canon Asia macOS list
+- Zoom U-24, U-44, AMS-22, AMS-24 — Windows 11: compatible (list as of March 2023) — https://zoomcorp.com/en/jp/news/Windows11/ ; macOS 26 Tahoe: compatible on Apple silicon and Intel (Jan 2026) — https://zoomcorp.com/en/gb/news/macos_tahoe/
+- Universal Audio Volt 1, Volt 476 — Windows 10/11 64-bit (no ARM): works; macOS 11+: works — https://help.uaudio.com/hc/en-us/articles/4409494301204 (updated Sept 2026)
+- AVerMedia Live Gamer Portable 2 Plus (GC513) — Windows 10/11: works; macOS: partial (Intel Macs only, no Apple silicon) — https://www.avermedia.com/product-detail/GC513
+
+Extra reports for existing devices:
+- CanoScan LiDE 300 — macOS 14/15/26: works (Canon list gives AirPrint) — Canon Asia macOS list
+- HP LaserJet Pro MFP M26nw (M25–M27 series) — macOS 15.7: works with the driver from another regional HP page (accepted solution) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/HP-LaserJet-Pro-MFP-M26a-printer-driver-for-MacOS-15-Sequoia/td-p/9593716
+
+Left out: CanoScan 5600F Windows 11 (Canon pages list up to Windows 10 only), Epson Perfection 2480 (Epson page shows no files, no statement), HP DeskJet 2540 / LaserJet P2055 / LaserJet 1320 on Windows 11 (threads without a confirmed fix), Creative Sound Blaster X G6 / X3 (no OS versions on Creative pages), MOTU M2/M4 (only a 2023 Sonoma note), Brother / Epson Korea Tahoe lists (pages could not be fetched).
+User reports: no new open issues (#1, #2 already processed).
