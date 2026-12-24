@@ -31,7 +31,7 @@ function epsonPrinterW11(model: string): Report {
   };
 }
 
-function epsonScannerW11(model: string): Report {
+export function epsonScannerW11(model: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {

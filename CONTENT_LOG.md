@@ -610,3 +610,15 @@ New devices (file: src/data/devices-2026-12-23b.ts):
 
 Left out: Canon imageCLASS MF4450 / i-SENSYS MF4400 Windows 11 (Canon Asia driver lists Windows 10 as newest; Canon USA community thread unresolved), Canon imageCLASS MF4350d (thread could not be opened), Razer Kiyo / Kiyo Pro Windows 11 (Razer's product pages give no OS list), Roland UA-4FX2 macOS ("-" in Roland's table), Brother Tahoe statement (support.brother.com blocks fetching).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-24 (run 2026-12-24a)
+
+New devices (file: src/data/devices-2026-12-24a.ts):
+- Epson L110, L385, L405, L485 — Windows 11: works (listed "Yes" in the ink-tank section of Epson's Windows 11 list) — https://download.epson.com.sg/generic_brochures/Windows_11.pdf
+- Epson WorkForce DS-310, DS-410, DS-530, ES-50 — Windows 11: works (listed "Yes" in the scanner section of the same Epson list) — https://download.epson.com.sg/generic_brochures/Windows_11.pdf
+- Arturia MiniFuse 1, 2, 4 — Windows 11: works on Intel/AMD, drivers not supported on Windows on ARM — https://support.arturia.com/hc/en-us/articles/4407871884818-Compatibility-with-Windows-11 (updated Oct 2026) ; macOS 26 Tahoe: works (current hardware validated, Feb 2026) — https://support.arturia.com/hc/en-us/articles/22274015764380-Compatibility-macOS-Tahoe
+
+Code: exported epsonScannerW11 from devices-2026-12-13a.ts for reuse.
+
+Left out: Canon CanoScan LiDE 120/220/400 and PIXMA G2000/G3000/G2010/G3010/MG2470/MG3670/TS5070/E410/E470/MP287/MP237/MG2970 (already fully covered by earlier runs), Epson L120/L3100/L3060/L805 etc. (marked "No" in Epson's list, which only means no Epson Windows 11 driver is listed, not that they fail), Epson macOS 26 (Epson's Tahoe pages give no per-model list), Yamaha AG03/AG06 (Yamaha compatibility PDF could not be read row by row), AVerMedia PW313/PW315 webcams (no Windows 11 / current macOS statement on AVerMedia pages).
+User reports: no new open issues (#1, #2 already processed).
