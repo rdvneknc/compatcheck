@@ -622,3 +622,16 @@ Code: exported epsonScannerW11 from devices-2026-12-13a.ts for reuse.
 
 Left out: Canon CanoScan LiDE 120/220/400 and PIXMA G2000/G3000/G2010/G3010/MG2470/MG3670/TS5070/E410/E470/MP287/MP237/MG2970 (already fully covered by earlier runs), Epson L120/L3100/L3060/L805 etc. (marked "No" in Epson's list, which only means no Epson Windows 11 driver is listed, not that they fail), Epson macOS 26 (Epson's Tahoe pages give no per-model list), Yamaha AG03/AG06 (Yamaha compatibility PDF could not be read row by row), AVerMedia PW313/PW315 webcams (no Windows 11 / current macOS statement on AVerMedia pages).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-24 (run 2026-12-24b)
+
+New devices (file: src/data/devices-2026-12-24b.ts):
+- Canon PIXMA MX397 — Windows 11: works (MX390 series MP Drivers Ver. 1.00) — https://asia.canon/en/support/0100476801 ; macOS 14/15/26: broken ("Not Supported") — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice?page=1
+- Canon PIXMA MX727 — Windows 11: works (MX720 series MP Drivers Ver.1.01) — https://asia.canon/en/support/0100477601?model=PIXMA+MX727 ; macOS 14/15/26: broken ("Not Supported") — Canon Asia macOS list
+- Canon PIXMA MX927 — Windows 11: works (MX920 series MP Drivers Ver.1.01) — https://asia.canon/en/support/0100477801?model=PIXMA+MX927 ; macOS 14/15/26: broken ("Not Supported"; last CUPS driver 16.40.1.0 covers up to macOS 10.15) — Canon Asia macOS list
+- Canon PIXMA PRO-1 — Windows 11: works (PRO-1 series Printer Driver Ver.2.03) — https://my.canon/en/support/0100402101 ; macOS 14/15/26: broken ("Not Supported") — Canon Asia macOS list
+- Steinberg UR28M, UR824 (Windows 11 version 2.2.2; Tahoe version 2.3.0) and UR-RT2, UR-RT4 (Windows 11 version 1.1.2; Tahoe version 1.2.0) — Windows 11: works (table dated 2024-01-29) — https://www.steinberg.help/r/windows-11-product-compatibility ; macOS 26 Tahoe: works on Intel and native on Apple silicon with Yamaha Steinberg USB Driver 3.1.7+ (table dated 2026-07-17) — https://www.steinberg.help/r/macos-tahoe-steinberg-product-compatibility
+- PreSonus AudioBox USB — Windows 11: works (Universal Control 3.6) — https://support.presonus.com/hc/en-us/articles/4404160624653-Windows-11-Compatibility-with-PreSonus-Products ; macOS 26 Tahoe: works (Universal Control 4.7.1) — https://support.presonus.com/hc/en-us/articles/39570418779277-macOS-26-Tahoe-iOS-26-iPadOS-26-Compatibility-with-PreSonus-products
+
+Left out: Canon PIXMA MG6470 / MG4270 / iP100 Windows 11 (Canon Asia drivers list Windows 10 as newest), Canon MG7120 / MX922 macOS (community threads without a confirmed fix), HP LaserJet M1536dnf / DeskJet 1510 / LaserJet 1018 (HP community threads unanswered), Elgato HD60 S+ (requirements page names only Windows 10 and macOS 10.13+), MOTU M2/M4 (MOTU Windows 11 note names no products), Brother Tahoe statements (support.brother.com blocks fetching), Epson macOS 26 (no per-model list), PreSonus AudioBox 44VSL / 1818VSL (VSL software discontinued; Tahoe note unclear), Steinberg CI2/CI2+ (left for a later run).
+User reports: no new open issues (#1, #2 already processed).
