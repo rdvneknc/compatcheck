@@ -635,3 +635,19 @@ New devices (file: src/data/devices-2026-12-24b.ts):
 
 Left out: Canon PIXMA MG6470 / MG4270 / iP100 Windows 11 (Canon Asia drivers list Windows 10 as newest), Canon MG7120 / MX922 macOS (community threads without a confirmed fix), HP LaserJet M1536dnf / DeskJet 1510 / LaserJet 1018 (HP community threads unanswered), Elgato HD60 S+ (requirements page names only Windows 10 and macOS 10.13+), MOTU M2/M4 (MOTU Windows 11 note names no products), Brother Tahoe statements (support.brother.com blocks fetching), Epson macOS 26 (no per-model list), PreSonus AudioBox 44VSL / 1818VSL (VSL software discontinued; Tahoe note unclear), Steinberg CI2/CI2+ (left for a later run).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-25 (run 2026-12-25a)
+
+New devices (file: src/data/devices-2026-12-25a.ts):
+- Canon imageCLASS MF241d — Windows 11: works (MF241d MFDrivers V5.20, UFR II V21.75 / ScanGear V11.3) — https://asia.canon/en/support/0100772902
+- Canon imageCLASS MF244dw, MF249dw — Windows 11: works (MF249dw/MF246dn/MF244dw MFDrivers V5.20) — https://asia.canon/en/support/0100772901
+- Canon imageCLASS MF232w, MF237w — Windows 11: works (MF237w/MF232w MFDrivers V5.20) — https://asia.canon/en/support/0100772501
+- Canon imageCLASS MF212w — Windows 11: works (MF217w/MF216n/MF212w MFDrivers V4.50) — https://asia.canon/en/support/0100624201
+- Steinberg CI1 (version 2.0.4) and CI2 / CI2+ (version 1.9.9) — Windows 11: works (table dated 2024-01-29) — https://www.steinberg.help/r/windows-11-product-compatibility ; macOS 26 Tahoe: broken ("Not compatible" on Intel and Apple silicon, table dated 2026-07-17) — https://www.steinberg.help/r/macos-tahoe-steinberg-product-compatibility
+- M-Audio M-Track Duo — Windows 11: works — https://support.m-audio.com/en/support/solutions/articles/69000810071-m-audio-windows-11-compatibility ; macOS 26 Tahoe: broken ("Not Supported" on Intel and Apple silicon) — https://support.m-audio.com/en/support/solutions/articles/69000872803-m-audio-macos-26-tahoe-compatibility
+- M-Audio M-Track Duo HD, M-Track 2x2M, AIR 192|8 — Windows 11: works ; macOS 26 Tahoe: works on Intel and Apple silicon — same two M-Audio pages
+
+Code: exported steinbergW11v from devices-2026-12-24b.ts for reuse.
+
+Left out: Canon imageCLASS macOS (no per-model Canon statement found), Brother Windows 11 / Tahoe lists (support.brother.com refuses fetching), HP LaserJet P1005 / M1005 Windows 11 (HP community threads without a confirmed fix; one could not be opened), Canon MF416dw (thread has only a question), Steinberg MR816 (not in the Tahoe table), M-Audio M-Track 8x4M / M-Track II (not in the Tahoe table; left for a later run).
+User reports: no new open issues (#1, #2 already processed).
