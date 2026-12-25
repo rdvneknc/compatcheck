@@ -651,3 +651,23 @@ Code: exported steinbergW11v from devices-2026-12-24b.ts for reuse.
 
 Left out: Canon imageCLASS macOS (no per-model Canon statement found), Brother Windows 11 / Tahoe lists (support.brother.com refuses fetching), HP LaserJet P1005 / M1005 Windows 11 (HP community threads without a confirmed fix; one could not be opened), Canon MF416dw (thread has only a question), Steinberg MR816 (not in the Tahoe table), M-Audio M-Track 8x4M / M-Track II (not in the Tahoe table; left for a later run).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-25 (run 2026-12-25b)
+
+New devices (file: src/data/devices-2026-12-25b.ts):
+- Canon imageCLASS MF4450 — Windows 11: works (MF4450/4430/4410 MF Drivers Ver. 20.31, 64-bit) — https://canon.jp/support/software/os/select?os=159&pr=3070 ; macOS 26 Tahoe: works (listed among supported systems) — https://canon.jp/support/software/os?pr=3070
+- Canon i-SENSYS MF4410 — Windows 11: works (same MF Drivers 20.31) — https://canon.jp/support/software/os/select?pr=3073&os=159 ; macOS 26 Tahoe: works (MF Printer Driver 10.11.14, Scanner Driver 2.15.22) — https://canon.jp/support/software/os/select?pr=3073&os=170
+- Canon i-SENSYS MF226dn — Windows 11: works (MF229dw/226dn/224dw/222dw MF Drivers 21.20) — https://canon.jp/support/software/os/select?os=159&pr=3681 ; macOS 26 Tahoe: works (listed) — https://canon.jp/support/software/os?pr=3681
+- Canon imageCLASS MF229dw — Windows 11: works (same MF Drivers 21.20) — https://canon.jp/support/software/os/select?os=159&pr=3681 ; macOS 26 Tahoe: works (listed) — https://canon.jp/support/software/os?pr=3680
+- Native Instruments Traktor Audio 2 MK2, Traktor Audio 6 — Windows 11: works (NI hardware table) — https://support.native-instruments.com/support/solutions/articles/69000879304-native-access-windows-11-compatibility-news ; macOS 26 Tahoe: works (statement updated Jan 2026) — https://support.native-instruments.com/hc/en-us/articles/30349331442717-macOS-26-Tahoe-Compatibility-Statement
+- M-Audio M-Track Eight, AIR 192|14 — Windows 11: works — https://support.m-audio.com/en/support/solutions/articles/69000810071-m-audio-windows-11-compatibility ; macOS 26 Tahoe: works on Intel and Apple silicon — https://support.m-audio.com/en/support/solutions/articles/69000872803-m-audio-macos-26-tahoe-compatibility
+
+Extra reports for existing devices:
+- Canon imageCLASS MF249dw — macOS 26 Tahoe: works (MF Printer Driver 10.11.14, Scanner Driver 2.15.22) — https://canon.jp/support/software/os/select?os=170&pr=4540
+- Canon imageCLASS MF4890dw — macOS 26 Tahoe: works (same drivers) — https://canon.jp/support/software/os/select?os=170&pr=3367
+
+Code: exported niHardwareW11 from devices-2026-12-20b.ts for reuse.
+
+Note: Canon Japan (canon.jp/support/software/os?pr=…) has per-model Windows 11 and macOS 26 download pages for Satera laser models that share names with imageCLASS / i-SENSYS models — a good source for later runs (e.g. MF4870dn, MF242dw, MF236n, MF269dw seen with macOS 26 drivers). Canon MF4150 left out (macOS 26 page has no scanner driver; partial support not stated explicitly).
+Left out: HP Windows 11 lists (HP knowledge base only links to lists that could not be read), Brother (support pages not readable), Traktor Audio 10 (left for later), M-Track 8x4M / M-Track II / Plus II (Windows 11 only; not in the Tahoe table).
+User reports: no new open issues (#1, #2 already processed).

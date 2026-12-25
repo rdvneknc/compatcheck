@@ -24,7 +24,7 @@ const e4570W11 = canonAsiaW11('PIXMA E4570', 'TR4670S/E4570 series MP Driver Ver
 const NI_W11 = { label: 'Native Instruments: Windows 11 compatibility', url: 'https://support.native-instruments.com/support/solutions/articles/69000879304-native-access-windows-11-compatibility-news' };
 const NI_TAHOE = { label: 'Native Instruments: macOS 26 Tahoe compatibility statement', url: 'https://support.native-instruments.com/hc/en-us/articles/30349331442717-macOS-26-Tahoe-Compatibility-Statement' };
 
-function niHardwareW11(model: string): Report {
+export function niHardwareW11(model: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {
