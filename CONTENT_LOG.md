@@ -690,3 +690,26 @@ Code: exported canonJpW11 / canonJpTahoe / canonJpTahoeListed / niTahoe from dev
 
 Left out: Logitech C525 macOS Tahoe audio "fix" (MacRumors thread author retracted it), Canon Satera MF8570Cdw / MF6570 / LBP6230 / LBP7110C (Japanese model names that do not exactly match imageCLASS / i-SENSYS names), NI Audio 8 DJ on Tahoe (only an unofficial open-source driver in a community thread), Scarlett 18i6 (1st Gen) (left for later).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-26 (run 2026-12-26b)
+
+New devices (file: src/data/devices-2026-12-26b.ts):
+- Epson L850, Expression Home XP-2100, WorkForce WF-2850, WorkForce WF-7710, LQ-310 (as "LQ-310/350") — Windows 11: works ("Yes" in Epson's Windows 11 list) — https://download.epson.com.sg/generic_brochures/Windows_11.pdf
+- Focusrite Scarlett Solo (1st Gen) — Windows 11: works (Intel/AMD + ARM64, no notes) — https://support.focusrite.com/hc/en-gb/articles/14369604878738-Focusrite-compatibility-on-Windows ; macOS 26 Tahoe / 15 Sequoia: works (Scarlett 1st Gen row) — https://support.focusrite.com/hc/en-gb/articles/12033372452754-Focusrite-compatibility-on-macOS (both updated 2026-12-24)
+- Focusrite Scarlett 18i6 (1st Gen) — Windows 11: works (MixControl in C:\Program Files\Focusrite\Drivers\smc) ; macOS: partial (⚠️ on Sequoia/Tahoe, invalid clock source warning, no MixControl on Tahoe) — same two pages
+- BOSS GT-100 (listed as "GT-100 Ver.2") — Windows 11: works (driver + editor download; no ARM / virtual Windows) — https://www.boss.info/global/support/support_news/25090811win1/ ; macOS 26 Tahoe: works — https://www.boss.info/us/support/support_news/25090811m1/ (both updated 2026-10-30)
+- BOSS ME-25 — Windows 11: broken (in the "not supported" list) ; macOS 26 Tahoe: broken ("No" for driver and editor) — same two pages
+
+Extra reports for existing devices (macOS: broken — Canon Japan's per-model OS list ends at an old Mac version and Canon provides no drivers for unlisted OS):
+- CanoScan LiDE 210 (macOS 10.15) — https://canon.jp/support/software/os?pr=3041
+- CanoScan LiDE 500F (Mac OS X 10.6) — https://canon.jp/support/software/os?pr=330
+- CanoScan LiDE 60 (Mac OS X 10.6) — https://canon.jp/support/software/os?pr=331
+- CanoScan 4400F (OS X 10.9) — https://canon.jp/support/software/os?pr=306
+- CanoScan 5600F (macOS 10.14) — https://canon.jp/support/software/os?pr=2700
+- CanoScan 8800F (OS X 10.10) — https://canon.jp/support/software/os?pr=2538
+- CanoScan 9000F (macOS 10.13) — https://canon.jp/support/software/os?pr=3009
+
+Code: exported epsonPrinterW11 (13a), DOT_MATRIX (15a), scarlett1W11 (26a) for reuse.
+
+Left out: Canon MF264dw / LBP162 (Japanese models use Japan-only LIPS LX drivers or different names), CanoScan LiDE 700F / 5600F / LiDE 60 Windows 11 (Canon lists only up to Windows 10 / 7; no verified Win11 statement), Canon MF222dw (no exact non-Japanese name match), Creative Windows 11 list (page could not be fetched), Razer Kiyo (no official OS statement found), Focusrite Scarlett 2i4 (2nd Gen) and BOSS ME-80 / GT-1000 / KATANA-100 MkII (verified, left for a later run).
+User reports: no new open issues (#1, #2 already processed).

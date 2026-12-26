@@ -13,7 +13,7 @@ const FIREWIRE_AUDIO: Localized<string> = { en: 'FireWire audio interface', de: 
 
 const EPSON_W11_SRC = { label: 'Epson (official Windows 11 support list)', url: 'https://download.epson.com.sg/generic_brochures/Windows_11.pdf' };
 
-function epsonPrinterW11(model: string): Report {
+export function epsonPrinterW11(model: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {
