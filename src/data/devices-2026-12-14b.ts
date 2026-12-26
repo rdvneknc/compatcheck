@@ -8,7 +8,6 @@
 import type { Device, Localized, Report } from './devices';
 import { hpNoWin11 } from './templates';
 import { AUDIO_KIND, WEBCAM_KIND, canonMacCups, canonMacUnsupported, canonPixma } from './devices-2026-12-13b';
-import { scarlett3Mac } from './devices-2026-12-13a';
 
 const INKJET_PRINTER: Localized<string> = { en: 'Inkjet printer', de: 'Tintenstrahldrucker', fr: 'Imprimante jet d\'encre', es: 'Impresora de inyección de tinta', it: 'Stampante a getto d\'inchiostro', ja: 'インクジェットプリンター', nl: 'Inkjetprinter', pt: 'Impressora jato de tinta', tr: 'Mürekkep püskürtmeli yazıcı' };
 
@@ -189,7 +188,7 @@ export const run20261214b: Device[] = [
   canonPixma('canon-pixma-mg2970', 'PIXMA MG2970', canonMacUnsupported('PIXMA MG2970')),
   canonPixma('canon-pixma-mg5470', 'PIXMA MG5470', canonMacUnsupported('PIXMA MG5470')),
   { slug: 'canon-pixma-ip7270', type: 'printers', brand: 'Canon', model: 'PIXMA iP7270', kind: INKJET_PRINTER, reports: [canonMacCups('PIXMA iP7270')] },
-  { slug: 'focusrite-scarlett-6i6-1st-gen', type: 'audio', brand: 'Focusrite', model: 'Scarlett 6i6 (1st Gen)', kind: AUDIO_KIND, reports: [focusriteW11('Scarlett 6i6 (1st Gen)'), scarlett3Mac('Scarlett 6i6 (1st Gen)')] },
+  { slug: 'focusrite-scarlett-6i6-1st-gen', type: 'audio', brand: 'Focusrite', model: 'Scarlett 6i6 (1st Gen)', kind: AUDIO_KIND, reports: [focusriteW11('Scarlett 6i6 (1st Gen)')] }, // macOS report: devices-2026-12-26a.ts (Focusrite now rates it partial on Tahoe),
   { slug: 'focusrite-forte', type: 'audio', brand: 'Focusrite', model: 'Forte', kind: AUDIO_KIND, reports: [forteW11, forteMac] },
   { slug: 'presonus-audiobox-22vsl', type: 'audio', brand: 'PreSonus', model: 'AudioBox 22VSL', kind: AUDIO_KIND, reports: [vsl22W11, vsl22Mac] },
   { slug: 'logitech-brio', type: 'webcams', brand: 'Logitech', model: 'BRIO (Brio 4K)', kind: WEBCAM_KIND, reports: [brioW11, brioMac] },

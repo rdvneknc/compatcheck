@@ -11,7 +11,7 @@ import { niHardwareW11 } from './devices-2026-12-20b';
 
 // ---------------------------------------------------------------- Canon Japan, Windows 11
 
-function canonJpW11(model: string, driver: string, url: string): Report {
+export function canonJpW11(model: string, driver: string, url: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {
@@ -32,7 +32,7 @@ function canonJpW11(model: string, driver: string, url: string): Report {
 // ---------------------------------------------------------------- Canon Japan, macOS 26 Tahoe
 
 /** Page that was opened at the macOS 26 software list itself (printer + scanner drivers shown). */
-function canonJpTahoe(model: string, url: string): Report {
+export function canonJpTahoe(model: string, url: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {
@@ -51,7 +51,7 @@ function canonJpTahoe(model: string, url: string): Report {
 }
 
 /** Page that was opened at the model's OS list (macOS 26 listed among the systems Canon provides software for). */
-function canonJpTahoeListed(model: string, url: string): Report {
+export function canonJpTahoeListed(model: string, url: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {
@@ -76,7 +76,7 @@ const MF220_DRV = 'MF229dw/226dn/224dw/222dw MF Drivers Ver. 21.20';
 
 const NI_TAHOE = { label: 'Native Instruments: macOS 26 Tahoe compatibility statement', url: 'https://support.native-instruments.com/hc/en-us/articles/30349331442717-macOS-26-Tahoe-Compatibility-Statement' };
 
-function niTahoe(model: string): Report {
+export function niTahoe(model: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {

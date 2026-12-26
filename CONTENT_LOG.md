@@ -671,3 +671,22 @@ Code: exported niHardwareW11 from devices-2026-12-20b.ts for reuse.
 Note: Canon Japan (canon.jp/support/software/os?pr=…) has per-model Windows 11 and macOS 26 download pages for Satera laser models that share names with imageCLASS / i-SENSYS models — a good source for later runs (e.g. MF4870dn, MF242dw, MF236n, MF269dw seen with macOS 26 drivers). Canon MF4150 left out (macOS 26 page has no scanner driver; partial support not stated explicitly).
 Left out: HP Windows 11 lists (HP knowledge base only links to lists that could not be read), Brother (support pages not readable), Traktor Audio 10 (left for later), M-Track 8x4M / M-Track II / Plus II (Windows 11 only; not in the Tahoe table).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-26 (run 2026-12-26a)
+
+New devices (file: src/data/devices-2026-12-26a.ts):
+- Canon i-SENSYS MF4570dn — Windows 11: works (MF4580dn/MF4570dn MF Drivers Ver. 20.31, 64-bit) — https://canon.jp/support/software/os/select?os=159&pr=3068 ; macOS 26 Tahoe: works (MF Printer Driver 10.11.14, Scanner Driver 2.15.22) — https://canon.jp/support/software/os/select?os=170&pr=3068
+- Canon i-SENSYS MF4870dn — Windows 11: works (MF4890dw/4870dn/4830d/4820d MF Drivers Ver. 20.90 + MF Toolbox) — https://canon.jp/support/software/os/select?os=159&pr=3366 ; macOS 26 Tahoe: works (same Mac drivers) — https://canon.jp/support/software/os/select?os=170&pr=3366
+- Canon imageCLASS MF242dw — Windows 11: works (listed) — https://canon.jp/support/software/os?pr=4543 ; macOS 26 Tahoe: works (same Mac drivers) — https://canon.jp/support/software/os/select?os=170&pr=4543
+- Canon imageCLASS MF236n — Windows 11 + macOS 26 Tahoe: works (both listed) — https://canon.jp/support/software/os?pr=4544
+- Canon imageCLASS MF269dw — Windows 11 + macOS 26 Tahoe: works (both listed) — https://canon.jp/support/software/os?pr=5082
+- Canon i-SENSYS LBP6030 — Windows 11 + macOS 26 Tahoe: works (both listed) — https://canon.jp/support/software/os?pr=3652
+- Native Instruments Traktor Audio 10 — Windows 11: works — https://support.native-instruments.com/support/solutions/articles/69000879304-native-access-windows-11-compatibility-news ; macOS 26 Tahoe: works (statement updated 2026-01-08) — https://support.native-instruments.com/hc/en-us/articles/30349331442717-macOS-26-Tahoe-Compatibility-Statement
+- Focusrite Scarlett 18i8 / 18i20 (1st Gen) — Windows 11: works (Intel/AMD + ARM64; MixControl in C:\Program Files\Focusrite\Drivers\smc) — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; macOS 26 Tahoe: partial (audio works, Scarlett MixControl does not) — https://support.focusrite.com/hc/en-gb/articles/12033372452754
+- Focusrite Scarlett 8i6 (1st Gen) — Windows 11: works (same page) ; macOS 26 Tahoe: partial (partial on all macOS versions, clock-source warning, no MixControl on Tahoe) — same macOS page
+
+Correction: Focusrite Scarlett 6i6 (1st Gen) macOS report changed from works to partial (Focusrite's page, updated 2026-12-24, says MixControl does not run on Tahoe); old report removed from devices-2026-12-14b.ts, new one in run20261226aExtra.
+Code: exported canonJpW11 / canonJpTahoe / canonJpTahoeListed / niTahoe from devices-2026-12-25b.ts for reuse.
+
+Left out: Logitech C525 macOS Tahoe audio "fix" (MacRumors thread author retracted it), Canon Satera MF8570Cdw / MF6570 / LBP6230 / LBP7110C (Japanese model names that do not exactly match imageCLASS / i-SENSYS names), NI Audio 8 DJ on Tahoe (only an unofficial open-source driver in a community thread), Scarlett 18i6 (1st Gen) (left for later).
+User reports: no new open issues (#1, #2 already processed).
