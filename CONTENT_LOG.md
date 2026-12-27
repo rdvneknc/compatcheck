@@ -730,3 +730,22 @@ Code: exported FIREWIRE_AUDIO (13a), GUITAR_AMP (17a), canonJpMacEnded (26b) for
 
 Left out: Brother oslist / macOS Tahoe statements (support.brother.com statement pages blocked fetching this run), HP LaserJet P2055dn / 1320, DeskJet 2540, Samsung ML-2510 / ML-2525W / ML-1610 Windows 11 (HP Community threads only have unconfirmed suggestions), CanoScan LiDE 110 macOS (Canon's newest Mac driver lists only macOS 10.15; no statement about newer versions), LiDE 200 / LiDE 40 / LiDE 600F / LiDE 700F (would be thin, Canon-end-of-list-only pages), BOSS GT-001 / GP-10 / MS-3 (verified, left for a later run). Printer coverage is light this run because the usual manufacturer lists were already used or unreachable.
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-27 (run 2026-12-27b)
+
+New devices (file: src/data/devices-2026-12-27b.ts):
+- BOSS GT-001, GP-10, MS-3 — Windows 11: works ("Yes (Download)" for driver and editor; no ARM / virtual Windows) — https://www.boss.info/au/support/support_news/25090811win1 ; macOS 26 Tahoe: works ("Yes (Download)", no remarks) — https://www.boss.info/au/support/support_news/25090811m1 (both updated 2026-10-30; reports link the same pages used in 27a)
+- Roland UA-1G, DUO-CAPTURE (UA-11) — Windows 11: broken ("No"; Windows 10 had a driver) — https://www.roland.com/us/support/support_news/25090811win1 (updated 2026-10-21)
+- Brother HL-5250DN — Windows 11: workaround (add manually with a generic PCL driver; confirmed by another owner, 2026-03) — https://learn.microsoft.com/en-us/answers/a/12417587
+
+Extra reports for existing devices:
+- Logitech HD Webcam C525, Webcam C170, QuickCam Pro 9000 — macOS: partial (in Logitech's "UVC cameras not officially supported on Mac, some features or apps may not work" list) — https://support.logi.com/hc/en-us/articles/360023207634
+- HP LaserJet M1536dnf MFP — Windows 11: partial (prints with HP full driver; no HP scan software, HP Smart doesn't see it over USB; scan with Windows Scan, duplex page orientation issue) — https://h30434.www3.hp.com/t5/Scanning-Faxing-Copying/No-hp-scanning-software-with-Win11-and-HP-LJ-MFP1536/td-p/9360280
+- Canon imageCLASS MF3010 — macOS: works (printing broken on Sonoma 14.0, fixed by macOS 14.1, owner report 2023-10) — https://community.usa.canon.com/t5/Printer-Software-Networking/Cannot-Print-on-imageCLASS-MF3010-due-to-OS-Sonoma-update/m-p/438222
+- Canon PIXMA MX340 — macOS: broken (newest Canon Mac driver is for OS X 10.11) — https://www.canon.com.au/printers/pixma-mx340/support
+- Canon PIXMA MG7120 — macOS: broken (MG7100 series CUPS/ICA drivers end at macOS 10.15; Australian page for MG7160) — https://www.canon.com.au/printers/pixma-mg7160
+
+Code: exported bossW11 / bossTahoe (27a) for reuse.
+
+Left out: Roland macOS rows (page's "not supported" note is ambiguous about QUAD-CAPTURE / UA-4FX2), Canon PIXMA MX360 Windows 11 (only an unconfirmed suggestion), HP DeskJet F2480 Windows 11 (confirmed fix used a third-party-hosted driver file), Samsung SCX-4300 Win11 print/scan split, PIXMA MX492 macOS (conflicting Sonoma/Sequoia threads), MF3010 scanning on Sequoia, HP LaserJet 1010/1200/1320/P2055dn, DeskJet 2540 (no confirmed outcome), Brother DCP-7065DN (unresolved Q&A). Brother statement pages and asia.canon still block fetching.
+User reports: no new open issues (#1, #2 already processed).

@@ -18,7 +18,7 @@ import { canonJpMacEnded } from './devices-2026-12-26b';
 const BOSS_WIN = { label: 'BOSS: compatibility with Windows', url: 'https://www.boss.info/au/support/support_news/25090811win1' };
 const BOSS_MAC = { label: 'BOSS: compatibility with macOS', url: 'https://www.boss.info/global/support/support_news/25090811m1/' };
 
-function bossW11(model: string): Report {
+export function bossW11(model: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {
@@ -37,7 +37,7 @@ function bossW11(model: string): Report {
   };
 }
 
-function bossTahoe(model: string): Report {
+export function bossTahoe(model: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {
