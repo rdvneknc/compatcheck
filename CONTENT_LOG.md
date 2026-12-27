@@ -713,3 +713,20 @@ Code: exported epsonPrinterW11 (13a), DOT_MATRIX (15a), scarlett1W11 (26a) for r
 
 Left out: Canon MF264dw / LBP162 (Japanese models use Japan-only LIPS LX drivers or different names), CanoScan LiDE 700F / 5600F / LiDE 60 Windows 11 (Canon lists only up to Windows 10 / 7; no verified Win11 statement), Canon MF222dw (no exact non-Japanese name match), Creative Windows 11 list (page could not be fetched), Razer Kiyo (no official OS statement found), Focusrite Scarlett 2i4 (2nd Gen) and BOSS ME-80 / GT-1000 / KATANA-100 MkII (verified, left for a later run).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-27 (run 2026-12-27a)
+
+New devices (file: src/data/devices-2026-12-27a.ts):
+- BOSS ME-80, GT-1000, KATANA-100 MkII — Windows 11: works ("Yes (Download)" for driver and editor; no ARM / virtual Windows) — https://www.boss.info/au/support/support_news/25090811win1 ; macOS 26 Tahoe: works ("Yes (Download)" for driver and editor, no remarks) — https://www.boss.info/global/support/support_news/25090811m1/ (both updated 2026-10-30)
+- BOSS GT-10 — Windows 11: broken ("No" for driver and editor; Windows 10 was "Yes") — same Windows page. Not on the macOS page, so no macOS report.
+- Focusrite Scarlett 2i4 (2nd Gen) — Windows 11: works (Intel/AMD + ARM64) — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; macOS 26 Tahoe / 15 Sequoia: works (Scarlett 2nd Gen row) — https://support.focusrite.com/hc/en-gb/articles/12033372452754 (both updated 2026-12-24)
+- Focusrite Saffire Pro 14 / Saffire Pro 24 / Saffire Pro 26 — Windows 11: broken; macOS: broken (Saffire FireWire range, "end of development support") — same two Focusrite pages
+
+Extra reports for existing devices (Canon Japan per-model OS lists; Canon provides no drivers for unlisted OS):
+- CanoScan LiDE 20 — Windows 11: broken (list ends at Windows 7 32-bit) ; macOS: broken (Mac OS X 10.5 and earlier) — https://canon.jp/support/software/os?pr=341
+- CanoScan LiDE 30 — Windows 11: broken (list ends at Windows Vista 32-bit) ; macOS: broken (Mac OS X 10.5 and earlier) — https://canon.jp/support/software/os?pr=340
+
+Code: exported FIREWIRE_AUDIO (13a), GUITAR_AMP (17a), canonJpMacEnded (26b) for reuse.
+
+Left out: Brother oslist / macOS Tahoe statements (support.brother.com statement pages blocked fetching this run), HP LaserJet P2055dn / 1320, DeskJet 2540, Samsung ML-2510 / ML-2525W / ML-1610 Windows 11 (HP Community threads only have unconfirmed suggestions), CanoScan LiDE 110 macOS (Canon's newest Mac driver lists only macOS 10.15; no statement about newer versions), LiDE 200 / LiDE 40 / LiDE 600F / LiDE 700F (would be thin, Canon-end-of-list-only pages), BOSS GT-001 / GP-10 / MS-3 (verified, left for a later run). Printer coverage is light this run because the usual manufacturer lists were already used or unreachable.
+User reports: no new open issues (#1, #2 already processed).

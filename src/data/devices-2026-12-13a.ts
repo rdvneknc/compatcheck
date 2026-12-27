@@ -7,7 +7,7 @@ import type { Device, Localized, Report } from './devices';
 const INKJET_AIO: Localized<string> = { en: 'All-in-one', de: 'Multifunktionsgerät', fr: 'Multifonction', es: 'Multifunción', it: 'Multifunzione', ja: '複合機', nl: 'All-in-one', pt: 'Multifuncional', tr: 'Çok fonksiyonlu' };
 const FLATBED: Localized<string> = { en: 'Flatbed scanner', de: 'Flachbettscanner', fr: 'Scanner à plat', es: 'Escáner plano', it: 'Scanner piano', ja: 'フラットベッドスキャナー', nl: 'Flatbedscanner', pt: 'Scanner de mesa', tr: 'Düz yataklı tarayıcı' };
 const AUDIO_KIND: Localized<string> = { en: 'USB audio interface', de: 'USB-Audiointerface', fr: 'Interface audio USB', es: 'Interfaz de audio USB', it: 'Interfaccia audio USB', ja: 'USB オーディオインターフェース', nl: 'USB-audio-interface', pt: 'Interface de áudio USB', tr: 'USB ses kartı' };
-const FIREWIRE_AUDIO: Localized<string> = { en: 'FireWire audio interface', de: 'FireWire-Audiointerface', fr: 'Interface audio FireWire', es: 'Interfaz de audio FireWire', it: 'Interfaccia audio FireWire', ja: 'FireWire オーディオインターフェース', nl: 'FireWire-audio-interface', pt: 'Interface de áudio FireWire', tr: 'FireWire ses kartı' };
+export const FIREWIRE_AUDIO: Localized<string> = { en: 'FireWire audio interface', de: 'FireWire-Audiointerface', fr: 'Interface audio FireWire', es: 'Interfaz de audio FireWire', it: 'Interfaccia audio FireWire', ja: 'FireWire オーディオインターフェース', nl: 'FireWire-audio-interface', pt: 'Interface de áudio FireWire', tr: 'FireWire ses kartı' };
 
 // ---------------------------------------------------------------- Epson (official Windows 11 list)
 

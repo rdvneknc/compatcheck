@@ -9,7 +9,7 @@ import { INKJET_AIO, LASER_AIO, brotherW11 } from './devices-2026-12-16b';
 
 const PHOTO_SCANNER: Localized<string> = { en: 'Flatbed photo scanner', de: 'Flachbett-Fotoscanner', fr: 'Scanner photo à plat', es: 'Escáner fotográfico plano', it: 'Scanner fotografico piano', ja: 'フラットベッドフォトスキャナー', nl: 'Flatbed-fotoscanner', pt: 'Scanner fotográfico de mesa', tr: 'Düz yataklı fotoğraf tarayıcı' };
 const THUNDERBOLT_AUDIO: Localized<string> = { en: 'Thunderbolt audio interface', de: 'Thunderbolt-Audiointerface', fr: 'Interface audio Thunderbolt', es: 'Interfaz de audio Thunderbolt', it: 'Interfaccia audio Thunderbolt', ja: 'Thunderbolt オーディオインターフェース', nl: 'Thunderbolt-audio-interface', pt: 'Interface de áudio Thunderbolt', tr: 'Thunderbolt ses kartı' };
-const GUITAR_AMP: Localized<string> = { en: 'Guitar amp with USB audio', de: 'Gitarrenverstärker mit USB-Audio', fr: 'Ampli guitare avec audio USB', es: 'Amplificador de guitarra con audio USB', it: 'Amplificatore per chitarra con audio USB', ja: 'USB オーディオ対応ギターアンプ', nl: 'Gitaarversterker met USB-audio', pt: 'Amplificador de guitarra com áudio USB', tr: 'USB ses destekli gitar amfisi' };
+export const GUITAR_AMP: Localized<string> = { en: 'Guitar amp with USB audio', de: 'Gitarrenverstärker mit USB-Audio', fr: 'Ampli guitare avec audio USB', es: 'Amplificador de guitarra con audio USB', it: 'Amplificatore per chitarra con audio USB', ja: 'USB オーディオ対応ギターアンプ', nl: 'Gitaarversterker met USB-audio', pt: 'Amplificador de guitarra com áudio USB', tr: 'USB ses destekli gitar amfisi' };
 
 // ---------------------------------------------------------------- Printers and scanners, Windows 11
 

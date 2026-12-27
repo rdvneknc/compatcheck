@@ -36,7 +36,7 @@ const lq310W11: Report = {
 // ---------------------------------------------------------------- Canon CanoScan, macOS (Canon Japan OS lists)
 
 /** Canon Japan per-model OS list: newest Mac version listed is old; Canon states unlisted systems get no drivers. */
-function canonJpMacEnded(model: string, newest: string, url: string): Report {
+export function canonJpMacEnded(model: string, newest: string, url: string): Report {
   return {
     system: 'macos', status: 'broken',
     summary: {
