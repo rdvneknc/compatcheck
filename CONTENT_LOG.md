@@ -773,3 +773,23 @@ Code: exported canonAuMacEnded (27b) for reuse.
 
 Left out: Brother Windows 11 statements (support.brother.com still blocks fetching), Creative Sound Blaster Windows 11 list (support page only links to an unreachable KB article), Razer Kiyo macOS (no manufacturer statement, forum threads unresolved), Microsoft LifeCam macOS (Microsoft lists Windows only; no confirmed Mac reports), Elgato Game Capture 4K X Windows 11 (requirements page not fetched), Komplete Audio 6 MK1 macOS (not in NI's Tahoe table, ambiguous), HP LaserJet 1020 / DeskJet F4180 macOS (threads unreachable).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-28 (run 2026-12-28b)
+
+New devices (file: src/data/devices-2026-12-28b.ts):
+- MOTU M2, M4, M6 — Windows 11: works (M-Series Installer v4.6.0.705 for Windows, "Installs the latest drivers and software for M2, M4, and M6", supported platform Windows 11, Sept. 22, 2026) ; macOS: works (M-Series Installer v2.0.2 for Mac, "for all M-Series interfaces", macOS 26/15/14/13/12, March 25, 2026) — https://motu.com/en-us/download/product/408
+- Canon CanoScan LiDE 40 — Windows 11: broken (list ends at Windows 7 32-bit) ; macOS: broken (list ends at Mac OS X 10.6) — https://canon.jp/support/software/os?pr=333
+
+Extra reports for existing devices (macOS: broken, Canon Australia driver lists end well before macOS 11; only utility apps for newer macOS):
+- Canon PIXMA MG5320 (MG5300 series, ends macOS 10.13) — https://www.canon.com.au/printers/pixma-mg5350
+- Canon PIXMA MG5250 (MG5200 series, ends macOS 10.13) — https://www.canon.com.au/printers/pixma-mg5250
+- Canon PIXMA MG6150 (MG6100 series, ends macOS 10.12) — https://www.canon.com.au/printers/pixma-mg6150
+- Canon PIXMA MX410 (MX410 series, ends macOS 10.12) — https://www.canon.com.au/printers/pixma-mx410
+- Canon PIXMA MX892 (MX890 series, ends macOS 10.13) — https://www.canon.com.au/printers/pixma-mx895
+- Canon PIXMA MP495 (MP495 series, ends macOS 10.12) — https://www.canon.com.au/printers/pixma-mp495
+- Canon PIXMA iP4820 (iP4800 series, ends macOS 10.12) — https://www.canon.com.au/printers/pixma-ip4850
+
+Code: exported canonJpW11None (27a) for reuse.
+
+Left out: Yamaha AG03/AG06 (Yamaha compatibility PDF only readable as flattened text; statuses not reliably attributable), Apogee legacy devices on Tahoe ("expected to work", no firm status), CanoScan LiDE 35 (no per-model OS list found), LiDE 60 / LiDE 70 Windows 11 (Canon lists a Windows 7 64-bit driver; no confirmed Windows 11 outcome), PIXMA MX492 macOS (Canon lists drivers up to macOS 14 only; earlier threads conflicting), Epson L-series macOS (Epson only offers per-product dropdowns, no statement page reachable).
+User reports: no new open issues (#1, #2 already processed).

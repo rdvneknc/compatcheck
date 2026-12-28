@@ -119,7 +119,7 @@ function saffireFwMac(model: string): Report {
 // ---------------------------------------------------------------- Canon CanoScan LiDE 20 / 30, Windows 11
 
 /** Canon Japan per-model OS list ends at a 32-bit-only Windows version; Windows 11 exists only as 64-bit. */
-function canonJpW11None(model: string, newest: string, url: string): Report {
+export function canonJpW11None(model: string, newest: string, url: string): Report {
   return {
     system: 'windows-11', status: 'broken',
     summary: {
