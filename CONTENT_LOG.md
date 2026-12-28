@@ -749,3 +749,27 @@ Code: exported bossW11 / bossTahoe (27a) for reuse.
 
 Left out: Roland macOS rows (page's "not supported" note is ambiguous about QUAD-CAPTURE / UA-4FX2), Canon PIXMA MX360 Windows 11 (only an unconfirmed suggestion), HP DeskJet F2480 Windows 11 (confirmed fix used a third-party-hosted driver file), Samsung SCX-4300 Win11 print/scan split, PIXMA MX492 macOS (conflicting Sonoma/Sequoia threads), MF3010 scanning on Sequoia, HP LaserJet 1010/1200/1320/P2055dn, DeskJet 2540 (no confirmed outcome), Brother DCP-7065DN (unresolved Q&A). Brother statement pages and asia.canon still block fetching.
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-28 (run 2026-12-28a)
+
+New devices (file: src/data/devices-2026-12-28a.ts):
+- Elgato Game Capture HD — Windows 11: works (Windows 10 64-bit requirement + Elgato "products that support Windows 10 also support Windows 11", updated 2026-09-18) — https://help.elgato.com/hc/en-us/articles/34707689669009-Elgato-Software-and-Windows-10-and-Windows-11-Support ; macOS: partial (Intel Macs only; "Not compatible" on Apple silicon, updated 2026-07-15) — https://help.elgato.com/hc/en-us/articles/360052527791
+- Elgato Game Capture HD60 S — Windows 11: works (same Elgato statement) ; macOS: partial (macOS 10.12+, "Not compatible with Apple Silicon Macs", updated 2026-06-24) — https://help.elgato.com/hc/en-us/articles/360028243351
+- Elgato Game Capture HD60 S+ — Windows 11: works (same statement) ; macOS: works (macOS 10.13 or later, updated 2026-06-27; Apple silicon "Compatible") — https://help.elgato.com/hc/en-us/articles/360034170131
+- Elgato Game Capture HD60 Pro — Windows 11: works (same statement) ; macOS: broken ("does not work with a Mac or OS X in any way") — https://help.elgato.com/hc/en-us/articles/360028243571-Elgato-Game-Capture-HD60-Pro-System-Requirements
+- Elgato Video Capture — Windows 11: works (Windows 7 or later; not on Snapdragon) ; macOS: works (Intel, Apple silicon and recent macOS supported; updated 2026-12-11) — https://help.elgato.com/hc/en-us/articles/360027959892-Elgato-Video-Capture-System-Requirements
+- Native Instruments Audio 4 DJ, Audio 8 DJ, Traktor Audio 2 MK1 — Windows 11: broken (only in Windows 7/8/10 tables; legacy hardware not officially supported on Windows 11) — https://support.native-instruments.com/support/solutions/articles/69000879301-compatibility-of-native-instruments-products-on-windows ; macOS: broken ("macOS 10.15 (Catalina) terminated the operability" of these, same for later versions) — https://support.native-instruments.com/support/solutions/articles/69000879296-native-instruments-macos-compatibility
+
+Extra reports for existing devices:
+- Elgato Game Capture HD60 X — Windows 11: works (Windows 10 64-bit requirement, updated 2026-06-03, + Elgato Windows 11 statement above)
+- Canon PIXMA MP560, MP640, MX870 — macOS: broken (Canon drivers end at OS X 10.11) — https://www.canon.com.au/printers/pixma-mp560/support , https://www.canon.com.au/printers/pixma-mp640/support , https://www.canon.com.au/printers/pixma-mx870/support
+- Canon PIXMA MP480, MX860 — macOS: broken (drivers end at OS X 10.10) — https://www.canon.com.au/printers/pixma-mp480/support , https://www.canon.com.au/printers/pixma-mx860/support
+- Canon PIXMA MG6220 — macOS: broken (MG6200 series drivers end at macOS 10.13) — https://www.canon.com.au/printers/pixma-mg6250/support
+- Canon PIXMA iP7250 — macOS: works (iP7200 series CUPS driver Ver.16.92.0.0 for macOS 27, 2026-12-14) — https://www.canon.com.au/printers/pixma-ip7260/support
+- Canon PIXMA MG2540S, MG2522 — macOS: works (MG2500 series CUPS 16.92.0.0 + ICA 5.0.1 for macOS 27) — https://www.canon.com.au/printers/pixma-mg2560/support
+- Canon imageCLASS LBP6000 — macOS: works (CAPT driver for Mac V10.0.10, macOS 11–27, 2026-12-02) — https://www.canon.com.au/laser-printers/laser-shot-lbp6000/support
+
+Code: exported canonAuMacEnded (27b) for reuse.
+
+Left out: Brother Windows 11 statements (support.brother.com still blocks fetching), Creative Sound Blaster Windows 11 list (support page only links to an unreachable KB article), Razer Kiyo macOS (no manufacturer statement, forum threads unresolved), Microsoft LifeCam macOS (Microsoft lists Windows only; no confirmed Mac reports), Elgato Game Capture 4K X Windows 11 (requirements page not fetched), Komplete Audio 6 MK1 macOS (not in NI's Tahoe table, ambiguous), HP LaserJet 1020 / DeskJet F4180 macOS (threads unreachable).
+User reports: no new open issues (#1, #2 already processed).

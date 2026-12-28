@@ -136,7 +136,7 @@ const mf3010Mac: Report = {
 
 // ---------------------------------------------------------------- Canon PIXMA MX340 / MG7120, macOS (Canon Australia driver lists)
 
-function canonAuMacEnded(model: string, series: string, newest: string, url: string, page = model): Report {
+export function canonAuMacEnded(model: string, series: string, newest: string, url: string, page = model): Report {
   return {
     system: 'macos', status: 'broken',
     summary: {
