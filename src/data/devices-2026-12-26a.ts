@@ -34,7 +34,7 @@ function canonJpW11Drv(model: string, driver: string, url: string): Report {
 }
 
 /** Model's OS list opened; Windows 11 listed among systems with Canon software. */
-function canonJpW11Listed(model: string, url: string): Report {
+export function canonJpW11Listed(model: string, url: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {

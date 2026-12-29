@@ -99,7 +99,7 @@ const AU = 'https://www.canon.com.au/printers/';
 
 // ---------------------------------------------------------------- Behringer U-Phoria, Windows
 
-function behringerWin(model: string, url: string): Report {
+export function behringerWin(model: string, url: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {

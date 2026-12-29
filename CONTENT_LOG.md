@@ -815,3 +815,21 @@ Extra reports for existing devices (15):
 
 Left out: Linux-only HP pages (DeskJet 2540/1510/F2480, LaserJet 1010/1320/P2055dn, ScanJet G2410/G3010, OfficeJet 6500 E710) — HP's Windows 11 list page renders empty for fetching and HP Community threads only contain unconfirmed suggestions; Epson Perfection 1650/2480 (Epson offers no Windows 11 entry but no explicit statement); CanoScan LiDE 35 (no per-model Canon OS list found); Canon PIXMA MG5470 Windows 11 (MG5400 series drivers listed up to Windows 10 only, no statement); PIXMA MX492 macOS (driver lists macOS 12 at most); Behringer UMC202HD / UMC22 Windows 11 (UMC202HD page not fetchable this run, UMC22 page gives no driver version); Logitech C910 / C510 Windows 11 (Logitech support pages blocked).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-30 (run 2026-12-30a — depth run)
+
+New devices (file: src/data/devices-2026-12-30a.ts):
+- Focusrite Scarlett 18i16 4th Gen, Scarlett 18i20 4th Gen — Windows 11: works (Scarlett 4th Gen row "YES" for Intel/AMD and ARM64, page updated 24 Dec 2026) — https://support.focusrite.com/hc/en-gb/articles/14369604878738 ; macOS: works (Scarlett 4th Gen "YES" on macOS 26 Tahoe and 15 Sequoia, Intel and Apple silicon) — https://support.focusrite.com/hc/en-gb/articles/12033372452754
+- Canon i-SENSYS MF832Cdw — Windows 11 and macOS 26/27 listed on Canon Japan's OS list — https://canon.jp/support/software/os?pr=5441
+- Canon imageCLASS MF632Cdw — Windows 11 and macOS 26/27 listed on Canon Japan's OS list — https://canon.jp/support/software/os?pr=4631
+
+Extra reports for existing devices (8):
+- Canon imageCLASS MF244dw, MF241d, MF232w, MF237w, MF212w — macOS: works (Scanner Driver & Utilities for Mac V2.15.22, macOS 11–27, updated 30 Nov 2026, lists all five; MF Printer Driver & Utilities for Mac V10.11.13 also lists them — https://asia.canon/en/support/0101279201) — https://asia.canon/en/support/0101291303
+- Behringer UMC202HD — Windows 11: works (USB audio driver v5.72.0, "Windows XP or higher") — https://www.behringer.com/en/products/0805-AAR?tab=specifications
+- Behringer UMC22 — Windows 11: works ("Mac OS X, Windows XP or higher"; driver link to ASIO4ALL) — https://www.behringer.com/en/products/0805-AAJ?tab=specifications
+- HP DeskJet 2540 — Windows 11: works (accepted solution points to HP's Basic Driver, Sep 2022) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/HP-Deskjet-2540-compatible-with-Windows-11/td-p/8489133
+
+Code: exported behringerWin (29a) and canonJpW11Listed (26a) for reuse.
+
+Left out: CanoScan LiDE 60 / 5600F Windows 11 (Canon lists only up to Windows 7 x64 / Windows 10 x64, no confirmed Windows 11 outcome); HP LaserJet 1320 / P2055dn / M1319f Windows 11 (HP Community threads unresolved or only volunteer opinions); SELPHY CP1300 / CP1500 macOS (Canon Japan lists macOS 26 but only firmware is offered there, no printing statement); Samsung Xpress M2070F macOS (HP reply concerns the M2070W, unconfirmed workarounds); Logitech C910 / C510 Windows 11 (Logitech C910 spec lists up to Windows 10 only; no confirmed thread); Epson Perfection V-series / L-series macOS (Epson only offers per-product dropdowns; EU table not reachable); Brother macOS Tahoe list (blocked for fetching this run).
+User reports: no new open issues (#1, #2 already processed).
