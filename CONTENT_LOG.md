@@ -793,3 +793,25 @@ Code: exported canonJpW11None (27a) for reuse.
 
 Left out: Yamaha AG03/AG06 (Yamaha compatibility PDF only readable as flattened text; statuses not reliably attributable), Apogee legacy devices on Tahoe ("expected to work", no firm status), CanoScan LiDE 35 (no per-model OS list found), LiDE 60 / LiDE 70 Windows 11 (Canon lists a Windows 7 64-bit driver; no confirmed Windows 11 outcome), PIXMA MX492 macOS (Canon lists drivers up to macOS 14 only; earlier threads conflicting), Epson L-series macOS (Epson only offers per-product dropdowns, no statement page reachable).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-29 (run 2026-12-29a — depth run)
+
+New devices (file: src/data/devices-2026-12-29a.ts):
+- Brother HL-L2350DW, HL-L2390DW, MFC-L2750DW — Windows 11: works (listed with footnote ※1: USB connection issue fixed by Microsoft's December 2021 Windows 11 update) — https://support.brother.com/g/b/oscontents.aspx?c=us&lang=en&ossid=13 ; macOS: works (listed on macOS Tahoe 26 statement, AirPrint recommended) — https://support.brother.com/g/b/oscontents.aspx?c=us&lang=en&ossid=43
+- Logitech MX Brio — Windows 11: works (Windows 10 or later, no extra driver except Windows 7) — https://support.logi.com/hc/en-us/articles/20712899413783-Do-I-need-a-driver-to-use-MX-Brio ; macOS: works (macOS 10.15 or later) ; Linux: works (basic UVC, no Logitech software) — https://support.logi.com/hc/en-us/articles/18849231040023-Specification-MX-BRIO
+
+Extra reports for existing devices (15):
+- Brother HL-L2340D — Windows 11: works (HL-L2340DW listed) — https://support.brother.com/g/b/oscontents.aspx?c=us&lang=en&ossid=13
+- Brother HL-L2360D — Windows 11: works (HL-L2360DN listed, Europe) — https://support.brother.com/g/b/oscontents.aspx?c=eu_ot&lang=en&ossid=13
+- Brother HL-2140, MFC-7840W, MFC-7440N — Windows 11: broken (not listed; "If your machine's model is not listed, there are no plans for it to support Windows 11") — https://support.brother.com/g/b/oscontents.aspx?c=eu_ot&lang=en&ossid=13 (also absent from the US list)
+- Brother DCP-J4110DW — Windows 11: broken (not on the inkjet Windows 11 list) — https://support.brother.com/g/b/oscontents.aspx?c=us&lang=en&ossid=14
+- Canon PIXMA MG3620 — Windows 11: works (MG3600 series MP Drivers Ver. 1.04 for Windows 11, 2 Sep 2026; Australian MG3660 page) — https://www.canon.com.au/printers/pixma-mg3660/support
+- Canon PIXMA MG8120 — macOS: broken (MG8100 series drivers end at macOS 10.12) — https://www.canon.com.au/printers/pixma-mg8150/support
+- Canon PIXMA Pro9000 Mark II — macOS: broken (CUPS driver 16.20.0.0 ends at macOS 10.13) — https://www.canon.com.au/printers/pixma-pro9000-mark-ii/support
+- Canon PIXMA MP240, MP470 — macOS: broken (drivers end at OS X 10.9) — https://www.canon.com.au/printers/pixma-mp240/support , https://www.canon.com.au/printers/pixma-mp470/support
+- Razer Kiyo Pro — Windows 11: works (requirement "Windows 8 (or higher)") — https://www2.razer.com/eu-en/gaming-broadcaster/razer-kiyo-pro
+- Logitech StreamCam — macOS: works (macOS 10.14 or above) — https://www.logitech.com/content/dam/logitech/en_us/products/webcams/streamcam/streamcam-specifications.pdf
+- Behringer UMC404HD, UMC204HD — Windows 11: works (USB audio driver v5.72.0, "Windows XP or higher"; Windows 11 not named separately) — https://www.behringer.com/en/products/0805-AAT , https://www.behringer.com/en/products/0805-AAS
+
+Left out: Linux-only HP pages (DeskJet 2540/1510/F2480, LaserJet 1010/1320/P2055dn, ScanJet G2410/G3010, OfficeJet 6500 E710) — HP's Windows 11 list page renders empty for fetching and HP Community threads only contain unconfirmed suggestions; Epson Perfection 1650/2480 (Epson offers no Windows 11 entry but no explicit statement); CanoScan LiDE 35 (no per-model Canon OS list found); Canon PIXMA MG5470 Windows 11 (MG5400 series drivers listed up to Windows 10 only, no statement); PIXMA MX492 macOS (driver lists macOS 12 at most); Behringer UMC202HD / UMC22 Windows 11 (UMC202HD page not fetchable this run, UMC22 page gives no driver version); Logitech C910 / C510 Windows 11 (Logitech support pages blocked).
+User reports: no new open issues (#1, #2 already processed).
