@@ -850,3 +850,22 @@ Extra reports for existing devices (12):
 
 Left out: Linux-only HP pages (LaserJet 1010/1320/P2055dn, DeskJet 1510, ScanJet G3010, OfficeJet 6500 E710) — HP Community threads checked again, all without a confirmed fix or accepted solution; CanoScan LiDE 35 (no per-model Canon OS list found); Native Instruments Komplete Audio 6 MK1 macOS (NI lists only the MK2 for macOS 26/27); Brother macOS Tahoe statements and Epson macOS lists (not fetchable / per-product dropdown only).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-30 (run 2026-12-30c — depth run)
+
+New devices (file: src/data/devices-2026-12-30c.ts):
+- Elgato Game Capture 4K S — Windows 11: works ("Windows 11 (64-bit) or newer"); macOS: works ("macOS 13 or newer", Apple M1 or better; page updated 12 Nov 2026) — https://help.elgato.com/hc/en-us/articles/37300137213201-Elgato-Game-Capture-4K-S-System-Requirements
+- Behringer U-Phoria UM2 — Windows 11: works ("Windows XP or higher", driver from behringer.com); macOS: works (no driver required, CoreAudio) — https://www.behringer.com/en/products/0805-AAL?tab=specifications
+
+Extra reports for existing devices (12):
+- Focusrite Scarlett 2i2 / Solo / 4i4 3rd Gen and Scarlett 2i2 / Solo / 4i4 4th Gen — Linux: works (named in the "Supported models" list of the Linux kernel's scarlett2 mixer driver) — https://android.googlesource.com/kernel/common/+/refs/heads/android-mainline/sound/usb/mixer_scarlett2.c (Focusrite's own position: no official Linux support, USB models class-compliant — https://support.focusrite.com/hc/en-gb/articles/208530735-Is-my-Focusrite-Product-compatible-with-Linux)
+- Canon PIXMA G3010 — Linux: works (IJ Printer Driver Ver. 5.60 for Linux, 2 Mar 2018) — https://asia.canon/en/support/0100948801?model=PIXMA+G3010
+- Canon PIXMA G3000 — Linux: works (IJ Printer Driver Ver. 5.30 for Linux, 10 Feb 2016) — https://asia.canon/en/support/0100713101?model=PIXMA+G3000
+- Canon PIXMA MG3670 — Linux: works (IJ Printer Driver Ver. 5.20 for Linux, 4 Sep 2015) — https://asia.canon/en/support/0100690202
+- Logitech C310 (Ubuntu 11.10, Feb 2012) and C525 (Ubuntu 12.04, Jun 2012) — Linux: works out of the box with uvcvideo — https://wiki.ubuntu.com/HardwareSupportComponentsMultimediaWebCamerasLogitech
+- HP LaserJet P1005 — Windows 11: works (HP administrator's accepted answer, Jun 2024; asker did not confirm) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/driver-for-laser-jet-P1005hp-for-windows-11-is-possible/td-p/9100204
+
+Code: exported canonIjLinux (30b) for reuse.
+
+Left out: Elgato Game Capture 4K X Windows 11 (Elgato's requirements page names only Windows 10 64-bit); Epson XP-820 Windows 11 (not in Epson's Windows 11 list); Canon LBP2900 Windows 11 (Canon UK only shows Windows 11 in an OS dropdown, no driver statement); HP LaserJet P1005 other thread (only a Softpedia link); Canon PIXMA E410/E470/MG2570/MG3070 Linux (Canon Asia pages rate-limited/unreachable this run); Linux-only HP/Epson/CanoScan pages (no new confirmed Windows/macOS sources).
+User reports: no new open issues (#1, #2 already processed).

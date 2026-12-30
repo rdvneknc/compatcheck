@@ -15,7 +15,7 @@ import { canonAsiaW11 } from './devices-2026-12-18a';
 
 // ---------------------------------------------------------------- Canon IJ Printer Driver for Linux (Canon Asia)
 
-function canonIjLinux(model: string, version: string, url: string, distros: string, reported: string): Report {
+export function canonIjLinux(model: string, version: string, url: string, distros: string, reported: string): Report {
   return {
     system: 'linux', status: 'works',
     summary: {
