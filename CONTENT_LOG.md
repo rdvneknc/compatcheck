@@ -833,3 +833,20 @@ Code: exported behringerWin (29a) and canonJpW11Listed (26a) for reuse.
 
 Left out: CanoScan LiDE 60 / 5600F Windows 11 (Canon lists only up to Windows 7 x64 / Windows 10 x64, no confirmed Windows 11 outcome); HP LaserJet 1320 / P2055dn / M1319f Windows 11 (HP Community threads unresolved or only volunteer opinions); SELPHY CP1300 / CP1500 macOS (Canon Japan lists macOS 26 but only firmware is offered there, no printing statement); Samsung Xpress M2070F macOS (HP reply concerns the M2070W, unconfirmed workarounds); Logitech C910 / C510 Windows 11 (Logitech C910 spec lists up to Windows 10 only; no confirmed thread); Epson Perfection V-series / L-series macOS (Epson only offers per-product dropdowns; EU table not reachable); Brother macOS Tahoe list (blocked for fetching this run).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-30 (run 2026-12-30b — depth run)
+
+New devices (file: src/data/devices-2026-12-30b.ts):
+- Canon PIXMA E3470 — Windows 11: works (E3470/TS3470 MP Driver Ver.1.04 lists Windows 11, updated 4 Aug 2026) — https://asia.canon/en/support/0101091814?model=PIXMA+E3470 ; Linux: works (IJ Printer Driver Ver. 6.10 for Linux) — https://asia.canon/en/support/0101092001
+- PreSonus Revelator io24 — Windows 11: works ("supported in Universal Control 3.6") — https://support.presonus.com/hc/en-us/articles/4404160624653 ; macOS: works (listed on the macOS 26 Tahoe page) — https://support.presonus.com/hc/en-us/articles/39570418779277
+- M-Audio AIR Hub — Windows 11: works ("Supported", latest driver required) — https://support.m-audio.com/en/support/solutions/articles/69000810071-m-audio-windows-11-compatibility ; macOS: works (Tahoe table "Supported" on Intel and Apple silicon) — https://support.m-audio.com/en/support/solutions/articles/69000872803-m-audio-macos-26-tahoe-compatibility
+
+Extra reports for existing devices (12):
+- Canon PIXMA G1020, G2020, G3020, G3060, TS3470, TR150 — Linux: works (Canon IJ Printer Driver Ver. 6.10 for Linux, 26 Jul 2021, Fedora 32) — https://asia.canon/en/support/0101092001
+- Canon PIXMA GM4070, G7070 — Linux: works (IJ Printer Driver Ver. 6.00 for Linux, 5 Jun 2020) — https://asia.canon/en/support/0101073901
+- Canon MAXIFY GX6070, GX7070 — Linux: works (IJ Printer Driver Ver. 6.20 for Linux, 12 Apr 2021) — https://asia.canon/en/support/0101105701
+- Roland UA-4FX2 — macOS: broken ("Yes (Download)" up to macOS 13, "-" = not supported for macOS 14–27; page updated 20 Nov 2026) — https://www.roland.com/au/support/support_news/25090811m2
+- M-Audio M-Track Solo — macOS: broken (Tahoe table "Not Supported" on Intel and Apple silicon, same treatment as M-Track Duo) — https://support.m-audio.com/en/support/solutions/articles/69000872803-m-audio-macos-26-tahoe-compatibility
+
+Left out: Linux-only HP pages (LaserJet 1010/1320/P2055dn, DeskJet 1510, ScanJet G3010, OfficeJet 6500 E710) — HP Community threads checked again, all without a confirmed fix or accepted solution; CanoScan LiDE 35 (no per-model Canon OS list found); Native Instruments Komplete Audio 6 MK1 macOS (NI lists only the MK2 for macOS 26/27); Brother macOS Tahoe statements and Epson macOS lists (not fetchable / per-product dropdown only).
+User reports: no new open issues (#1, #2 already processed).
