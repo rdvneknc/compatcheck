@@ -869,3 +869,23 @@ Code: exported canonIjLinux (30b) for reuse.
 
 Left out: Elgato Game Capture 4K X Windows 11 (Elgato's requirements page names only Windows 10 64-bit); Epson XP-820 Windows 11 (not in Epson's Windows 11 list); Canon LBP2900 Windows 11 (Canon UK only shows Windows 11 in an OS dropdown, no driver statement); HP LaserJet P1005 other thread (only a Softpedia link); Canon PIXMA E410/E470/MG2570/MG3070 Linux (Canon Asia pages rate-limited/unreachable this run); Linux-only HP/Epson/CanoScan pages (no new confirmed Windows/macOS sources).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-31 (run 2026-12-31a — depth run)
+
+New devices (file: src/data/devices-2026-12-31a.ts):
+- Behringer U-Phoria UMC1820 — Windows 11: works ("Windows XP or higher", USB audio driver 5.72.0 from behringer.com); macOS: works ("Mac OS 10.9 (Mavericks) or higher", no driver, CoreAudio/CoreMIDI) — https://www.behringer.com/en/products/0805-AAN
+- Behringer U-Control UCA202 — Windows 11: works ("nothing needs installing… PC or Mac", ASIO4ALL linked for ASIO); macOS: works (same statement) — https://www.behringer.com/fr/products/0805-AAC
+
+Extra reports for existing devices (16):
+- Brother HL-2280DW, HL-2130, MFC-7860DW, HL-3170CDW, MFC-J430W, MFC-9970CDW — Linux: works (Brother download pages offer "Linux (rpm)" and "Linux (deb)") — https://support.brother.com/g/b/downloadtop.aspx?c=ca&lang=en&prod=hl2280dw_us , https://support.brother.com/g/b/downloadtop.aspx?c=gb&lang=en&prod=hl2130_all , https://support.brother.com/g/b/downloadtop.aspx?c=us_ot&lang=en&prod=mfc7860dw_all , https://support.brother.com/g/b/downloadtop.aspx?c=us&lang=en&prod=hl3170cdw_all , https://support.brother.com/g/b/downloadtop.aspx?c=us&lang=en&prod=mfcj430w_all , https://support.brother.com/g/b/downloadtop.aspx?c=us&lang=en&prod=mfc9970cdw_all
+- Brother DCP-1512E — macOS: works (EU download page lists macOS 13.x, 14.x, 15.x, 26.x) — https://support.brother.com/g/b/downloadtop.aspx?c=eu_ot&lang=en&prod=dcp1512e_eu
+- Canon imageCLASS LBP6030w — macOS: works (UFRII LT Printer Driver 1.5.16, macOS 11.7.11 – 27.2.1, updated 30 Nov 2026) — https://asia.canon/en/support/0101320601
+- Canon PIXMA MX492 — macOS: works (MX490 series CUPS driver 16.40.1.0, Sep 2022; ICA driver 5.0.0, Sep 2023); Linux: works (IJ Printer Driver 5.10 for Linux, Feb 2015; ScanGear MP 4.91 for Linux) — https://asia.canon/en/support/PIXMA%20MX497/model
+- Canon PIXMA MX497 — Linux: works (same MX490 series Linux drivers) — same URL
+- Canon SELPHY CP1500 — macOS: works (Canon manual "Printing from macOS", add via Printers & Scanners over Wi-Fi) — https://cam.start.canon/hy/P001/manual/html/UG-04_Print_PC_0040.html
+- Epson Perfection V600 Photo — macOS: works (Epson Scan 2 6.7.84.0, 16 Sep 2025; ICA driver 5.8.23) — https://www.epson.co.uk/en_GB/support/sc/epson-perfection-v600/s/s881?selected-os=macOS+14+%28Sonoma%29
+- Epson WorkForce DS-510 (Good), DS-410 (Complete), ES-50 (Complete) — Linux: works (SANE epsonds backend) — https://www.sane-project.org/sane-backends.html
+- Microsoft LifeCam Cinema — Linux: works (Ubuntu 9.10, last updated 2009-12-17) — https://wiki.ubuntu.com/HardwareSupportComponentsMultimediaWebCamerasMicrosoft
+
+Left out: HP Linux-only pages (LaserJet 1200, DeskJet 3050 J610 etc.) — HP Community threads again without accepted/confirmed solution; Canon LBP2900 and PIXMA MG5470 Windows 11 (official driver pages stop at Windows 10); Logitech C910/C510 Windows 11 (Logitech spec page lists up to Windows 10); Samsung SCX-4500/SCX-4623F Windows 11 (no confirmed thread); Epson V-series Linux (SANE: unsupported, epkowa only — not added); Brother HL-5250DN (US download page lists Windows 10 only — existing Windows 11 report worth a re-check); DCP-L2550DW / HL-L2370DW as new devices (no current official OS list found).
+User reports: no new open issues (#1, #2 already processed).
