@@ -889,3 +889,25 @@ Extra reports for existing devices (16):
 
 Left out: HP Linux-only pages (LaserJet 1200, DeskJet 3050 J610 etc.) — HP Community threads again without accepted/confirmed solution; Canon LBP2900 and PIXMA MG5470 Windows 11 (official driver pages stop at Windows 10); Logitech C910/C510 Windows 11 (Logitech spec page lists up to Windows 10); Samsung SCX-4500/SCX-4623F Windows 11 (no confirmed thread); Epson V-series Linux (SANE: unsupported, epkowa only — not added); Brother HL-5250DN (US download page lists Windows 10 only — existing Windows 11 report worth a re-check); DCP-L2550DW / HL-L2370DW as new devices (no current official OS list found).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2026-12-31 (run 2026-12-31b — depth run)
+
+New devices (file: src/data/devices-2026-12-31b.ts), each with Windows 11 + macOS + Linux from Canon's own driver pages:
+- Canon imageCLASS LBP6230dn — Windows 11: works (UFRII LT 64-bit V21.46, lists Windows 11, updated 31 Jan 2025) — https://asia.canon/en/support/0101059301
+- Canon imageCLASS LBP151dw — Windows 11: works (UFRII LT 64-bit V21.55, lists Windows 11, updated 4 Feb 2025) — https://asia.canon/en/support/0100719501
+- Canon imageCLASS LBP113w — Windows 11: works (LBP113w/LBP913w UFRII LT 64-bit V30.10, lists Windows 11, updated 4 Feb 2025) — https://asia.canon/en/support/0100987201
+- All three — macOS: works ([Mac] UFRII LT 1.5.16, macOS 11.7.11–27.2.1, updated 30 Nov 2026) — https://asia.canon/en/support/0101320601 ; Linux: works (UFRII LT Printer Driver for Linux V5.10, updated 20 Aug 2026) — https://asia.canon/en/support/0100595001/12
+
+Extra reports for existing devices (13):
+- HP DeskJet 1510 — Windows 11: broken (HP Community expert: not on HP's Windows 11 list, full driver package no longer offered; built-in driver suggestion unconfirmed; Jul 2024) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Is-printer-truly-not-compatible/m-p/9136657
+- HP DeskJet 3050 J610 — macOS: works (HP administrator: compatible with recent macOS incl. Sonoma with HP's current Mac driver; asker did not confirm; Jan 2024) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Trying-to-setup-HP-Deskjet-3050-J610-Series-with-macOS/td-p/8967240
+- Canon PIXMA MX452 — macOS: works (Canon USA lists Apple AirPrint; model retired) — https://www.usa.canon.com/support/p/pixma-mx452
+- Canon SELPHY CP1300 — macOS: works (Canon guide: print from Mac via Wi-Fi/AirPrint, Aug 2017) — https://hk.canon/en/support/8203570200
+- Canon imageCLASS LBP6030w — Linux: works (UFRII LT Linux V5.10 lists LBP6030/LBP6030B/LBP6030w) — https://asia.canon/en/support/0100595001/12
+- Logitech C270 — Linux: works (Ubuntu 10.04, uvcvideo, last updated 2011-08-22) — https://wiki.ubuntu.com/HardwareSupportComponentsMultimediaWebCamerasLogitech
+- Focusrite Scarlett 18i20 3rd Gen, 8i6 3rd Gen, 18i8 3rd Gen, 6i6 2nd Gen, Vocaster One, Clarett+ 2Pre — Linux: works (named in the kernel scarlett2 driver's supported-model list) — https://android.googlesource.com/kernel/common/+/refs/heads/android-mainline/sound/usb/mixer_scarlett2.c
+
+Code: exported scarlettLinux (30c) for reuse.
+
+Left out: HP LaserJet 1320 / 1200 / 1010 / P2055dn Windows 11 and P2055dn macOS (HP Community threads without confirmed fix); HP DeskJet F2480 Windows 11 (volunteer suggestion only, no date/confirmation); Canon imageCLASS D420 macOS (Canon: retired, no driver, no workaround); Canon CanoScan LiDE 35 / LiDE 110 (no current OS statement; LiDE 110 Mac driver stops at macOS 10.15); i-SENSYS LBP6030 Linux (Canon Asia list names the imageCLASS variant only); Roland DUO-CAPTURE EX / UA-101 / TRI-CAPTURE etc. macOS (not in Roland's current macOS tables); Brother macOS model lists (support.brother.com OS pages blocked to fetching this run); Epson L-series macOS (Epson support pages show downloads only via JavaScript); Logitech QuickCam Pro 9000 Linux (Ubuntu wiki entries mixed, 2008/2009).
+User reports: no new open issues (#1, #2 already processed).

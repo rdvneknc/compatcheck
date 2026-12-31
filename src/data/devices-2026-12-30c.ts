@@ -16,7 +16,7 @@ const CAPTURE_KIND: Localized<string> = { en: 'HDMI-to-USB capture device', de: 
 
 const SCARLETT2_SRC = { label: 'Linux kernel source: sound/usb/mixer_scarlett2.c (supported models)', url: 'https://android.googlesource.com/kernel/common/+/refs/heads/android-mainline/sound/usb/mixer_scarlett2.c' };
 
-function scarlettLinux(model: string): Report {
+export function scarlettLinux(model: string): Report {
   return {
     system: 'linux', status: 'works',
     summary: {
