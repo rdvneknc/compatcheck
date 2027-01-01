@@ -62,7 +62,7 @@ function evoMac(model: string): Report {
 const STEINBERG_W11 = { label: 'Steinberg: Windows 11 product compatibility', url: 'https://www.steinberg.help/r/windows-11-product-compatibility' };
 const STEINBERG_TAHOE = { label: 'Steinberg: macOS Tahoe product compatibility', url: 'https://www.steinberg.help/r/macos-tahoe-steinberg-product-compatibility' };
 
-function urW11(model: string, ver: string): Report {
+export function urW11(model: string, ver: string): Report {
   return {
     system: 'windows-11', status: 'works',
     summary: {
@@ -81,7 +81,7 @@ function urW11(model: string, ver: string): Report {
   };
 }
 
-function urMac(model: string, driver: string): Report {
+export function urMac(model: string, driver: string): Report {
   return {
     system: 'macos', status: 'works',
     summary: {

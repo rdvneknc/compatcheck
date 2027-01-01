@@ -929,3 +929,25 @@ Extra reports for existing devices (15):
 
 Left out: HP LaserJet 1010 / 1200 / P2055dn / M1319f Windows 11 (threads without confirmed fix); HP OfficeJet 6500 E710 (found thread is about E709); Canon CanoScan LiDE 35 Windows 11 (Canon page retired, no OS statement); Epson Perfection 1650 / 2480 Windows 11 (no OS statement found); Logitech C910 / C510 Windows 11 and Linux (only second-hand or unrelated threads); Roland DUO-CAPTURE EX / UA-25EX macOS (Mac drivers stop at 10.14 / 10.11 and not on Roland's current macOS chart, but class-compliant use unclear — not added); Canon i-SENSYS MF226dn Linux (Canon Asia list names the imageCLASS variant).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2027-01-01 (run 2027-01-01b — depth run)
+
+New devices (file: src/data/devices-2027-01-01b.ts), each with at least two systems:
+- Canon PIXMA G3770 — Windows 11: works (G3770 MP Driver Ver.1.04 lists Windows 11, updated 27 Jul 2026) — https://asia.canon/en/support/0101163516?model=PIXMA+G3770
+- Canon PIXMA G2770 — Windows 11: works (G2770 MP Driver Ver.1.03 lists Windows 11, updated 27 Jul 2026) — https://asia.canon/en/support/0101163414?model=PIXMA+G2770
+- G3770 and G2770 — macOS: works (Canon macOS compatibility list: AirPrint on macOS 14/15/26, updated 23 Jan 2026) — https://asia.canon/en/support/mac-os-compatibility-list-for-inkjet-printer-scanner/notice ; Linux: works (IJ Printer Driver Ver. 6.60 for Linux, Ubuntu 22.10, Apr 2023) — https://asia.canon/en/support/0101175101?model=PIXMA+G3730
+- Steinberg IXO12 — Windows 11: works (Steinberg Windows 11 table, "IXO Series" 2.1.6, dated 2024-01-29) — https://www.steinberg.help/r/windows-11-product-compatibility ; macOS: works (macOS Tahoe table: IXO12 3.1.7, compatible Intel / native Apple silicon) — https://www.steinberg.help/r/macos-tahoe-steinberg-product-compatibility
+
+Extra reports for existing devices (13):
+- HP LaserJet Pro MFP M26nw — Windows 11: workaround (HP employee reply marked accepted solution: HP Print and Scan Doctor; asker confirmed, printer on Microsoft IPP Class Driver; no date shown) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/MFP-M26nw-problems-with-Windows-11/m-p/8270125
+- HP LaserJet P2055dn — Windows 11: partial (one-sided printing works with new driver, duplex ends in print-queue error; no fix; Jul 2025) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/HP-LJ-P2055dn-not-duplex-printing-with-new-driver-on-Windows/m-p/9439510
+- Native Instruments Komplete Audio 6 (MK1) — macOS: works (NI Apple silicon table: MK1 native + Rosetta 2; macOS 26/27 tables list only MK2, noted in summary) — https://support.native-instruments.com/support/solutions/articles/69000879296-native-instruments-macos-compatibility
+- Canon PIXMA G4010 — Linux: works (IJ Printer Driver Ver. 5.60, Ubuntu 17.10, Mar 2018) — https://asia.canon/en/support/0100948801?model=PIXMA+G4010
+- Canon PIXMA TS3370, TS5370, TS6370 — Linux: works (IJ Printer Driver Ver. 5.90, Ubuntu 19.04, Sep 2019) — https://asia.canon/en/support/0101048201?model=PIXMA+TS5370
+- Brother HL-L2390DW — Linux: works (brlaser README lists HL-L2390DW) — https://github.com/pdewacht/brlaser
+- Focusrite Scarlett 18i8 2nd Gen, 18i20 2nd Gen, Vocaster Two, Clarett+ 4Pre, Clarett+ 8Pre — Linux: works (named in scarlett2 driver's device table) — https://android.googlesource.com/kernel/common/+/refs/heads/android-mainline/sound/usb/mixer_scarlett2.c
+
+Code: exported urW11/urMac from devices-2026-12-22b.ts for reuse.
+
+Left out: HP LaserJet P2055dn other Windows 11 threads (UPD suggestions, no confirmation); HP LaserJet Pro CP1025nw Windows 11 (volunteer-supplied driver, not confirmed working); HP DeskJet 3050 Windows 11 (thread does not name the J610 variant); HP OfficeJet 6500 E710 (only E709 thread again); Canon CanoScan 5600F Windows 11 (thread unresolved); Samsung SCX-4623F Windows 11 (only SCX-3405FW threads); Epson Perfection V39 macOS (only a 2015 Epson FAQ); Focusrite Scarlett 16i16/18i16/18i20 4th Gen Linux (not in scarlett2 table); Canon Asia Linux pages for MG2570 / E410 / iP2870 (site errors this run); Focusrite Scarlett Gen 4 large models, Canon PIXMA G6070/G5070/GM2070/TS8370/E3370 Linux (same 5.90 page — held back to avoid list-style bulk; can be added later).
+User reports: no new open issues (#1, #2 already processed).
