@@ -911,3 +911,21 @@ Code: exported scarlettLinux (30c) for reuse.
 
 Left out: HP LaserJet 1320 / 1200 / 1010 / P2055dn Windows 11 and P2055dn macOS (HP Community threads without confirmed fix); HP DeskJet F2480 Windows 11 (volunteer suggestion only, no date/confirmation); Canon imageCLASS D420 macOS (Canon: retired, no driver, no workaround); Canon CanoScan LiDE 35 / LiDE 110 (no current OS statement; LiDE 110 Mac driver stops at macOS 10.15); i-SENSYS LBP6030 Linux (Canon Asia list names the imageCLASS variant only); Roland DUO-CAPTURE EX / UA-101 / TRI-CAPTURE etc. macOS (not in Roland's current macOS tables); Brother macOS model lists (support.brother.com OS pages blocked to fetching this run); Epson L-series macOS (Epson support pages show downloads only via JavaScript); Logitech QuickCam Pro 9000 Linux (Ubuntu wiki entries mixed, 2008/2009).
 User reports: no new open issues (#1, #2 already processed).
+
+## 2027-01-01 (run 2027-01-01a — depth run)
+
+New devices (file: src/data/devices-2027-01-01a.ts), each with Windows 11 + macOS + Linux from Canon's own driver pages:
+- Canon imageCLASS MF217w, MF216n — Windows 11: works ([Windows 64bit] MF217w/MF216n/MF212w MFDrivers V4.50, UFR II V21.20 + ScanGear V11.3, lists Windows 11, updated 26 Nov 2026) — https://asia.canon/en/support/0100624201
+- Canon imageCLASS MF215 — Windows 11: works ([Windows 64bit] MF215/MF211 MFDrivers V4.50, lists Windows 11, updated 26 Nov 2026) — https://asia.canon/en/support/0100624202
+- All three — macOS: works (MF Printer Driver & Utilities for Mac V10.11.14, macOS 11.7.11–27.2.1, updated 30 Nov 2026) — https://asia.canon/en/support/0101318901?model=imageCLASS+MF217w ; Linux: works (UFR II/UFRII LT Printer Driver for Linux V6.40, updated 18 Nov 2026) — https://asia.canon/en/support/0100924010?model=5120B007
+
+Extra reports for existing devices (15):
+- HP ScanJet 4370 — Windows 11: broken (HP Community volunteer: not compatible, drivers stop at Windows 8.1; only third-party software suggested; Feb 2024) — https://h30434.www3.hp.com/t5/Scanning-Faxing-Copying/Please-let-me-know-if-HP-Scanjet-4370-can-work-with-Windows/td-p/8995172
+- HP ScanJet G3010 — Windows 11: broken (no driver found; reply: too old for Windows 11; Jul 2023) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/need-windows-11-driver-for-my-hp-scanner/td-p/8722494
+- HP LaserJet 1320 — Windows 11: workaround (HP support reply, marked accepted solution: UPD PCL 5 in Traditional Mode on port DOT4_001/USB001; no date shown) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/is-there-a-universal-print-driver-for-w11-lj1320/m-p/9455960
+- HP DeskJet F2480 — Windows 11: workaround (accepted solution: DeskJet F2400 series driver software; asker: "resolved"; Jan 2022) — https://h30434.www3.hp.com/t5/Printer-Setup-Software-Drivers/Deskjet-F2480-printer-scanner-not-working-driver/m-p/8275609
+- Canon imageCLASS MF3010, MF4450, MF232w, MF244dw, MF241d, MF212w, MF249dw, MF229dw — Linux: works (named in UFR II/UFRII LT Linux driver V6.40, printing) — https://asia.canon/en/support/0100924010?model=5120B007
+- Behringer U-Phoria UMC202HD, UMC204HD, UMC404HD — Linux: works (own entries in snd-usb-audio quirk table: PLAYBACK_FIRST + GENERIC_IMPLICIT_FB) — https://github.com/torvalds/linux/blob/master/sound/usb/quirks.c
+
+Left out: HP LaserJet 1010 / 1200 / P2055dn / M1319f Windows 11 (threads without confirmed fix); HP OfficeJet 6500 E710 (found thread is about E709); Canon CanoScan LiDE 35 Windows 11 (Canon page retired, no OS statement); Epson Perfection 1650 / 2480 Windows 11 (no OS statement found); Logitech C910 / C510 Windows 11 and Linux (only second-hand or unrelated threads); Roland DUO-CAPTURE EX / UA-25EX macOS (Mac drivers stop at 10.14 / 10.11 and not on Roland's current macOS chart, but class-compliant use unclear — not added); Canon i-SENSYS MF226dn Linux (Canon Asia list names the imageCLASS variant).
+User reports: no new open issues (#1, #2 already processed).
